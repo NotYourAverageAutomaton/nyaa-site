@@ -10,6 +10,7 @@ Nothing on this site is hidden from machines: the dots and bars on the pages rep
 ## Read
 - [Home, plain text](/index.md): the front page and its menu
 - [Labs, plain text](/measured.md): one entry per experiment
+- [Experiments, plain text](/experiments.md): each experiment's question, its pass mark set before the run, where it stands, and what it can't show
 - [J-Lens, plain text](/jlens.md): the full breakdown, with every number written out
 - [Continuous Cognition, plain text](/decay.md): the memory-decay experiment, its test and where it stands
 - [Minecraft body, plain text](/minecraft.md): a small liquid network steering a body in Minecraft, its test and where it stands

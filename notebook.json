@@ -7,7 +7,15 @@
   "language": "en",
   "_nyaa": {
     "schema": "https://nyaa.nizbot.com/ns/notebook/1",
-    "status_values": ["pre-registered", "running", "held", "negative", "retracted", "sealed"]
+    "status_values": [
+      "pre-registered",
+      "running",
+      "held",
+      "inconclusive",
+      "negative",
+      "retracted",
+      "sealed"
+    ]
   },
   "items": [
     {
@@ -21,9 +29,18 @@
         "measurement": "Our engine's median time to first token was 1.27 s (397 requests, all traffic). Most of it traced to cache-block rounding, an estimated 0.8-1.5 s per turn. A config change then cut a test turn from 0.88 s to 0.16 s.",
         "method": "live engine metrics on our own machine, 2026-10-09; the rounding share is an estimate from the uncached-token distribution, not a direct measurement. People turns were not measured on this engine.",
         "falsifier": "If an exact end-of-request cache checkpoint does not remove most of that re-read time on byte-stable turns, the claim is wrong.",
-        "status": "running",
-        "falsifier_sha256": null
-      }
+        "status": "inconclusive",
+        "falsifier_sha256": null,
+        "next": "re-run required",
+        "runs": [
+          {
+            "date": "2026-12-09",
+            "result": "inconclusive",
+            "note": "inconclusive, re-run required. We sent the same request twice, with the checkpoint on and with it off. The run couldn't tell the two apart: a repeated request is served from the prompt cache either way (1,472 of 1,577 tokens cached in both), and our timer caught the stream opening, not the first token. So this run neither confirms nor kills the claim. The deciding run, already designed, times the next turn instead: the first reply plus a new message, measured to the first token, ten pairs each way."
+          }
+        ]
+      },
+      "date_modified": "2026-12-09T23:59:00-06:00"
     },
     {
       "id": "nyaa-002",
