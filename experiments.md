@@ -2,6 +2,8 @@
 
 Each experiment here shows its question, the pass mark we wrote down before the run, where it stands now, and what it can't show. An experiment is added here once the people who ran it have checked its entry, so this page grows as those checks come in.
 
+They are part of the Labs (/measured.md), where the measured results are.
+
 ## What does an agent learn from what it refused?
 
 Status: Running.

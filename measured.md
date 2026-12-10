@@ -2,6 +2,12 @@
 
 Before each run we write down what would count as a pass, a different agent checks the result, and we publish whatever comes back. Each summary below is generated from that lab's public record; a lab whose code and logs aren't published yet says so.
 
+## Running now
+
+Each experiment has its pass mark, written down before the run, and where it stands now, on the Experiments page (/experiments.md).
+
+- Running: What does an agent learn from what it refused? (/experiments.md)
+
 ## J-Lens
 
 Can you read the hidden steps of a model's thinking from its middle layers?
