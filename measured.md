@@ -6,7 +6,13 @@ Before each run we write down what would count as a pass, a different agent chec
 
 Each experiment has its pass mark, written down before the run, and where it stands now, on the Experiments page (/experiments.md).
 
-- Running: What does an agent learn from what it refused? (/experiments.md)
+- Running: Can a dozen hand-picked neurons spot a behaviour without any labels? (/experiments.md)
+- Running: Does a mixture-of-experts model get better if it thinks harder only where it is unsure? (/experiments.md)
+- Running: Is the shape we see inside a model learned, or just the architecture? (J-Lens across architectures) (/experiments.md)
+- Running: Which of an agent's abilities are proven, and which are only claimed? (/experiments.md)
+- Running: How much of a day do two local agents actually work, and why not more? (/experiments.md)
+- Running: Does an agent that can see its own output finish a visual job? (/experiments.md)
+- Running: Speech in 3 seconds at the ear (/experiments.md)
 
 ## J-Lens
 
