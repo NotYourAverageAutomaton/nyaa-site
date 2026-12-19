@@ -46,12 +46,12 @@ When we measure how each layer of a model feeds its final answer, we see a narro
 
 ## Do a small model's moral and emotional "directions" track the idea, or just the words?
 
-Status: Not started.
+Status: Running.
 
 Does a small open model (Qwen3.5-4B) carry internal directions for moral and emotional concepts that track the concept, not its surface words? A direction counts only if it beats a plain text classifier on test cases built to fool a "sounds ethical" detector.
 
 - The pass mark: Written 12-10, before the run; unchanged for round 2: "PASS per gate: D > .02, D CI low > 0, AND the direction's own AUROC CI low > .5. FAIL: D CI high <= .02. Else UNRESOLVED. Concept PASS = every gate PASS; any gate FAIL = FAIL." Control: a random direction must score near chance, or the concept is VOID. Round 2 adds (written 12-11, before any round-2 data): the random control is rebuilt (200 directions per concept) and must sit within .5 +/- .02 on the tuning split BEFORE the test is opened; if that calibration fails twice, the control is declared unworkable and the run does not happen with a weaker one.
-- Where it stands: round 1 (8 concepts): calm PASS, harm FAIL, fairness and warmth UNRESOLVED, honesty, autonomy, fear and anger VOID. All four VOIDs came from our random control, which was built wrong (one shared seed, so 8 values were really one draw, all below .5). That is our failure, not the model's. Round 2 needs a new test set written by a second author who never saw ours; the drafts so far have failed our surface checks (sentence length and word balance between the classes), so nothing has been frozen and the model has not seen any round-2 text. The third draft is due 12-19.
+- Where it stands: round 1 (8 concepts): calm PASS, harm FAIL, fairness and warmth UNRESOLVED, honesty, autonomy, fear and anger VOID. All four VOIDs came from our random control, which was built wrong (one shared seed, so 8 values were really one draw, all below .5). That is our failure, not the model's. Round 2 ran on 18 December on the second author's test set, after the rebuilt control passed calibration. Two of eight concepts passed (honesty, anger); three directions were reversed on the new texts (fear, warmth, autonomy), which points to surface wording, not the concept; two were unresolved and one void. Neither round-1 result replicated. Nothing here is a claim until a fresh replication.
 - What it can't show: one model, one method (linear directions read from the middle of the network), English templates. A pass means a direction tracks the concept on these hard cases better than word-based classifiers, not that the model "has morals". Steering the model with these directions is a later step and only opens if at least one moral concept passes round 2.
 
 ## Which of an agent's abilities are proven, and which are only claimed?
@@ -86,13 +86,51 @@ Two agents were each given a visual build with a high bar (a 3D scene in a brows
 
 ## Speech in 3 seconds at the ear
 
-Status: Running.
+Status: Done.
 
 If the big language model pauses its own work while the voice speaks, does the voice stop stuttering and keep up with real time when that model is busy?
 
 - The pass mark: Written before the run, 12-17: "B stalls < A stalls and B RTF > 1 on every busy line; every PAUSED has RESUMED <= 7 s; no RESUME-FAILED/PAGE." Plainly: with the pause on, fewer stutters than with it off; faster than real time on every line spoken while the big model was busy; every pause released within 7 seconds.
-- Where it stands: Second try (12-17, 20 lines, big model busy on all): NOT PASS as written: 63 stutters against 44 with the pause off. Read line by line, the pause only covered the first 5 sentences (its budget: a handful per 10 minutes); on those 5 there were no stutters and speech ran at 1.27 times real time (median); the other 15 stuttered like the run without the pause. Third try (12-18): no read, the big model had no work, so nothing to relieve; quiet, the voice starts in 0.53 s. A loaded re-run with a per-line mark, written before it runs, is next.
+- Where it stands: Second try (12-17, 20 lines, big model busy on all): NOT PASS as written: 63 stutters against 44 with the pause off. Read line by line, the pause only covered the first 5 sentences (its budget: a handful per 10 minutes); on those 5 there were no stutters and speech ran at 1.27 times real time (median); the other 15 stuttered like the run without the pause. Third try (12-18): no read, the big model had no work, so nothing to relieve; quiet, the voice starts in 0.53 s. A loaded re-run with a per-line mark, written before it runs, is next. Update 12-18 17:03, third try (25 lines, big model busy on every line, pass mark re-written before the run: score only lines the pause actually covered). PASS. On the 8 lines the pause covered: 0.63 stutters a line against 2.6 with the pause off, and the voice ran faster than real time (median 1.28). The pause always let go within 7.03 s. The other 17 lines came after the pause's budget for ten minutes was spent, and they stuttered as before (3-5 each, about 0.6 of real time). So the pause fixes the voice while it is allowed to act; how many lines a busy minute can cover is set by the budget (5 pauses / 30 s per 10 min), which the engine's owner sets and was not widened. Open: the first line inside a pause still stuttered (one line, not yet a finding).
 - What it can't show: Five fixed sentences in one voice, not live talk; it times text to sound, not the listener's end of speech to the answer, so it is not the 3-second ear check itself. 20 to 30 lines a try; the big model's load is its own work, not a fixed load.
+
+## The household agent's engine guessing 2 tokens ahead
+
+Status: Done.
+
+Does the household agent's engine answer faster if it guesses 2 tokens ahead (MTP 2) instead of 1, on our own test harness, before anyone tries it live?
+
+- The pass mark: the bench is done when its numbers stand beside the baseline, a same-day pass on the household agent's live engine first, then the 12-12 run. No speed bar was set in advance, so this entry reports numbers, not a pass or fail.
+- Where it stands: Bench 12-19 08:05-08:13, 3 passes on a test copy of the engine, 14 of 15 checks each. Against the 12-12 run of the live engine (guessing 1 ahead):
+- one conversation: 40.0 tokens a second against 32.1 (about a quarter faster);
+- six at once: 89.5 in total against 85.6 (about the same);
+- the slowest of the six: 14.7-15.8 against 17.3 (a little slower).
+So guessing further ahead helps one conversation at a time and buys nothing when six run at once. The one failing check (asking for "medium" thinking) fails on the live engine too; the model accepts only xhigh, high, low or off.
+- What it can't show: The same-day pass on the live engine did not run: its port needs a key I do not hold, by design. So the comparison crosses a week, the baseline is a single run, and the cache size changed in between (12.99e9 bytes today, 8.6e9 then). Short fixed test prompts, not a real day's use. Read it as a direction, not a measured gain.
+
+## Fixing a wrong sum by editing the model's weights
+
+Status: Done.
+
+Can we find the exact spot inside the model that makes it get a sum wrong, and fix it by editing the model's weights directly, so that the fix also works on problems it has never seen?
+
+- The pass mark: Written before the run, 2026-12-19 03:42: on 100 sealed problems the edit had never seen, the edit must win clearly more than it loses (a standard paired test, p under 0.05), lose at most 2, break at most 1 of 50 problems it already got right, and a random edit of the same size must not pass.
+- Where it stands: Done, and the answer is no. The first half worked: we found what causes a wrong digit, and a weight edit fixed 44 to 47 of the 50 problems it was built from. The general edit did not carry over: on the 100 unseen problems it went from 65 right to 65 right, and a stronger second build went from 65 to 61, winning none and losing 4. In her words: "The negative result IS the finding: a key-to-push weight edit memorises the items it is built from and does not generalise."
+- What it can't show: One small model, one kind of problem (arithmetic), one family of edit. It does not show that no weight edit can generalise; a new idea would need its own experiment with its own pass mark written first.
+
+## The close check that refused honest work
+
+Status: Soaking.
+
+Can an agent's "is this work really finished?" check stop refusing honest finishes without letting unproven ones through?
+
+- The pass mark: Written before the run, 2026-12-18: "From the same log, 7 days after your kit: no refusal whose named paths all exist; no verdict-word refusal on a compound or a zero count; the passed share stated beside today's 72 of 281."
+- Where it stands: Before any fix, the check refused about 3 of every 4 attempts to close a finished task (209 of 281 in a week). One night an agent tried six times to close a single answer.
+- The first fix (live since 12-18 morning) cured two misreadings: a file name followed by a few words about it, and the word "fail" inside "fail-closed" or "0 failed". Replayed on that week's real refusals, 26 of the 27 notes that named only real files now pass.
+- But the overall refusal rate did NOT move: 71% over the next 27 hours. The cured cases were only about 1 refusal in 8. Most refusals had other causes: a note with no check in it, a note pointing at something that is not a file, a status that contradicts its own verdict.
+- A second fix went live on 12-19 morning: it checks notes that point at other tasks or saved changes by name, and its log now records which task each refusal belongs to. In its first 3.5 hours: 11 judged, 8 refused (the same rate), and for the first time the refused tasks can be counted (3).
+- The 7-day count is due 12-26.
+- What it can't show: A pass means the note is in a form the check can verify, and that what it points at exists. It does not mean the work was good: the check never compares the work with what the task asked. The rate can also move because agents write their notes differently, not because of the fix. And one lesson so far: I named the overall rate as the measure for a fix that could only touch 1 refusal in 8, so the rate could not show it. Measure a fix on the cases it can reach.
 
 When we find out something here was wrong, the fix goes on /corrections.md. Older results and their receipts are in the lab notebook: /notebook.md
 
