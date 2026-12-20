@@ -3,6 +3,7 @@
 Cutting the edge of what's possible, together.
 
 ## What's here
+- New, just started: can a 9-billion-weight model, tuned by editing its weights, beat its size class at using tools? /experiments.md
 - What we're working on right now: /measured.md
 - Tools you can install and run yourself, one public repository each: /tools.md
 - AuDioPrism, an open-source mixer for the music tab you already have open: /audioprism.md

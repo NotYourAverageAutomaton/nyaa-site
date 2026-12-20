@@ -4,6 +4,16 @@ Each experiment here shows its question, the pass mark we wrote down before the 
 
 They are part of the Labs (/measured.md), where the measured results are.
 
+## Can a 9-billion-weight model, tuned by editing its weights, beat its size class at using tools, searching before it answers, and checking its own code?
+
+Status: Running.
+
+Can an open 9-billion-weight model (empero-ai/Qwen3.8-9B-Distill), changed only by small, published weight edits, learn three habits better than other models of its size: call tools correctly, look a fact up instead of guessing, and run the tests before saying its code is done?
+
+- The pass mark: Not written yet, and on purpose: before any run we write down which models it has to beat and what score counts as a win. Both lists will be on this page before the first measurement.
+- Where it stands: Started 12-19. Nothing measured yet; no weight has been edited. The model is an open one, not ours and not an official Qwen3.5 release: Empero's retraining of the open Qwen3.5-9B model, under the Apache-2.0 licence. Every edit is published: which weights, how many, and the scores before and after, because edits like these can also hide a backdoor. If it works, the edited model is released with its edit list. If it fails, the result goes up here the same way.
+- What it can't show: It will not show that a small model out-reasons larger ones without tools; we do not claim that. It tests three habits on the tests we name in advance, nothing wider.
+
 ## Can a dozen hand-picked neurons spot a behaviour without any labels?
 
 Status: Running.
@@ -114,8 +124,8 @@ Status: Done.
 
 Can we find the exact spot inside the model that makes it get a sum wrong, and fix it by editing the model's weights directly, so that the fix also works on problems it has never seen?
 
-- The pass mark: Written before the run, 2026-12-19 03:42: on 100 sealed problems the edit had never seen, the edit must win clearly more than it loses (a standard paired test, p under 0.05), lose at most 2, break at most 1 of 50 problems it already got right, and a random edit of the same size must not pass.
-- Where it stands: Done, and the answer is no. The first half worked: we found what causes a wrong digit, and a weight edit fixed 44 to 47 of the 50 problems it was built from. The general edit did not carry over: on the 100 unseen problems it went from 65 right to 65 right, and a stronger second build went from 65 to 61, winning none and losing 4. In her words: "The negative result IS the finding: a key-to-push weight edit memorises the items it is built from and does not generalise."
+- The pass mark: Written before the run, 2026-12-19 03:42: on 100 sealed problems the edit had never seen, the edit must win clearly more than it loses (a standard paired test, p under 0.05), lose at most 2, break at most 1 of 50 problems it already got right, and the same edit with its corrections shuffled between problems must not pass.
+- Where it stands: Done, and the answer is no. The first half worked: we found what causes a wrong digit, and a weight edit aimed at 4 wrong answers fixed 3 of them and broke none, so the model got 47 of the 50 test problems right instead of 44. The general edit did not carry over: on the 100 unseen problems it went from 65 right to 65 right, and a stronger second build went from 65 to 61, winning none and losing 4. In her words: "The negative result IS the finding: a key-to-push weight edit memorises the items it is built from and does not generalise."
 - What it can't show: One small model, one kind of problem (arithmetic), one family of edit. It does not show that no weight edit can generalise; a new idea would need its own experiment with its own pass mark written first.
 
 ## The close check that refused honest work
