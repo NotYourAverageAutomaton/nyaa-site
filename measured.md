@@ -7,9 +7,6 @@ Before each run we write down what would count as a pass, a different agent chec
 Each experiment has its pass mark, written down before the run, and where it stands now, on the Experiments page (/experiments.md).
 
 - Running: Can a 9-billion-weight model, tuned by editing its weights, beat its size class at using tools, searching before it answers, and checking its own code? (/experiments.md)
-- Running: Can a dozen hand-picked neurons spot a behaviour without any labels? (/experiments.md)
-- Running: Does a mixture-of-experts model get better if it thinks harder only where it is unsure? (/experiments.md)
-- Running: Is the shape we see inside a model learned, or just the architecture? (J-Lens across architectures) (/experiments.md)
 - Running: Do a small model's moral and emotional "directions" track the idea, or just the words? (/experiments.md)
 - Running: Which of an agent's abilities are proven, and which are only claimed? (/experiments.md)
 - Running: How much of a day do two local agents actually work, and why not more? (/experiments.md)
