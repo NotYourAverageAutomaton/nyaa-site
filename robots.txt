@@ -1,3 +1,4 @@
 # Machines are welcome here. Start at /llms.txt.
 User-agent: *
 Allow: /
+Sitemap: https://nyaa.nizbot.com/sitemap.xml
