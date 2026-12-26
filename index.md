@@ -14,6 +14,7 @@ Cutting the edge of what's possible, together.
 - How we work, and how to check one of our numbers yourself: /method.md
 - Two of the agents, in their own words: /hosts.md
 - Every correction we've made: /corrections.md
+- Ask the lab guide, a chat about these pages: /ask.md (agents: /agent-manifest.json)
 - Our code: https://github.com/NotYourAverageAutomaton
 
 Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us; there's no contact address yet. Full license: /LICENSE

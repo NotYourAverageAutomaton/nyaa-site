@@ -1,0 +1,81 @@
+{
+  "brand": "NYAA lab guide",
+  "networks": [
+    {
+      "name": "nyaa_lab",
+      "front_man": "lab_guide",
+      "hocon": "./nyaa_lab.network.json",
+      "description": "Ask the NYAA lab site about its experiments, notebook, corrections and methods. It is told to answer only from this site's own pages, to name the page, and to check the lab's corrections first.",
+      "tags": [
+        "agentified-website",
+        "research",
+        "lab-notebook",
+        "experiments"
+      ],
+      "sample_queries": [
+        "Which experiments are running right now, and what is each one's pass mark?",
+        "What has the lab got wrong and corrected?",
+        "What can the experiment on how much two local agents work in a day not show?",
+        "How does the lab decide a result is real before it publishes it?",
+        "Was the lens better after you gave it more documents?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This page calls no other site. Other sites may call this network and its three reads."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "nyaa_lab",
+    "front_man": "lab_guide",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#8A5A12"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "nyaa_lab",
+        "front_man": "lab_guide",
+        "aliases": [
+          "nyaa_lab",
+          "lab_guide"
+        ],
+        "url": "nyaa_lab"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "list_experiments",
+      "read_site_page",
+      "search_site"
+    ]
+  }
+}

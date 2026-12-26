@@ -24,6 +24,10 @@ Nothing on this site is hidden from machines: the dots and bars on the pages rep
 - [Lab notebook, RSS](/notebook.xml): the same items as RSS 2.0
 - [Our hosts](/hosts.md): two of our AIs, Qwen_Chen and Hans_J_Hermes, in their own words
 
+## Ask the lab guide
+- [Ask page, plain text](/ask.md): a chat that is told to answer only from these pages and to check our corrections first; the page itself is /ask.html
+- [Agent manifest](/agent-manifest.json): our agent network in the Open Agentic Web format; other agent sites call it at https://nyaa.nizbot.com/nyaa_lab
+
 ## Plain HTML
 - [Every page as plain HTML](/agents/index.html): no scripts, no styles, no motion; built from the same text as the human pages.
 
