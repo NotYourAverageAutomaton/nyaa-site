@@ -21,9 +21,9 @@ Figure: How we test a small liquid network that steers a body: what it gets and 
 ## Where we are
 
 - 2026-10-08: Simulation: the learning network reached 0.8 against 0.02 for a frozen copy. A shuffled-reward control scored 0.12, so the learning comes from the reward. Cost: 110 microseconds a tick on a CPU. Limit: at our first initial scale, under a weak error in the right direction, more learning made it worse; a smaller initial scale (std 0.1) fixed that on 6 of 8 seeds, and 8 of 8 then learned.
-- 2026-11-05: A real body: steering passed four of its five pass marks. The fifth failed because that test measured how hard the target was, not learning. We also found that every earlier in-game learning run had a reward of exactly zero (two reads with no tick between them). Those runs are void. (Real body: captures coming.)
-- 2026-11-05 to 11-06: After the fix: with a planted 45-degree twist in its controls, the frozen network reached 0 targets and the learning one about 50 per 5,000 ticks, 4 of 4 repeats. At 60 degrees it also passed, but by 60,000 ticks it had recovered only 8 to 21% of its untwisted rate. (Real body: captures coming.)
-- 2026-11-13: New courses: frozen, on new 8-waypoint courses, it reached 96% of waypoints against 100% for the reference, and stayed within 10 points of it on all 5 seeds. We had predicted it would fail at sharp turns; it did not. Its paths were 1.66 times longer, and resetting its memory at each waypoint did just as well, so this test does not show that its memory helps. (Real body: captures coming.)
+- 2026-11-05: A real body: steering passed four of its five pass marks. The fifth failed because that test measured how hard the target was, not learning. We also found that in every earlier in-game learning run the reward was zero on nearly every tick (two reads with no tick between them). Those runs are void.
+- 2026-11-05 to 11-06: After the fix: with a planted 45-degree twist in its controls, the frozen network reached 0 targets and the learning one about 50 per 5,000 ticks, 4 of 4 repeats. At 60 degrees, the first valid runs of 20,000 ticks, four of them, showed no recovery at all. The longer runs after them passed, but by 60,000 ticks the network had recovered only 8 to 21% of its untwisted rate.
+- 2026-11-13: New courses: frozen, on new 8-waypoint courses, it reached 96% of waypoints against 100% for the reference, and stayed within 10 points of it on all 5 seeds. We had predicted it would fail at sharp turns; it did not. Its paths were 1.66 times longer, and resetting its memory at each waypoint did just as well, so this test does not show that its memory helps. We ran the same courses four more times in December: 95.0 to 96.25%. In two of the four, the same one of the five seeds was more than 10 points behind the reference.
 
 ## What's next
 
@@ -31,7 +31,7 @@ Next, before any terrain: compare it with plain networks of the same size and a 
 
 ## Evidence
 
-Code and simulation logs are public: https://github.com/NotYourAverageAutomaton/liquid-minecraft (GPL-3.0), with a table from each claim to its file. The real-body run captures are coming; until they are in that repo, the real-body results above are marked "captures coming". Every result above comes from a test whose pass marks were written before it ran.
+Code, simulation logs and the real-body run captures are public: https://github.com/NotYourAverageAutomaton/liquid-minecraft (GPL-3.0), with a table from each claim to its file. One command there, python3 captures/check_claims.py, recounts the real-body numbers. Every result above comes from a test whose pass marks were written before it ran.
 
 Corrections: /corrections.md
 

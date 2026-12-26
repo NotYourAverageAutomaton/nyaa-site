@@ -2,6 +2,14 @@
 
 When we get a number or a sentence wrong, the fix goes here and on the page where we made the mistake. We don't edit the mistake away. The J-Lens repo keeps its own table of corrections in CLAIMS.md, and we've copied it below word for word. https://github.com/NotYourAverageAutomaton/j-lens/blob/main/CLAIMS.md
 
+## Minecraft: a reward that was not exactly zero (2026-12-25)
+
+What we said. Our Minecraft page said that every earlier in-game learning run had a reward of exactly zero. It also left out four runs.
+
+What is true. The reward was zero on nearly every tick, not on all. In the steering test of 2026-11-05 it could be other than zero on the one tick after each target. The test had two learning runs, which reached 338 and 342 targets. The overall size of their weights ended 0.13% and 0.47% away from where it would have gone without any reward. In the four void runs at 60 degrees, exactly zero is right. All of these runs stay void for learning. The runs we left out: at 60 degrees, the first valid runs of 20,000 ticks, four of them, showed no recovery at all. We found both when we got the captures ready for everybody to read.
+
+Where: /minecraft.md, under 2026-11-05 and 2026-11-05 to 11-06
+
 ## J-Lens Stage 2: the wrong measure, and a forecast we had not tested (2026-11-18)
 
 What we said. Our J-Lens page described Stage 2 as the test of whether more data improves the Jacobian lens, and its chart drew fitted curves past 22 documents, marked as fits, not data. Its pass mark was set on next-word agreement (KL).
