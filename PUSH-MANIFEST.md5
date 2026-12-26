@@ -8,7 +8,7 @@ bb9078d1d397d45f697185655b98c5f2  .well-known/nsdeploy-agent.json
 bb9078d1d397d45f697185655b98c5f2  agent-mcp.json
 c47989df80f32a2f32a484e23233ed9e  agents.md
 74128e76755c25726bfc402555db5a27  agents/agents.html
-6003994882bfc4f244fedd3b8fc2cf57  agents/audioprism.html
+ce3a6ee2da14d0a5ad1b5f62a1ecdc78  agents/audioprism.html
 98377017ce37c2c167cebb5ee3136883  agents/contribute.html
 560a1e64af34e0a52235145c7488f98a  agents/corrections.html
 cc26f7c8e281536d938fdaf9898cf2ec  agents/decay.html
@@ -48,8 +48,8 @@ f76c548b79064ded0e6ff5af0ef439cb  assets/js/scene-method.js
 8671899bdce3e599007fa641803b9d1f  assets/js/stage.js
 eb8549863a97355411c3259a3f93b8e1  assets/vendor/three.r128.min.js
 95c4aad9efdcee04d097e6138693d5f4  assistant.css
-6e6622ec81d199b905cbd6da9b3ecabc  audioprism.html
-1f56751fd20c0ca8031117c080e8abd8  audioprism.md
+8821648bca4556fe2adc1d4156af582a  audioprism.html
+7decaeb52d5189701b73d5b913b1662c  audioprism.md
 c0b54ebb4bbb09bc38bb5187c70b1b7d  bridge/action-bridge.html
 22411a58ef349622b7328cfc2c33a0e8  bridge/agent-manifest.json
 8a8b80cb2d2acb8d00d7c2871c5ddf03  bridge/bridge-actions.js

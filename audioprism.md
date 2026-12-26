@@ -6,6 +6,8 @@ AuDioPrism is a free, open-source mixer for the music tab you already have open.
 
 The easiest way is the Chrome Web Store: https://chromewebstore.google.com/detail/audioprism/hmnmmjgdkafjgeoocljkljpnlbgainfg
 
+Its own site, with help and the privacy page: https://audioprism.nizbot.com/
+
 Source and issues on GitHub: https://github.com/TheOneTrueNiz/AuDioPrism
 
 Privacy policy: https://github.com/TheOneTrueNiz/AuDioPrism/blob/main/PRIVACY.md
