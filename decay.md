@@ -44,7 +44,7 @@ These are only the papers our method actually uses. For each one: what we took f
    Took: memory as numbered objects that can be folded away with a pointer left behind, and fetched back when needed.
    Different: we test whether a folded decision is actually fetched back when asked, which the paper does not measure, on made-up dialogue rather than tool-heavy sessions.
 2. Guanghui Min, Liang Wu, Mingjia Shi, Yinhan He, Mayank Darbari, Liangjie Hong, Chen Chen. Adapting Context Compression for Long-Horizon Agents with Counterfactual Continuations. arXiv, 2026. https://arxiv.org/abs/2609.36526
-   Took: damage from summarising concentrates at a few compaction steps, so we check memory after each step.
+   Took: damage from summarizing concentrates at a few compaction steps, so we check memory after each step.
    Different: we only check after each step; we do not rerun alternative continuations as the paper does.
 
 Further reading: Zhang et al., MedGraph: Maintaining Patient State with Graph Memory for Long-Term Medical Dialogue, arXiv, 2026 (read for our next design; not used yet). https://arxiv.org/abs/2611.08433

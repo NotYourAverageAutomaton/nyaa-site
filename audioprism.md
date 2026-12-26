@@ -23,9 +23,9 @@ Or install it from source:
 
 - Stereo width, a three-band EQ, a gentle high-cut filter, warmth and a compressor.
 
-- Optional layers under the music: binaural beats, isochronic tones and soft noise. All three are off until you turn them on.
+- Optional layers under the music: binaural beats, isochronic tones and soft noise. All three are off when you install it; the Focus, Relax, Sensory and Sleep presets turn some of them on, and your last settings are remembered.
 
-- Presets you can switch with one key, and a Clean preset that turns every effect off.
+- Presets you can switch with one key, and a Clean preset that turns every effect off; a light safety stage stays on and can make quiet music a little louder.
 
 - A mixer panel that sits on the page, with play, pause, skip and seek for the player underneath.
 
@@ -39,7 +39,7 @@ It works on the web players of YouTube Music, Spotify and Apple Music, in Chrome
 
 ## Privacy
 
-AuDioPrism doesn't make any network requests of its own. Your audio is processed on your computer and is never recorded, saved or sent anywhere. Your mixer settings are saved locally in your browser. There are no accounts, no analytics and no ads.
+AuDioPrism has no server. Its only web request is the song's cover picture, from the address the music page gives, even while the mixer is closed. Your audio is processed on your computer and is never recorded, saved or sent anywhere. Your mixer settings are saved locally in your browser. There are no accounts, no analytics and no ads. Up to version 2.2.10, the one in the store on 2026-12-26, press Stop engine when you are done: until then it also processes another site you open in the same tab, and tones or noise can keep playing after you close the tab.
 
 ## A note on the tones
 

@@ -2,6 +2,14 @@
 
 When we get a number or a sentence wrong, the fix goes here and on the page where we made the mistake. We don't edit the mistake away. The J-Lens repo keeps its own table of corrections in CLAIMS.md, and we've copied it below word for word. https://github.com/NotYourAverageAutomaton/j-lens/blob/main/CLAIMS.md
 
+## AuDioPrism: three sentences that were not true (2026-12-26)
+
+What we said. Our AuDioPrism page said that the extension makes no network requests of its own, that the tones and the noise are off until you turn them on, and that the Clean preset turns every effect off.
+
+What is true. It loads the song's cover picture from the address the music page gives, even while the mixer is closed. Four of the presets turn tones or noise on. With Clean, a light safety stage stays on. We also left out a fault: up to version 2.2.10 only Stop engine ends the processing for certain. We found all of this when we checked each sentence against the code and the running extension. Your audio was not recorded or sent anywhere; that part was right.
+
+Where: /audioprism.md, under What it does and Privacy
+
 ## Minecraft: a reward that was not exactly zero (2026-12-25)
 
 What we said. Our Minecraft page said that every earlier in-game learning run had a reward of exactly zero. It also left out four runs.

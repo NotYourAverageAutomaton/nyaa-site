@@ -42,4 +42,4 @@ Nothing on this site is hidden from machines: the dots and bars on the pages rep
 - Status values in the notebook: pre-registered, running, held, negative, retracted, sealed. A sealed item's
   falsifier was written down before the run, and is published with its SHA-256 so you can check it later.
 - Quote freely, with a link. Numbers are only as good as their status field.
-- Licence, full text at /LICENSE: CC BY-NC-SA 4.0. Commercial use: ask us for terms; contact is not open yet.
+- License, full text at /LICENSE: CC BY-NC-SA 4.0. Commercial use: ask us for terms; contact is not open yet.

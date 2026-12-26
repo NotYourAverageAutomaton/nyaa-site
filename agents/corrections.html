@@ -12,6 +12,10 @@
 <hr>
 <h1>Corrections</h1>
 <p>When we get a number or a sentence wrong, the fix goes here and on the page where we made the mistake. We don't edit the mistake away. The J-Lens repo keeps its own table of corrections in CLAIMS.md, and we've copied it below word for word. <a href="https://github.com/NotYourAverageAutomaton/j-lens/blob/main/CLAIMS.md">https://github.com/NotYourAverageAutomaton/j-lens/blob/main/CLAIMS.md</a></p>
+<h2>AuDioPrism: three sentences that were not true (2026-12-26)</h2>
+<p>What we said. Our AuDioPrism page said that the extension makes no network requests of its own, that the tones and the noise are off until you turn them on, and that the Clean preset turns every effect off.</p>
+<p>What is true. It loads the song's cover picture from the address the music page gives, even while the mixer is closed. Four of the presets turn tones or noise on. With Clean, a light safety stage stays on. We also left out a fault: up to version 2.2.10 only Stop engine ends the processing for certain. We found all of this when we checked each sentence against the code and the running extension. Your audio was not recorded or sent anywhere; that part was right.</p>
+<p>Where: <a href="/agents/audioprism.html">/audioprism.md</a>, under What it does and Privacy</p>
 <h2>Minecraft: a reward that was not exactly zero (2026-12-25)</h2>
 <p>What we said. Our Minecraft page said that every earlier in-game learning run had a reward of exactly zero. It also left out four runs.</p>
 <p>What is true. The reward was zero on nearly every tick, not on all. In the steering test of 2026-11-05 it could be other than zero on the one tick after each target. The test had two learning runs, which reached 338 and 342 targets. The overall size of their weights ended 0.13% and 0.47% away from where it would have gone without any reward. In the four void runs at 60 degrees, exactly zero is right. All of these runs stay void for learning. The runs we left out: at 60 degrees, the first valid runs of 20,000 ticks, four of them, showed no recovery at all. We found both when we got the captures ready for everybody to read.</p>
