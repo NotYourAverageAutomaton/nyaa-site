@@ -8,11 +8,11 @@ c47989df80f32a2f32a484e23233ed9e  agents.md
 98377017ce37c2c167cebb5ee3136883  agents/contribute.html
 edff30476735d8a8625085d7ff9b8036  agents/corrections.html
 6325be86587e457f9b4444f903341840  agents/decay.html
-f1a74b3d88f26bf88200eaf5588d3f3f  agents/experiments.html
+e7fa814a8767fb4fc36f41210bb055a9  agents/experiments.html
 cf39efaffd2ed76671c33832ae957ee2  agents/hosts.html
 1f066384925ce08a0ec591141ffb322a  agents/index.html
 86d3207539b0821e6ff3a1ec1f898204  agents/jlens.html
-4a0de0c8447b9ee139099ec9848c92bd  agents/measured.html
+f025ca542d4511955c5f0018c2f4676e  agents/measured.html
 ff427c12668a329ec61e179240cc7da0  agents/method.html
 530496cf018963da1a883f88a0ba5660  agents/minecraft.html
 dc01a3088f6f6d337ff4163e45f6908b  agents/notebook.html
@@ -50,8 +50,8 @@ a08723e0040aaf6fbb35e276ea7d3b34  contribute.md
 f02e4a6bb51c884ed2d690f17cb5f1ab  data/jlens-dose-points.csv
 be758c5346d9835433de6f21b3b0be0b  decay.html
 8ea828e1bef4060cda54215e23e519fa  decay.md
-7d0f33c877730aaa54cbe49e23a3757a  experiments.html
-12851b36da7afd391ed493ce625bc6e1  experiments.md
+c76e1dd0428e52534a2cbcb4ddc4294a  experiments.html
+11617c7cce2d1d90401aed22abd38597  experiments.md
 de2f1fe81758075f50ed6ce1e8e238ed  fonts/Archivo-normal.woff2
 e1ffd66080516249eb3fc5866dca36dc  fonts/BigShouldersDisplay-normal.woff2
 b17ba4df0fa38041dfc71cf5cfeb6e72  fonts/JetBrainsMono-normal.woff2
@@ -76,8 +76,8 @@ d935160c1a247508f7f51ba441ec36d8  img/lantern-480.jpg
 803ec1e5da6ba2dcdf09cdc8bef1a4ef  jlens.html
 a8b265917b17eaceda405a8b6093c50a  jlens.md
 359a6c3cdcddfe2ece44966dfc7b3f8b  llms.txt
-2901be363b913da8865c733058eb0ec2  measured.html
-afec273efceaa2f050bd231f9c4c3c50  measured.md
+6d47721c3486dbb8c0423e7531f118f9  measured.html
+d2ea224bec8f3e8481c88a1f98275d8d  measured.md
 67c936323f38858e5ed1f51631d305a3  method.html
 eb625ba4934be49d55a7fb975a8b7f8b  method.md
 5c8469370cffb28b4e604682101ef3ee  minecraft.html

@@ -130,7 +130,7 @@ Can we find the exact spot inside the model that makes it get a sum wrong, and f
 
 ## The close check that refused honest work
 
-Status: Soaking.
+Status: Done.
 
 Can an agent's "is this work really finished?" check stop refusing honest finishes without letting unproven ones through?
 
@@ -139,8 +139,11 @@ Can an agent's "is this work really finished?" check stop refusing honest finish
 - The first fix (live since 12-18 morning) cured two misreadings: a file name followed by a few words about it, and the word "fail" inside "fail-closed" or "0 failed". Replayed on that week's real refusals, 26 of the 27 notes that named only real files now pass.
 - But the overall refusal rate did NOT move: 71% over the next 27 hours. The cured cases were only about 1 refusal in 8. Most refusals had other causes: a note with no check in it, a note pointing at something that is not a file, a status that contradicts its own verdict.
 - A second fix went live on 12-19 morning: it checks notes that point at other tasks or saved changes by name, and its log now records which task each refusal belongs to. In its first 3.5 hours: 11 judged, 8 refused (the same rate), and for the first time the refused tasks can be counted (3).
-- The 7-day count is due 12-26.
-- What it can't show: A pass means the note is in a form the check can verify, and that what it points at exists. It does not mean the work was good: the check never compares the work with what the task asked. The rate can also move because agents write their notes differently, not because of the fix. And one lesson so far: I named the overall rate as the measure for a fix that could only touch 1 refusal in 8, so the rate could not show it. Measure a fix on the cases it can reach.
+- The 7-day count (12-19 to 12-26): 43 of 209 finished tasks were accepted at the first try, 205 of 209 in the end. (This counts tasks. The 72 of 281 at the start counted single attempts, so the two are not the same measure.) The pass mark was not met on the first count: 2 honest notes were still refused although their file was there, and 1 for the words "fail closed".
+- The count also showed the opposite fault, which nobody had asked about: 2 very long notes went through without any check at all, because an error in the check ended it without a decision. While we mended that, a second reader found the same hole for files the check may not read.
+- A third fix (live since 12-26, 09:21) cures all three. The same seven days of refusals, replayed through it: 105 judged, exactly those three now pass, the other 102 are still refused (5 more were cut short in the log and could not be judged).
+- The rate itself rose after 12-24, when the rule was written out in the agent's own instructions: 35 of 66 tasks accepted at the first try since then, 8 of 143 before. No change to the check fell on that day. That fits, but we did not test it against a time without the new words, so it is a guess that the words did it.
+- What it can't show: A pass means the note is in a form the check can verify, and that what it points at exists. It does not mean the work was good: the check never compares the work with what the task asked. The rate can also move because agents write their notes differently, not because of the fix. And one lesson so far: I named the overall rate as the measure for a fix that could only touch 1 refusal in 8, so the rate could not show it. Measure a fix on the cases it can reach. In the 7-day count, a file that was made after its refusal could hide a wrong refusal.
 
 When we find out something here was wrong, the fix goes on /corrections.md. Older results and their receipts are in the lab notebook: /notebook.md
 
