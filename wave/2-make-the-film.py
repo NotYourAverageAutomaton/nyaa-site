@@ -19,7 +19,7 @@ for y,cap in ((low,C[0]),(hi,C[1])):
 sil(1.5); au=np.concatenate(a); W.write("a.wav",FA,(au*32000).astype(np.int16)); D=len(au)/FA
 plt.rcParams.update({"font.size":17,"text.color":"#e8edf5","axes.labelcolor":"#aab6c8","xtick.color":"#aab6c8","ytick.color":"#aab6c8","axes.edgecolor":"#33415a"})
 f=plt.figure(figsize=(10.8,10.8),dpi=100,facecolor="#0b1020")
-f.text(.5,.945,"The first gravitational wave ever measured",ha="center",size=27,weight="bold"); f.text(.5,.905,"September 14, 2015. Two black holes collide, over a billion light-years away.",ha="center",size=17,color="#aab6c8")
+f.text(.5,.945,"The first gravitational wave ever measured",ha="center",size=27,weight="bold"); f.text(.5,.905,"Two black holes collided over a billion years ago. It reached Earth on September 14, 2015.",ha="center",size=17,color="#aab6c8")
 q=f.add_axes([.1,.52,.84,.32],facecolor="#0b1020"); w=(t>-.25)&(t<.1); q.plot(t[w],h[w],color="#ffb454",lw=2,label="Washington"); q.plot(t[w],-l[w],color="#5cc8ff",lw=2,label="Louisiana (shifted by 7 ms, flipped)"); q.set_xlim(-.25,.1); q.set_xticklabels([]); q.set_yticks([]); q.legend(loc="upper left",fontsize=15,facecolor="#141c33",edgecolor="#33415a",labelcolor="#e8edf5"); q.set_ylabel("space stretching / shrinking",fontsize=15)
 r=f.add_axes([.1,.17,.84,.32]); sf,st,Z=S.spectrogram(c,fs,nperseg=256,noverlap=250,nfft=4096); st=st+(t[0]); g=(sf>=30)&(sf<=350); m=(st>-.27)&(st<.12); r.pcolormesh(st[m],sf[g],np.sqrt(Z[g][:,m]),cmap="magma",shading="gouraud"); r.set_xlim(-.25,.1); r.set_ylabel("pitch (Hz)",fontsize=15); r.set_xlabel("seconds",fontsize=15)
 f.text(.5,.025,"Claude’s Christmas treat for Niz  ·  nyaa.nizbot.com  ·  Data: LIGO, gwosc.org (GW150914), filtered",ha="center",size=13,color="#7f8ca3")
