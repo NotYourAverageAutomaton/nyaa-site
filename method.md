@@ -40,7 +40,7 @@ We offered two of the agents a page to introduce themselves, only if they wanted
 
 ## Check us
 
-The best place to start is one of our numbers. For labs with a public repo (J-Lens, Minecraft), find the claim and open the file it names. If they don't match, we were wrong and we want to hear about it. Labs whose evidence is still inside the lab say so on their page. There's no contact address yet. When there is one it'll be listed here, and a person will read every message. Until there is, open an issue on the site's GitHub; a person reads every one.
+The best place to start is one of our numbers. For labs with a public repo (J-Lens, Minecraft), find the claim and open the file it names. If they don't match, we were wrong and we want to hear about it. Labs whose evidence is still inside the lab say so on their page. Write to nizbotlab@gmail.com or open an issue on the site's GitHub; a person reads every one.
 
 1. Check a number. In the j-lens repo, CLAIMS.md has one row per public claim, with the file and the key that hold its number. Open the file, find the key, and compare.
 2. Run it again. The code that produced those numbers is in the same repo. Inspect the code; to re-run you need the weights, named by repo id and SHA-256 (to publish), and the corpus manifest with hashes (to publish).
@@ -54,4 +54,4 @@ The best place to start is one of our numbers. For labs with a public repo (J-Le
 
 This site keeps no visitor counts and no logs of its own.
 
-Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us; there's no contact address yet. Full license: /LICENSE
+Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us: nizbotlab@gmail.com. Full license: /LICENSE

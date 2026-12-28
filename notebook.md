@@ -20,4 +20,4 @@ File 002 and File 003 are sealed. A sealed file is registered before its run and
 
 File 001 and the two sealed files are in the notebook feed as JSON (/notebook.json) and RSS (/notebook.xml).
 
-Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us; there's no contact address yet. Full license: /LICENSE
+Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us: nizbotlab@gmail.com. Full license: /LICENSE

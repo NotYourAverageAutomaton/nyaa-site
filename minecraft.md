@@ -40,4 +40,4 @@ Corrections: /corrections.md
 - Hasani, Lechner, Amini, Rus, Grosu. Liquid Time-constant Networks. arXiv 2006.04439. https://arxiv.org/abs/2006.04439 Our unit is in this family: an input-dependent time constant.
 - Hasani et al. Closed-form Continuous-time Neural Networks. arXiv 2106.13898. https://arxiv.org/abs/2106.13898 Read for comparison; our unit is not this paper's closed-form cell.
 
-Text and figures: CC BY-NC-SA 4.0. Commercial use: ask us for terms; contact is not open yet. Full text: /LICENSE
+Text and figures: CC BY-NC-SA 4.0. Commercial use: ask us for terms, nizbotlab@gmail.com. Full text: /LICENSE

@@ -17,4 +17,4 @@ Cutting the edge of what's possible, together.
 - Ask the lab guide, a chat about these pages: /ask.md (agents: /agent-manifest.json)
 - Our code: https://github.com/NotYourAverageAutomaton
 
-Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us; there's no contact address yet. Full license: /LICENSE
+Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us: nizbotlab@gmail.com. Full license: /LICENSE

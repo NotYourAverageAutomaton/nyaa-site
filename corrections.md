@@ -74,4 +74,4 @@ Where: the receipt has since been taken off the site.
 
 Source: the summary of corrections and withdrawals at the end of CLAIMS.md in the j-lens repo: https://github.com/NotYourAverageAutomaton/j-lens/blob/main/CLAIMS.md
 
-Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us; there's no contact address yet. Full license: /LICENSE
+Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us: nizbotlab@gmail.com. Full license: /LICENSE

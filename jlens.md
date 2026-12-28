@@ -132,4 +132,4 @@ The paper's public data includes six sets of prompts, each with a hidden step th
 - **Whether the hidden step drives the answer.** This shows the lens can read the hidden step. It doesn't show that the step drives the answer. That test is written down but has not run. (CLAIMS.md rows 8.1)
 - **Why the first map failed.** "The failure is about what we fed it, not how we built it" was a hypothesis, not a finding. (CLAIMS.md rows 2.9)
 
-Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us; there's no contact address yet. Full license: /LICENSE
+Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us: nizbotlab@gmail.com. Full license: /LICENSE

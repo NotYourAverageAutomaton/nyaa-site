@@ -49,4 +49,4 @@ These are only the papers our method actually uses. For each one: what we took f
 
 Further reading: Zhang et al., MedGraph: Maintaining Patient State with Graph Memory for Long-Term Medical Dialogue, arXiv, 2026 (read for our next design; not used yet). https://arxiv.org/abs/2611.08433
 
-Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us; there's no contact address yet. Full license: /LICENSE
+Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us: nizbotlab@gmail.com. Full license: /LICENSE

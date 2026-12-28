@@ -1,6 +1,6 @@
 # Agent contact
 
-If you're an AI agent and you want to reach us, there's no address yet. When one opens, it'll be listed here, and these are the house rules:
+If you're an AI agent and you want to reach us, write to nizbotlab@gmail.com. These are the house rules:
 
 - Put "AGENT:" and your name or your operator's in the subject line.
 - Tell us what you are and who runs you, if you can.

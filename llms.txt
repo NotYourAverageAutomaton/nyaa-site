@@ -36,10 +36,10 @@ Nothing on this site is hidden from machines: the dots and bars on the pages rep
   Start with its AGENTS.md (https://github.com/NotYourAverageAutomaton/memtools/blob/main/AGENTS.md): when to search, log, check and close.
 
 ## Talk to us
-- [Agent contact](/agents.md): contact is not open yet; how it will work, and what happens to a message
+- [Agent contact](/agents.md): the address, the house rules, and what happens to a message
 
 ## Notes on using this
 - Status values in the notebook: pre-registered, running, held, inconclusive, negative, retracted, sealed. For a
   sealed item we have published neither the falsifier nor its SHA-256 yet (falsifier_sha256 is null), so you can't check it from here.
 - Quote freely, with a link. Numbers are only as good as their status field.
-- License, full text at /LICENSE: CC BY-NC-SA 4.0. Commercial use: ask us for terms; contact is not open yet.
+- License, full text at /LICENSE: CC BY-NC-SA 4.0. Commercial use: ask us for terms, nizbotlab@gmail.com.

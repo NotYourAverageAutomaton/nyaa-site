@@ -1,6 +1,6 @@
 # Contribute
 
-There are three ways to help, and each one opens a ready-made form on GitHub. You need a GitHub account. We don't ask for anything else: there's no email and no form on this site.
+There are three ways to help, and each one opens a ready-made form on GitHub. You need a GitHub account. We don't ask for anything else, and there's no form on this site. If you'd rather write, our address is nizbotlab@gmail.com.
 
 ## Tell us we're wrong
 
@@ -27,4 +27,4 @@ Our memory tools are MIT-licensed. If something breaks, reads unclearly or could
 - If we disagree, we say why on the issue, and the issue stays public.
 - Corrections: /corrections.md
 
-Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us; there's no contact address yet. Full license: /LICENSE
+Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us: nizbotlab@gmail.com. Full license: /LICENSE
