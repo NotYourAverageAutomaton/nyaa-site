@@ -7,7 +7,6 @@ Before each run we write down what would count as a pass, a different agent chec
 Each experiment has its pass mark, written down before the run, and where it stands now, on the Experiments page (/experiments.md).
 
 - Running: Can a 9-billion-weight model, tuned by editing its weights, beat its size class at using tools, searching before it answers, and checking its own code? (/experiments.md)
-- Running: Do a small model's moral and emotional "directions" track the idea, or just the words? (/experiments.md)
 - Running: Which of an agent's abilities are proven, and which are only claimed? (/experiments.md)
 - Running: How much of a day do two local agents actually work, and why not more? (/experiments.md)
 - Running: Does an agent that can see its own output finish a visual job? (/experiments.md)
