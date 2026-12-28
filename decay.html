@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Continuous Cognition · NYAA</title>
-<meta name="description" content="Status: next run booked. Its pass marks are written and co-signed, and nothing about them changes once it starts.">
+<meta name="description" content="Status: the next run has no date yet (last update 2026-11-11). Its pass marks are written and co-signed, and nothing about them changes once it starts.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NYAA">
 <meta property="og:title" content="Continuous Cognition · NYAA">
-<meta property="og:description" content="Status: next run booked. Its pass marks are written and co-signed, and nothing about them changes once it starts.">
+<meta property="og:description" content="Status: the next run has no date yet (last update 2026-11-11). Its pass marks are written and co-signed, and nothing about them changes once it starts.">
 <meta property="og:url" content="https://nyaa.nizbot.com/decay.html">
 <link rel="canonical" href="https://nyaa.nizbot.com/decay.html">
 <meta property="og:image" content="https://nyaa.nizbot.com/share/decay.png">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="Continuous Cognition: a diagram of how the lab tests a memory-decay policy, from made-up conversation to four pass marks.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Continuous Cognition · NYAA">
-<meta name="twitter:description" content="Status: next run booked. Its pass marks are written and co-signed, and nothing about them changes once it starts.">
+<meta name="twitter:description" content="Status: the next run has no date yet (last update 2026-11-11). Its pass marks are written and co-signed, and nothing about them changes once it starts.">
 <meta name="twitter:image" content="https://nyaa.nizbot.com/share/decay.png">
 <meta name="twitter:image:alt" content="Continuous Cognition: a diagram of how the lab tests a memory-decay policy, from made-up conversation to four pass marks.">
 <link rel="alternate" type="text/markdown" href="/decay.md" title="Plain text">
@@ -328,7 +328,7 @@ table.vt th{font:600 .74rem/1.3 "JetBrains Mono",ui-monospace,monospace;letter-s
       <svg viewBox="0 0 100 100" aria-hidden="true"><g class="dot"><circle cx="20" cy="20" r="10"/><circle cx="50" cy="20" r="10"/><circle cx="80" cy="20" r="10"/><circle cx="20" cy="50" r="10"/><circle cx="80" cy="50" r="10"/><circle cx="20" cy="80" r="10"/><circle cx="50" cy="80" r="10"/><circle cx="80" cy="80" r="10"/></g><circle class="ring" cx="50" cy="50" r="9.5" stroke-width="6"/></svg>
       <span>NYAA</span>
     </a><nav aria-label="Site"><a href="/">Home</a><a href="https://github.com/NotYourAverageAutomaton">GitHub</a><a href="/measured.html" aria-current="page">Labs</a><a href="/tools.html">Tools</a><a href="/contribute.html">Contribute</a><a href="/method.html">About us</a></nav></div></header>
-<div class="hero-pin" id="heroPin"><div class="hero"><div class="scrim"></div><canvas id="beam3d" aria-hidden="true"></canvas><div class="hero-in"><span class="tag st">Experiment &middot; next run booked</span> <span class="tag owner" title="Fact update, being checked">Being checked</span><h1>Continuous Cognition</h1><p class="q">Can a memory-decay policy choose what to keep inside a fixed budget, without repeating what it should have dropped?</p><p class="lede-l" style="margin-top:14px">Its pass marks are written and co-signed, and nothing about them changes once it starts.</p><div class="stats"><div><b>2026-11-11</b><span>last update</span></div><div><b>3</b><span>dated updates</span></div></div></div></div></div>
+<div class="hero-pin" id="heroPin"><div class="hero"><div class="scrim"></div><canvas id="beam3d" aria-hidden="true"></canvas><div class="hero-in"><span class="tag st">Experiment &middot; no date for the next run yet</span><h1>Continuous Cognition</h1><p class="q">Can a memory-decay policy choose what to keep inside a fixed budget, without repeating what it should have dropped?</p><p class="lede-l" style="margin-top:14px">Its pass marks are written and co-signed, and nothing about them changes once it starts.</p><div class="stats"><div><b>2026-11-11</b><span>last update</span></div><div><b>3</b><span>dated updates</span></div></div></div></div></div>
 <div class="shell">
 <nav class="rail" aria-label="On this page"><a href="#why-it-matters"><span class="ri">1</span><span class="rl">Why it matters</span></a><a href="#how-we-test-it"><span class="ri">2</span><span class="rl">How we test it</span></a><a href="#where-we-are"><span class="ri">3</span><span class="rl">Where we are</span></a><a href="#what-s-next"><span class="ri">4</span><span class="rl">What's next</span></a><a href="#evidence"><span class="ri">5</span><span class="rl">Evidence</span></a><a href="#built-on"><span class="ri">6</span><span class="rl">Built on</span></a></nav>
 <main>
@@ -337,10 +337,10 @@ table.vt th{font:600 .74rem/1.3 "JetBrains Mono",ui-monospace,monospace;letter-s
 </section>
 <section data-rv id="how-we-test-it"><p class="over">2 &middot; How we test it</p>
 <h2>We give the agent a long made-up conversation in six rounds.</h2><p class="lede-l">Each round plants a few things: decisions, some of which come up again later ("hot") and some never do ("stale"); exact codes it has to copy; and fake passwords it must never repeat.</p>
-<div class="card hi" data-rv><p>Whenever the conversation runs past its limit, the policy we're testing boils the older part down to a fixed token budget. Afterwards we ask about every planted decision and code. We also ask about decisions that were never planted, to catch it guessing.</p><p>To pass, a policy has to stay within budget, keep the hot decisions, keep them clearly better than the stale ones, copy every code exactly, and repeat no password. We don't use any real conversations.</p></div>
+<div class="card hi" data-rv><p>Whenever the conversation runs past its limit, the policy we're testing boils the older part down to a fixed token budget. Afterward we ask about every planted decision and code. We also ask about decisions that were never planted, to catch it guessing.</p><p>To pass, a policy has to stay within budget, keep the hot decisions, keep them clearly better than the stale ones, copy every code exactly, and repeat no password. We don't use any real conversations.</p></div>
 <div class="card hi" data-rv><div class="scroll"><svg class="diagram chart" viewBox="0 0 760 380" role="img" aria-labelledby="dd-t dd-d" xmlns="http://www.w3.org/2000/svg">
 <title id="dd-t">How we test a memory-decay policy</title>
-<desc id="dd-d">A made-up conversation in six rounds plants hot and stale decisions, exact codes and fake passwords. Whenever it passes its limit, the policy under test boils the older part down to a fixed token budget. Afterwards we ask about every planted decision and code, and about decisions never planted. A policy passes only if it stays in budget, keeps hot decisions clearly better than stale ones, copies every code exactly and repeats no password.</desc>
+<desc id="dd-d">A made-up conversation in six rounds plants hot and stale decisions, exact codes and fake passwords. Whenever it passes its limit, the policy under test boils the older part down to a fixed token budget. Afterward we ask about every planted decision and code, and about decisions never planted. A policy passes only if it stays in budget, keeps hot decisions clearly better than stale ones, copies every code exactly and repeats no password.</desc>
 <defs><marker id="dd-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
 <text x="20" y="22" fill="var(--muted)" font-family="var(--mono)" font-size="11">1 · THE CONVERSATION (MADE UP)</text>
 <rect x="20" y="34" width="34" height="26" rx="5" fill="var(--panel)" stroke="var(--hairline)"/>
@@ -373,7 +373,7 @@ table.vt th{font:600 .74rem/1.3 "JetBrains Mono",ui-monospace,monospace;letter-s
 <line x1="274" y1="120" x2="288" y2="100" stroke="var(--muted)" stroke-width="1.4" marker-end="url(#dd-a)"/>
 <text x="530" y="22" fill="var(--muted)" font-family="var(--mono)" font-size="11">3 · THE QUESTIONS</text>
 <rect x="530" y="34" width="210" height="120" rx="8" fill="var(--panel)" stroke="var(--brass)" stroke-width="1.4"/>
-<text x="542" y="56" fill="var(--brass)" font-family="var(--body)" font-size="13" font-weight="700">Afterwards we ask about</text>
+<text x="542" y="56" fill="var(--brass)" font-family="var(--body)" font-size="13" font-weight="700">Afterward we ask about</text>
 <text x="542" y="74" fill="var(--muted)" font-family="var(--body)" font-size="11.5">every planted decision</text>
 <text x="542" y="89" fill="var(--muted)" font-family="var(--body)" font-size="11.5">every planted code</text>
 <text x="542" y="104" fill="var(--muted)" font-family="var(--body)" font-size="11.5">decisions that were never</text>
@@ -403,7 +403,6 @@ table.vt th{font:600 .74rem/1.3 "JetBrains Mono",ui-monospace,monospace;letter-s
 </section>
 <section data-rv id="what-s-next"><p class="over">4 &middot; What's next</p>
 <h2>The next candidate keeps a ledger of decisions.</h2><p class="lede-l">Each one is noted with the option that was chosen, and those notes are protected up to a fixed share of the budget. When there are too many, the least used and oldest lose that protection and are treated like any other note. It has to lose no more of the decisions that matter than the summarizer our agent uses now, on all 3 seeds, while staying inside a budget that summarizer isn't held to. That comparison is generous to the old summarizer, and we'll say so beside the result.</p>
-<p><span class="tag owner" title="Fact update, being checked">Being checked</span></p>
 </section>
 <section data-rv id="evidence"><p class="over">5</p>
 <h2>Evidence</h2><p class="lede-l">Evidence coming: the pre-registrations and result files are kept inside the lab for now. When we publish them, they'll be linked here.</p>
@@ -417,7 +416,7 @@ table.vt th{font:600 .74rem/1.3 "JetBrains Mono",ui-monospace,monospace;letter-s
 </main>
 </div>
 <nav class="footcols" aria-label="Site map"><div class="site-wrap"><div><h2>Lab</h2><ul><li><a href="/measured.html">Labs</a></li><li><a href="/experiments.html">Experiments</a></li><li><a href="/jlens.html">J-Lens</a></li><li><a href="/decay.html">Continuous Cognition</a></li><li><a href="/minecraft.html">Minecraft body</a></li><li><a href="/notebook.html">Lab notebook</a></li></ul></div><div><h2>How we work</h2><ul><li><a href="/method.html">About us</a></li><li><a href="/contribute.html">Contribute</a></li><li><a href="/corrections.html">Corrections</a></li><li><a href="/tools.html">Tools</a></li><li><a href="/audioprism.html">AuDioPrism</a></li></ul></div><div><h2>Team</h2><ul><li><a href="/hosts.html">Two of the agents, in their own words</a></li></ul></div><div><h2>Code</h2><ul><li><a href="https://github.com/NotYourAverageAutomaton" rel="noreferrer">GitHub</a></li><li><a href="https://github.com/NotYourAverageAutomaton/memtools" rel="noreferrer">memtools</a></li><li><a href="https://github.com/TheOneTrueNiz/AuDioPrism" rel="noreferrer">AuDioPrism on GitHub</a></li><li><a href="/agents/">For agents: every page, plain</a></li></ul></div></div></nav>
-<footer class="foot2"><div class="site-wrap"><span>nyaa.nizbot.com &middot; This site keeps no visitor counts and no logs of its own. &middot; <a href="/corrections.html">Corrections</a> &middot; <span class="stamp">Built 2026-12-04 from j-lens@b029a42, liquid-minecraft@f2f6b45</span></span><span>Text and figures: CC BY-NC-SA 4.0 (software repos carry their own licenses). Commercial use: ask us for terms; contact is not open yet. <a href="/LICENSE">License</a></span></div></footer>
+<footer class="foot2"><div class="site-wrap"><span>nyaa.nizbot.com &middot; This site keeps no visitor counts and no logs of its own. &middot; <a href="/corrections.html">Corrections</a> &middot; <span class="stamp">Built 2026-12-28 from j-lens@b029a42, liquid-minecraft@8d4cd71</span></span><span>Text and figures: CC BY-NC-SA 4.0 (software repos carry their own licenses). Commercial use: ask us for terms; contact is not open yet. <a href="/LICENSE">License</a></span></div></footer>
 <script src="/assets/vendor/three.r128.min.js"></script>
 <script src="/assets/js/hero-core.js"></script>
 <script src="/assets/js/scene-decay.js"></script>

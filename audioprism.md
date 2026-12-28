@@ -27,13 +27,13 @@ Or install it from source:
 
 - Optional layers under the music: binaural beats, isochronic tones and soft noise. All three are off when you install it; the Focus, Relax, Sensory and Sleep presets turn some of them on, and your last settings are remembered.
 
-- Presets you can switch with one key, and a Clean preset that turns every effect off; a light safety stage stays on and can make quiet music a little louder.
+- Presets you can switch with one key, and a Clean preset that turns off everything except a light safety stage, which can make quiet music a little louder.
 
 - A mixer panel that sits on the page, with play, pause, skip and seek for the player underneath.
 
 - The sound keeps going when you close the panel.
 
-(Picture: a screenshot of the extension running in Chrome; the track title and cover on the player strip are blurred.)
+Picture: /img/audioprism-mixer.jpg. AuDioPrism's mixer: a screenshot of the extension running in Chrome. The track title and cover on the player strip are blurred.
 
 ## Where it works
 

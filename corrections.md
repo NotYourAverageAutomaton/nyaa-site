@@ -2,6 +2,14 @@
 
 When we get a number or a sentence wrong, the fix goes here and on the page where we made the mistake. We don't edit the mistake away. The J-Lens repo keeps its own table of corrections in CLAIMS.md, and we've copied it below word for word. https://github.com/NotYourAverageAutomaton/j-lens/blob/main/CLAIMS.md
 
+## Three things on our own pages that did not hold (2026-12-28)
+
+What we said. Our Labs page counted the 69 J-Lens claims as 50 stands, 8 failed, 3 withdrawn, 3 corrected, 2 report only and 3 open. Our note for language models said that a sealed notebook file is published with its SHA-256. Three pages said that the next Continuous Cognition run was booked.
+
+What is true. The J-Lens page counts the same 69 claims, from the same version of the record, as 45 stands, 11 failed, 3 withdrawn, 5 corrected, 4 report only and 1 open. That count is right: we went through the record again row by row. Sorting the claims by key words in their status gives the wrong one, which made us look better than we were. No SHA-256 has been published for the two sealed files. The next Continuous Cognition run has no date. We found these when we had the site read the way a stranger would read it.
+
+Where: /measured.md, /llms.txt, /decay.md and the home page
+
 ## Steering directions: a number we left out (2026-12-27)
 
 What we said. After round 2, on 18 December, our experiments page said that anger had passed.

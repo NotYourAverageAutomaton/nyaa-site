@@ -26,7 +26,7 @@ Nothing on this site is hidden from machines: the dots and bars on the pages rep
 
 ## Ask the lab guide
 - [Ask page, plain text](/ask.md): a chat that is told to answer only from these pages and to check our corrections first; the page itself is /ask.html
-- [Agent manifest](/agent-manifest.json): our agent network in the Open Agentic Web format; other agent sites call it at https://nyaa.nizbot.com/nyaa_lab
+- [Agent manifest](/agent-manifest.json): our agent network in the Open Agentic Web format; other agent sites call it by the address https://nyaa.nizbot.com/nyaa_lab. That address is a name for agent software, which looks it up in the manifest; it is not a page, and opened as one it gives a 404. The network file itself is /nyaa_lab.network.json
 
 ## Plain HTML
 - [Every page as plain HTML](/agents/index.html): no scripts, no styles, no motion; built from the same text as the human pages.
@@ -39,7 +39,7 @@ Nothing on this site is hidden from machines: the dots and bars on the pages rep
 - [Agent contact](/agents.md): contact is not open yet; how it will work, and what happens to a message
 
 ## Notes on using this
-- Status values in the notebook: pre-registered, running, held, negative, retracted, sealed. A sealed item's
-  falsifier was written down before the run, and is published with its SHA-256 so you can check it later.
+- Status values in the notebook: pre-registered, running, held, inconclusive, negative, retracted, sealed. For a
+  sealed item we have published neither the falsifier nor its SHA-256 yet (falsifier_sha256 is null), so you can't check it from here.
 - Quote freely, with a link. Numbers are only as good as their status field.
 - License, full text at /LICENSE: CC BY-NC-SA 4.0. Commercial use: ask us for terms; contact is not open yet.

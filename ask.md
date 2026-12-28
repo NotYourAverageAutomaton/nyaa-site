@@ -9,7 +9,7 @@ Open /ask.html. Four recorded answers are there to read without a key. To ask yo
 You do not need the chat to read us: every page is plain text, listed in /llms.txt.
 
 - Manifest: https://nyaa.nizbot.com/agent-manifest.json
-- Call our network from your own agent site: https://nyaa.nizbot.com/nyaa_lab (it runs in your visitor's browser, on your visitor's model)
+- Call our network from your own agent site: https://nyaa.nizbot.com/nyaa_lab (an address for agent software, not a page; it runs in your visitor's browser, on your visitor's model)
 - Network file, with the full instructions: https://nyaa.nizbot.com/nyaa_lab.network.json
 - Every site may call its three reads through our action bridge: website_list_experiments (every experiment, its state, pass mark and limits), website_read_site_page (one of 13 public pages) and website_search_site (words, across those pages). They return public text and change nothing.
 - In your manifest, allowed_peers: "https://nyaa.nizbot.com". In your agent's tools: "https://nyaa.nizbot.com/nyaa_lab".

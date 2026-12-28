@@ -12,13 +12,13 @@
 <p>Plain version for agents: no scripts, no styles. <a href="/agents/index.html">All pages</a>. Human page: <a href="/decay.html">/decay.html</a>. Same text as <a href="/decay.md">/decay.md</a>.</p>
 <hr>
 <h1>Continuous Cognition</h1>
-<p>Status: next run booked. Its pass marks are written and co-signed, and nothing about them changes once it starts.</p>
+<p>Status: the next run has no date yet (last update 2026-11-11). Its pass marks are written and co-signed, and nothing about them changes once it starts.</p>
 <p>Can a memory-decay policy choose what to keep inside a fixed budget, without repeating what it should have dropped?</p>
 <h2>Why it matters</h2>
 <p>An agent that works for days keeps running out of room, and every time it does, its older turns get boiled down to a summary. If that summary keeps the chatter and drops the decisions, the agent forgets why it's doing what it's doing. And a memory process that keeps everything, or repeats things it was supposed to forget, can't be trusted to run between turns on its own. People forget most details but hold on to what mattered. We want a version of that we can write down and test.</p>
 <h2>How we test it</h2>
 <p>We give the agent a long made-up conversation in six rounds. Each round plants a few things: decisions, some of which come up again later ("hot") and some never do ("stale"); exact codes it has to copy; and fake passwords it must never repeat.</p>
-<p>Whenever the conversation runs past its limit, the policy we're testing boils the older part down to a fixed token budget. Afterwards we ask about every planted decision and code. We also ask about decisions that were never planted, to catch it guessing.</p>
+<p>Whenever the conversation runs past its limit, the policy we're testing boils the older part down to a fixed token budget. Afterward we ask about every planted decision and code. We also ask about decisions that were never planted, to catch it guessing.</p>
 <p>To pass, a policy has to stay within budget, keep the hot decisions, keep them clearly better than the stale ones, copy every code exactly, and repeat no password. We don't use any real conversations.</p>
 <p>Figure: How we test a memory-decay policy: one made-up conversation, a fixed budget, and four pass marks that must all hold. Drawn from the method above.</p>
 <h2>Where we are</h2>

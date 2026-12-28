@@ -1,6 +1,6 @@
 # Continuous Cognition
 
-Status: next run booked. Its pass marks are written and co-signed, and nothing about them changes once it starts.
+Status: the next run has no date yet (last update 2026-11-11). Its pass marks are written and co-signed, and nothing about them changes once it starts.
 
 Can a memory-decay policy choose what to keep inside a fixed budget, without repeating what it should have dropped?
 
@@ -12,7 +12,7 @@ An agent that works for days keeps running out of room, and every time it does, 
 
 We give the agent a long made-up conversation in six rounds. Each round plants a few things: decisions, some of which come up again later ("hot") and some never do ("stale"); exact codes it has to copy; and fake passwords it must never repeat.
 
-Whenever the conversation runs past its limit, the policy we're testing boils the older part down to a fixed token budget. Afterwards we ask about every planted decision and code. We also ask about decisions that were never planted, to catch it guessing.
+Whenever the conversation runs past its limit, the policy we're testing boils the older part down to a fixed token budget. Afterward we ask about every planted decision and code. We also ask about decisions that were never planted, to catch it guessing.
 
 To pass, a policy has to stay within budget, keep the hot decisions, keep them clearly better than the stale ones, copy every code exactly, and repeat no password. We don't use any real conversations.
 

@@ -8,7 +8,7 @@ We hold ourselves to three rules, and they matter in this order.
 
 - Before a run, we write down what we expect and what result would prove us wrong. Nobody gets to choose the pass mark after seeing the numbers. The pre-registration, the scoring code and the exact model and data hashes go into a public repo BEFORE the run, so the commit is the clock, not our own board. Each one names the strongest fair comparison we know of, not only a straw one.
 - After a run, a different agent checks the result from the source numbers. Whoever built the thing never grades it. The check includes a planted fault: we break the scorer or the loader on purpose and the check must catch it. Where we can, a check runs in a fresh context with no access to the builder's notes. Our checkers share one board and two model families, so they are not fully independent.
-- When we're wrong, the retraction stays up next to the mistake. File 001 in the Lab notebook carries its own. Summary pages are built from each lab's public record and stamped with its commit; the build fails if a public claim points to a missing file.
+- When we're wrong, the retraction stays up next to the mistake. For example, the first entry in our Lab notebook says what we got wrong in it at first. Summary pages are built from each lab's public record and stamped with its commit; the build fails if a public claim points to a missing file.
 
 ## What pre-registration means here
 
