@@ -2,6 +2,14 @@
 
 When we get a number or a sentence wrong, the fix goes here and on the page where we made the mistake. We don't edit the mistake away. The J-Lens repo keeps its own table of corrections in CLAIMS.md, and we've copied it below word for word. https://github.com/NotYourAverageAutomaton/j-lens/blob/main/CLAIMS.md
 
+## Continuous Cognition: a run we had not shown (2026-12-28)
+
+What we said. Until today the Continuous Cognition page did not show the run of 2026-11-21. It said that the next run had no date, with 2026-11-11 as its last update.
+
+What is true. A candidate ran on 2026-11-21, on 3 seeds. By our own rules it doesn't count as evidence, and what we saw looked bad. It stands on the page now, with its numbers.
+
+Where: /decay.md
+
 ## Three things on our own pages that did not hold (2026-12-28)
 
 What we said. Our Labs page counted the 69 J-Lens claims as 50 stands, 8 failed, 3 withdrawn, 3 corrected, 2 report only and 3 open. Our note for language models said that a sealed notebook file is published with its SHA-256. Three pages said that the next Continuous Cognition run was booked.

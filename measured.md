@@ -27,7 +27,7 @@ The whole story: /jlens.md
 
 An agent can't remember every conversation forever. Can it shrink the old ones down to a fixed budget, keep the decisions that matter, and never repeat a secret it was told to drop?
 
-Status: the next run has no date yet (last update 2026-11-11). Its pass marks are written and co-signed, and nothing about them changes once it starts.
+Status: no run is booked. The last one was on 2026-11-21; it doesn't count as evidence, and it looked bad.
 
 Evidence coming: this lab's code and logs are being published; until they are, read these results as ours, without the files behind them yet.
 
