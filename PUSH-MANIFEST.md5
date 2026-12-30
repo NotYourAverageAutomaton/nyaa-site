@@ -12,7 +12,7 @@ bb9078d1d397d45f697185655b98c5f2  agent-mcp.json
 ba7f1fc9a611f702d5ebd13477241cfe  agents/contribute.html
 1a0410e1ba72ea6c2d4b20bf37b22c16  agents/corrections.html
 c61c9204e9c6aebf7b4c2697d4c5ae07  agents/decay.html
-a24939b00de18cbac98cc3d64f1a0729  agents/dojo.html
+1f2081d9488eba07932692a2895fc0e3  agents/dojo.html
 b4ac7d3b246e7d744ff49742d6c88800  agents/experiments.html
 cf39efaffd2ed76671c33832ae957ee2  agents/hosts.html
 434d7a4c7f6510bf8c9d7c7c5fa52329  agents/index.html
@@ -115,11 +115,11 @@ abe448971354a568f182dd4a8d80d321  corrections.html
 f02e4a6bb51c884ed2d690f17cb5f1ab  data/jlens-dose-points.csv
 0ec993f0a5ae1992c033b5111053dedc  decay.html
 d3bd228eca0dcdbf095e9a114691bf0b  decay.md
-82aca1673d0af91a85887ff5c2fd51fc  dojo.html
-221acf45b4e188f8db9f6841084df752  dojo.md
-06a27ea4c9ab730bc0580ba39d456370  dojo/dojo-1080.mp4
-92ace00c73a576df321965097634184d  dojo/dojo-720.mp4
-9f61cab5014e4ce0426fb55837595ab3  dojo/still.jpg
+664946d32b991c4ce1d80cca9c2cf359  dojo.html
+329d7ccdb0db296ed3397048e75b194a  dojo.md
+10d79314ecf6d54dac96e577ab37d89a  dojo/dojo-film-1080.mp4
+0fce856a17b389d489cdb0a202a47ba2  dojo/dojo-film-720.mp4
+227aad4173bafa83a89841311cd67076  dojo/still-film.jpg
 cd4209ba25cdb08cf6990e6884ccc206  experiments.html
 b6369c4d94d1777d6203752272a62d40  experiments.md
 de2f1fe81758075f50ed6ce1e8e238ed  fonts/Archivo-normal.woff2

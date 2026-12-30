@@ -19,7 +19,7 @@ This is a prototype and a work in progress. Grok, from SpaceXSI (formerly xAI), 
 
 An independent project: neither SpaceXSI nor Meta is behind it or endorses it.
 
-The film, 47 seconds, no sound: https://nyaa.nizbot.com/dojo/dojo-720.mp4
+The film, 45 seconds, with music and no speech: https://nyaa.nizbot.com/dojo/dojo-film-720.mp4
 
 ## What the film shows, in words
 
