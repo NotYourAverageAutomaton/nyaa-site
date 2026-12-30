@@ -18,13 +18,13 @@ const FULL_V = `#version 300 es
 void main(){gl_Position=vec4(vec2(gl_VertexID&1,gl_VertexID>>1)*4.-1.,0.,1.);}`;
 const CLOTH_F = HEAD + `uniform sampler2D uS;uniform float uHit,uK;out vec4 o;float h1(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
 float hgt(vec2 p){vec2 q=p/uSize.y;float t=uT*.05,a=q.x*1.1+q.y*2.6+.55*sin(q.x*1.7-t)+.35*sin(q.y*2.3+q.x*.9+t*.7),b=q.x*.7-q.y*1.9+.4*sin(q.y*3.1+t);
- float n=texture(uS,vec2(p.x,uSize.y-p.y)/uSize).r;return (1.-exp(-n*.9))*uK*uPx+uSize.y*(.046*pow(.5+.5*sin(a*2.2),1.6)+.010*sin(b*3.3+1.));}      // the slow lie of the cloth, and on it the notes
+ float n=texture(uS,vec2(p.x,uSize.y-p.y)/uSize).r;return (1.-exp(-n*.9))*uK*uPx+uSize.y*(.046*pow(max(.5+.5*sin(a*2.2),0.),1.6)+.010*sin(b*3.3+1.));}      // the slow lie of the cloth, and on it the notes
 void main(){vec2 p=vec2(gl_FragCoord.x,uSize.y-gl_FragCoord.y),q=p/uSize.y;float e=1.*uPx,hx=(hgt(p+vec2(e,0.))-hgt(p-vec2(e,0.)))/(2.*e),hy=(hgt(p+vec2(0.,e))-hgt(p-vec2(0.,e)))/(2.*e);
  vec3 n=normalize(vec3(-hx,-hy,1.));vec2 m=texture(uS,vec2(p.x,uSize.y-p.y)/uSize).rg;
  // satin under one low light from above: flat cloth stays nearly black, only what is lifted catches it; the far side holds a breath of color
- float d0=clamp(dot(n,vec3(-.177,-.975,.130)),0.,1.),s=pow(d0,4.)*.50+pow(d0,18.)*1.3,bk=pow(clamp(-(n.x*-.178+n.y*-.984)*.95+n.z*.05,0.,1.),6.),near=exp(-pow((p.x-uNow)/(uSize.x*.33),2.)),lit=.34+.95*near,loud=mix(1.,.45+.9*m.y/max(m.x,.02),smoothstep(.02,.2,m.x));
+ float d0=clamp(dot(n,vec3(-.177,-.975,.130)),0.,1.),s=pow(d0,4.)*.50+pow(d0,18.)*1.3,bk=pow(clamp(-(n.x*-.178+n.y*-.984)*.95+n.z*.05,0.,1.),6.),near=exp(-(p.x-uNow)*(p.x-uNow)/(uSize.x*uSize.x*.1089)),lit=.34+.95*near,loud=mix(1.,.45+.9*m.y/max(m.x,.02),smoothstep(.02,.2,m.x));
  vec3 c=(vec3(1.,.965,.92)*s*(1.2+2.2*smoothstep(.05,.4,m.x))+mix(vec3(.10,.42,.95),vec3(.62,.18,.92),near)*bk*.62)*lit*loud+vec3(.0002);
- float d=abs(p.x-uNow)/uPx,v=smoothstep(uA.x,uA.x+.07,q.y)*smoothstep(uA.y,uA.y-.07,q.y);c+=(exp(-d*d/1.2)*1.5+exp(-d/9.)*(.012+.10*uHit)+exp(-d/60.)*(.0012+.02*uHit))*v*vec3(1.,.90,.72);
+ float d=abs(p.x-uNow)/uPx,v=smoothstep(uA.x,uA.x+.07,q.y)*(1.-smoothstep(uA.y-.07,uA.y,q.y));c+=(exp(-d*d/1.2)*1.5+exp(-d/9.)*(.012+.10*uHit)+exp(-d/60.)*(.0012+.02*uHit))*v*vec3(1.,.90,.72);
  c*=smoothstep(0.,.10,p.x/uSize.x);o=vec4(pow(1.-exp(-c*2.1),vec3(1./2.2))*(1.)+(h1(p)-.5)/255.,1.);}`;
 
 export function folds(canvas, notes) {

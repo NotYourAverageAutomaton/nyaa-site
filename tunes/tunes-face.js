@@ -1,13 +1,29 @@
 /* tunes-face.js: what one sees of NizBot Tunes. The sound is made in tunes-engine.js and played in tunes-page.js; both know nothing of this file.
    Read from there: cur (the tune at hand: w sentence, s number, on, at, n), ac (the clock of the sound), tune() (words and notes). */
 import { folds } from './folds.js';
+import { world } from './worlds.js';
 const read = $('read'), guide = $('guide'), key = $('key'), still = matchMedia('(prefers-reduced-motion: reduce)').matches; let cloth = null, seen = '', T = 0, was = -1, sounding = false;
 const home = (() => { try { return window.frameElement; } catch (e) { return null; } })();          // the window we sit in on the Labs page; alone: null
 if (home) document.documentElement.classList.add('inside');                                          // the page around us already says the name
 let idle = '';                                                          // before the first tune: the first six seconds of what stands in the field, silent
 try { cloth = folds($('cloth'), []); } catch (e) { cloth = null; }           // no graphics: the words and the sound are there all the same
+// a scene that has a place of its own: the cloth becomes it as soon as the tune plays. Too slow for it: fewer points, and then the plain folds again
+const SAYS = { sea: ['Each thread of light is one note.', ' The dark wave far out is the drop.'] }, LINE = key.textContent; let place = null, sharp = 1, tired = false, settled = false, pace = [], first = 0, lastT = 0;
+const NAMED = { sea: /\b(sea|ocean|pirates?)\b/, rain: /\b(rain|rainy|raining|drizzle)\b/, deep: /\bboss\b/ }, where = ({ settings: s, sentence }) => { const hits = settings(sentence).R.hits, said = (k, no) => hits.some(h => h.not === no && NAMED[k].test(h.key)); return [...s.places, ...(said('deep', false) ? ['deep'] : [])].find(k => SAYS[k] && !said(k, true)) || null; };      // the place the SOUND went to; "no rain" is no rain
+function leave() { place?.end(); place = null; key.textContent = LINE; document.querySelector('#place')?.remove(); document.body.classList.remove('placed'); was = -1; }
+function settle(x) {
+  leave(); const k = still || tired || !cloth ? null : where(x); if (!k) return;
+  const e = document.createElement('canvas'); e.id = 'place'; $('cloth').after(e); try { place = world(e, k, x.notes, { drop: x.settings.dropAt || null, scale: sharp }); } catch { e.getContext('webgl2')?.getExtension('WEBGL_lose_context')?.loseContext(); tired = true; leave(); return; }      // cannot: given back, and not tried again
+  e.addEventListener('webglcontextlost', () => { if (e.isConnected) leave(); }); pace = []; key.textContent = SAYS[k][0] + (x.settings.dropAt ? SAYS[k][1] : '');
+}
+function keepUp(now) {                                                   // 40 pictures in a row, or three seconds of them; the middle one counts
+  const d = now - lastT; lastT = now; if (d < 2000) pace.push(d); if (pace.length < 40 && (pace.length < 6 || pace.reduce((a, b) => a + b) < 3000)) return; const m = pace.sort((a, b) => a - b)[pace.length >> 1]; pace = []; if (m < 30 || (settled && m < 45)) return; if (settled) { settled = false; first = 0; } first ||= m;
+  if (sharp > .5 || (sharp > .36 && m < first * .85)) return place.setScale(sharp *= .7);
+  if (m > first * .85 && m < 45) { settled = true; return place.setScale(sharp = 1); }          // fewer points changed nothing: a battery saver holds the pace, not we. Sharp again, and stay
+  if (m < 45) settled = true; else { tired = true; leave(); }
+}
 function show(c) {
-  const x = tune(c.w, c.s); T = x.seconds; cloth?.set(x.notes); read.textContent = ''; let at = 0;
+  const x = tune(c.w, c.s); T = x.seconds; cloth?.set(x.notes); if (show.id !== c.s + ' ' + c.w) { show.id = c.s + ' ' + c.w; settle(x); } read.textContent = ''; let at = 0;
   for (const w of x.words) { read.append(x.sentence.slice(at, w.from)); const on = Object.keys(w.sets).length || w.helps, e = document.createElement(on ? 'b' : 'span'); e.textContent = x.sentence.slice(w.from, w.to); read.append(e); at = w.to; }
   read.append(x.sentence.slice(at));
 }
@@ -27,7 +43,7 @@ function frame() {
   if (c && id !== seen) { seen = id; was = -1; hold = false; edit(false); show(c); } else if (c && c.on && !due && !hold && read.hidden && ui.wish !== document.activeElement) { edit(false); show(c); }
   if (on !== sounding) { sounding = on; document.body.classList.toggle('sounds', on); if (on && home) home.dispatchEvent(new CustomEvent('toy:play', { bubbles: true })); }          // so the others fall silent; halt() silences us
   let t = !c ? 6 : c.on ? c.at == null ? 0 : Math.max(0, ac.currentTime - c.at / SR - (ac.outputLatency || 0)) : was < 0 ? 0 : was; if (still) t = Math.floor(t);
-  const base = ui.go.closest('main').getBoundingClientRect().bottom; if (cloth && (t !== was || base !== frame.b || innerWidth !== frame.w || innerHeight !== frame.h)) { frame.w = innerWidth; frame.h = innerHeight; frame.b = base; document.body.classList.toggle('tight', key.getBoundingClientRect().top - base < 70); const top = (base + 6) / innerHeight, end = (key.getBoundingClientRect().top - 2) / innerHeight; cloth.draw(was = t, top, Math.max(end, top + .06)); }          // nothing moves: nothing is drawn
+  const base = ui.go.closest('main').getBoundingClientRect().bottom; if (cloth && (t !== was || base !== frame.b || innerWidth !== frame.w || innerHeight !== frame.h)) { frame.w = innerWidth; frame.h = innerHeight; frame.b = base; document.body.classList.toggle('tight', key.getBoundingClientRect().top - base < 70); const top = (base + 6) / innerHeight, end = (key.getBoundingClientRect().top - 2) / innerHeight; was = t; let there = false; try { there = !!(place && c?.on && place.ready()); } catch { tired = true; leave(); } if (there) { place.draw(t, top); document.body.classList.add('placed'); keepUp(performance.now()); } else if (!place || c?.on) cloth.draw(t, top, Math.max(end, top + .06)); }          // nothing moves: nothing is drawn
 }
 
 frame.q = -1e3; ui.wish.addEventListener('input', () => { frame.q = performance.now(); marks(); });
