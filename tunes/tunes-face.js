@@ -1,19 +1,19 @@
 /* tunes-face.js: what one sees of NizBot Tunes. The sound is made in tunes-engine.js and played in tunes-page.js; both know nothing of this file.
    Read from there: cur (the tune at hand: w sentence, s number, on, at, n), ac (the clock of the sound), tune() (words and notes). */
 import { folds } from './folds.js';
-import { world } from './worlds.js';
+import { world } from './worlds.js'; import { stars } from './stars.js';
 const read = $('read'), guide = $('guide'), key = $('key'), still = matchMedia('(prefers-reduced-motion: reduce)').matches; let cloth = null, seen = '', T = 0, was = -1, sounding = false;
 const home = (() => { try { return window.frameElement; } catch (e) { return null; } })();          // the window we sit in on the Labs page; alone: null
 if (home) document.documentElement.classList.add('inside');                                          // the page around us already says the name
 let idle = '';                                                          // before the first tune: the first six seconds of what stands in the field, silent
 try { cloth = folds($('cloth'), []); } catch (e) { cloth = null; }           // no graphics: the words and the sound are there all the same
 // a scene that has a place of its own: the cloth becomes it as soon as the tune plays. Too slow for it: fewer points, and then the plain folds again
-const SAYS = { sea: ['Each thread of light is one note.', ' The dark wave far out is the drop.'] }, LINE = key.textContent; let place = null, sharp = 1, tired = false, settled = false, pace = [], first = 0, lastT = 0;
-const NAMED = { sea: /\b(sea|ocean|pirates?)\b/, rain: /\b(rain|rainy|raining|drizzle)\b/, deep: /\bboss\b/ }, where = ({ settings: s, sentence }) => { const hits = settings(sentence).R.hits, said = (k, no) => hits.some(h => h.not === no && NAMED[k].test(h.key)); return [...s.places, ...(said('deep', false) ? ['deep'] : [])].find(k => SAYS[k] && !said(k, true)) || null; };      // the place the SOUND went to; "no rain" is no rain
+const SAYS = { sea: ['Each thread of light is one note.', ' The dark wave far out is the drop.'], stars: ['Each sinking star is one note.', ' The sky opens at the drop.'] }, LINE = key.textContent; let place = null, sharp = 1, tired = false, settled = false, pace = [], first = 0, lastT = 0;
+const NAMED = { sea: /\b(sea|ocean|pirates?)\b/, rain: /\b(rain|rainy|raining|drizzle)\b/, deep: /\bboss\b/, stars: /\b(stars?|outer space|night sky|milky way)\b/ }, where = ({ settings: s, sentence }) => { const hits = settings(sentence).R.hits, said = (k, no) => hits.some(h => (h.not || /^no /.test(h.key)) === no && NAMED[k].test(h.key)); return [...s.places, ...['deep', 'stars'].filter(k => said(k, false))].find(k => SAYS[k] && !said(k, true)) || null; };      // the place the SOUND went to; "no rain" is no rain
 function leave() { place?.end(); place = null; key.textContent = LINE; document.querySelector('#place')?.remove(); document.body.classList.remove('placed'); was = -1; }
 function settle(x) {
   leave(); const k = still || tired || !cloth ? null : where(x); if (!k) return;
-  const e = document.createElement('canvas'); e.id = 'place'; $('cloth').after(e); try { place = world(e, k, x.notes, { drop: x.settings.dropAt || null, scale: sharp }); } catch { e.getContext('webgl2')?.getExtension('WEBGL_lose_context')?.loseContext(); tired = true; leave(); return; }      // cannot: given back, and not tried again
+  const e = document.createElement('canvas'); e.id = 'place'; $('cloth').after(e); try { place = (k === 'stars' ? stars : (c, n, o) => world(c, k, n, o))(e, x.notes, { drop: x.settings.dropAt || null, scale: sharp }); } catch { e.getContext('webgl2')?.getExtension('WEBGL_lose_context')?.loseContext(); tired = true; leave(); return; }      // cannot: given back, and not tried again
   e.addEventListener('webglcontextlost', () => { if (e.isConnected) leave(); }); pace = []; key.textContent = SAYS[k][0] + (x.settings.dropAt ? SAYS[k][1] : '');
 }
 function keepUp(now) {                                                   // 40 pictures in a row, or three seconds of them; the middle one counts

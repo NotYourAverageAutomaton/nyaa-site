@@ -217,12 +217,13 @@ f02e6c99e3d43396279cf0c96a8615f9  tools.md
 32d7674bdd7f01045b25ecb64b7178db  tunes/OFL-letters.txt
 0fcf78727d3924c84d3c0ab496822664  tunes/folds.js
 62370998c1b1cbb59f41bee5139f10d3  tunes/index.html
+708ca3d3062bf7038aa389ebc61971a1  tunes/stars.js
 ddc48db81c5e3f290e6b5dab04d794e6  tunes/tunes-engine.js
-9cb15d5d62448a231fa58a0675a1ba16  tunes/tunes-face.js
+364fd5df1c170dd11c9003c6c5203dfd  tunes/tunes-face.js
 f6f459f0e6114984be5dbf19cf34cca9  tunes/tunes-letters.woff2
 afd54c5066e705203e325f08534a0979  tunes/tunes-page.js
 86eca3cb331edd78eca2b0f15b5d3e95  tunes/tunes-worker.js
-8420c6062cd18b18777319d37a1d6a17  tunes/tunes.css
+effeda148787263107978f5f41955af1  tunes/tunes.css
 6f885a60c2be1a6bb708ed23d5628ce4  tunes/worlds.js
 49e3587ff6603fed42b00c2a5eaf7f28  wave.html
 e3160763ebff48dea490551468b99761  wave/1-find-the-wave.py
