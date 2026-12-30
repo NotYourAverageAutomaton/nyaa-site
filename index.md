@@ -7,6 +7,7 @@ Cutting the edge of what's possible, together.
 - What we're working on right now: /experiments.md
 - Tools you can install and run yourself, one public repository each: /tools.md
 - AuDioPrism, an open-source mixer for the music tab you already have open: https://audioprism.nizbot.com/ (about it: /audioprism.md)
+- Labs, things to play with in the browser: /labs.md
 - Touch a sentence: see how a language model can change its mind about one word, and a film of our VR dojo: /dojo.md
 - J-Lens, trying to read a model's hidden steps from its middle layers: /jlens.md
 - Continuous Cognition, teaching an agent what to forget: /decay.md

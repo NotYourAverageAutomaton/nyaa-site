@@ -1,0 +1,31 @@
+@font-face{font-family:W;src:url(tunes-letters.woff2) format("woff2");font-weight:300 600}
+:root{--ink:#f1ece4;--quiet:#96908a;--light:#ffe9c4}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#030303;color:var(--ink);overflow:hidden;overscroll-behavior:none}
+body{font:400 17px/1.45 W,system-ui,sans-serif;height:100dvh;display:flex;flex-direction:column;justify-content:space-between;padding:max(18px,env(safe-area-inset-top)) 6vw max(14px,env(safe-area-inset-bottom))}
+#cloth{position:fixed;inset:0;width:100%;height:100%}main,#key{position:relative}
+h1{font:500 24px/1.1 W,system-ui,sans-serif;margin-bottom:14px}
+.inside h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#how{display:block;color:#cfc9c0;margin-bottom:10px}
+.line{max-width:22em;font-size:clamp(25px,2.6vw,36px);line-height:1.2;letter-spacing:-.012em}
+textarea,#read{display:block;width:100%;height:2.95em;font:inherit;letter-spacing:inherit;color:inherit;border:0;border-radius:4px;padding:.24em .5em;text-align:left;outline:0;resize:none;caret-color:var(--light);background:#ffffff12;box-shadow:inset 0 -1.5px 0 #7d766c}
+textarea:focus{box-shadow:inset 0 -2px 0 var(--light)}textarea::placeholder{color:#a39d95;opacity:1}
+#read{overflow:hidden;color:#8b857d;cursor:text;display:flow-root}#read b{font-weight:400;color:var(--ink)}[hidden]{display:none!important}
+button{appearance:none;background:none;border:0;color:var(--ink);font:400 17px/1.2 W,system-ui,sans-serif;min-height:44px;padding:0;cursor:pointer;touch-action:manipulation}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:0 34px;margin-top:14px}.acts span{display:flex;gap:26px}
+/* the one button: a disc of light with the sign everybody knows; while it plays, the sign for stop */
+#go{position:relative;display:flex;align-items:center;gap:16px;font-size:26px;min-height:60px;min-width:9.5rem;text-align:left}
+#go::before{content:"";flex:none;width:58px;height:58px;border-radius:50%;background:var(--light)}
+#go::after{content:"";position:absolute;left:21px;top:50%;width:21px;height:24px;margin-top:-12px;background:#17130d;clip-path:polygon(6% 0,100% 50%,6% 100%)}
+.sounds #go::after{left:20px;width:18px;height:18px;margin-top:-9px;clip-path:none}
+#guide{color:#b5afa7;font-size:15px;margin-top:10px}#guide p{margin-bottom:4px;max-width:34em}#guide .small{color:#98928a;margin:4px 0 0}
+#guide div{display:flex;gap:12px;align-items:baseline}#guide i{flex:none;width:4.3em;font-style:normal;color:#98928a}#guide span{display:flex;flex-wrap:wrap;gap:0 17px}
+#guide button{font-size:17px;min-height:33px;color:#dcd6cd}#guide button[aria-pressed=true]{color:var(--light);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}
+#cloth,#key{transition:opacity .6s}.tight #cloth,.tight #key{opacity:0}#free{position:relative;color:#98928a;font-size:13px;margin-top:4px}.inside #free{display:none}
+@media(min-width:1000px){main{display:grid;grid-template-columns:minmax(0,58%) minmax(0,1fr);gap:0 5vw}h1{grid-column:1/-1}#guide{margin-top:0}}
+#guide #again{display:none;color:var(--ink);min-height:44px}
+@media(max-width:999px){.told #guide{margin-top:2px}.told #guide>*{display:none}.told #guide #again{display:block}}
+#said{color:#b5afa7;font-size:15px;max-width:44em;margin-top:2px}#said:empty{display:none}#key{color:#a8a299;font-size:15px}
+button:focus-visible,#read:focus-visible{outline:2px solid var(--light);outline-offset:4px}button:disabled{display:none}
+@media(max-height:480px){h1{margin-bottom:6px}.line{font-size:22px}textarea,#read{height:1.8em}}
+@media(max-height:640px) and (max-width:999px){body{padding-top:12px;padding-bottom:8px}#how{margin-bottom:6px}.acts{margin-top:8px}#go{min-height:50px}#go::before{width:48px;height:48px}#go::after{left:17px;width:18px;height:20px;margin-top:-10px}.sounds #go::after{left:16px;width:16px;height:16px;margin-top:-8px}.acts span button{min-height:38px}#said{font-size:14px;line-height:1.35}#guide #again{min-height:36px}}

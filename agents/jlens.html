@@ -15,8 +15,8 @@
 <p>Status: paused. Updated 2026-11-21.</p>
 <p>Can you read the hidden steps of a model's thinking from its middle layers?</p>
 <h2>Where we stand</h2>
-<p>Paused while we harden the agents. The latest test passed on 21 November; the next is written.</p>
-<p>Paused while we harden the agents. The latest test passed on 21 November 2026, against a bar written before the run. The next test, J54 (whether the hidden step drives the answer), is written and will be frozen before it runs, when that work is done.</p>
+<p>Paused while we harden the agents. The latest test passed on November 21; the next is written.</p>
+<p>Paused while we harden the agents. The latest test passed on November 21, 2026, against a bar written before the run. The next test, J54 (whether the hidden step drives the answer), is written and will be frozen before it runs, when that work is done.</p>
 <h3>What worked</h3>
 <p>The lens reads the hidden step. On prompts whose answer needs an unspoken step ("the color of the planet fourth from the Sun is" needs "Mars"), our lens surfaced the hidden step more often than the plain logit lens (a gain of 0.10, 95% CI 0.08 to 0.13), and far more often than a decoy from another prompt in the same task set (a gain of 0.29, 95% CI 0.27 to 0.32). The shuffled lens, which had to fail, did.</p>
 <p>Not on every set. On typo prompts our lens did worse than the plain logit lens (-0.089, 95% CI -0.158 to -0.019), and on poetry it did not beat its decoy (+0.025, 95% CI -0.024 to 0.074). The gain over the logit lens also cleared zero on random states (+0.034), so the gain over the decoy is what carries the result.</p>
@@ -45,7 +45,7 @@
 <p>A finding like that is only as strong as the attempts to repeat it on other models. So we tried it on a different one, Swift 1.5 27B, a fine-tune of Qwen 3.8 27B. We wrote the pass marks down before each run, so a success and a failure would both count.</p>
 <p>We won't run a Stage 3 on this design. Instead we asked the paper's own question of the lens we already had, and that test passed (below). Next we test whether the hidden steps it reads actually drive the answer. That test is written down but has not run.</p>
 <h2>How we test it</h2>
-<p>Since 21 November our test is the hidden-step readout under Where we stand. The diagram below shows our first test, next-token prediction from the middle layers, which we no longer use to judge the lens.</p>
+<p>Since November 21 our test is the hidden-step readout under Where we stand. The diagram below shows our first test, next-token prediction from the middle layers, which we no longer use to judge the lens.</p>
 <p>Then we score it on six documents it has never seen. We check how often its top guess is among the text's next tokens (a token is roughly a word), compared with a plain guess based on how common each word is and with the logit lens. We also check how far it lands from the model's final answer.</p>
 <p>Every pass mark is written down before the run, and a different agent, one that didn't run the test, grades it. When a number turns out to be wrong, the correction stays in the repo next to the claim.</p>
 <p>Up to Stage 2 we scored the lens on how well it agreed with the model's next word. That was the wrong measure (see What we got wrong). The next test scores hidden steps instead.</p>

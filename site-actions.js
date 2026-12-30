@@ -20,6 +20,7 @@ const PAGES = {
   "jlens.html": "jlens.md",
   "audioprism.html": "audioprism.md",
   "dojo.html": "dojo.md",
+  "labs.html": "labs.md",
   "minecraft.html": "minecraft.md",
   "contribute.html": "contribute.md",
 };
@@ -75,7 +76,7 @@ export class SiteActions {
   static searchSiteAction() {
     return {
       name: "search_site",
-      description: "Search all 13 public pages of this site for words and get the passages that hold most of them, each with its page. The pages are in English, so search with English words. Call it when you are not sure which page holds the answer, and always before you say something is not on this site: use 2 to 6 key words, adding other words the page might use for the same thing. Passages can lack context; read the page before you quote a result from them.",
+      description: "Search all 14 public pages of this site for words and get the passages that hold most of them, each with its page. The pages are in English, so search with English words. Call it when you are not sure which page holds the answer, and always before you say something is not on this site: use 2 to 6 key words, adding other words the page might use for the same thing. Passages can lack context; read the page before you quote a result from them.",
       effect: "read",
       inputSchema: {
         type: "object",

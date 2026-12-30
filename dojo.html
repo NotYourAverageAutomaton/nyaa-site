@@ -39,6 +39,10 @@ svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}path{fi
 .film{position:relative;margin:0 auto;width:min(1280px,100%);padding:0 0 12vh}.film img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 @media(max-width:760px){.s{min-height:82svh;place-items:center start;padding:7vh 7vw 19vh}.w{flex-direction:column;align-items:flex-start;gap:.42em;font-size:min(12.4vw,7.4vh)}.w i{left:0;top:88%;transform:none;font-size:15px}button{text-align:left}}@media(max-width:760px) and (max-height:640px){.s{min-height:0;padding:62px 7vw 100px}.w{font-size:min(12.4vw,6.1vh)}.say{bottom:0}.next a{padding:4px 18px;min-height:44px;line-height:36px}.next{padding-bottom:6px}}
 @media(min-width:761px) and (max-height:520px){.s{min-height:0;padding:43vh 5vw 92px}.say{bottom:6px}.say small{margin-top:0}.next a{padding:0 18px;line-height:44px}.next{padding-bottom:0}.w{font-size:4.4vw}}
+.told button{color:var(--light);border-bottom:2px solid var(--light);padding:0 .06em}.told button::after{content:"";display:inline-block;width:.5em;height:.5em;margin-left:.22em;background:var(--light);-webkit-mask:var(--turn) center/contain no-repeat;mask:var(--turn) center/contain no-repeat}.told{--turn:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 12a8 8 0 1 1-2.6-5.9'/%3E%3Cpath d='M20.5 2.5v5h-5'/%3E%3C/svg%3E")}
+@media(min-width:761px){.told .w{font-size:clamp(30px,4.4vw,96px)}}
+.intro{padding:84px 6vw 0}.intro h1{margin:0;font-weight:300;font-size:clamp(30px,3.1vw,50px);line-height:1.1;letter-spacing:-.02em}.intro p{margin:.3em 0 0;line-height:1.4}.intro .what{font-size:clamp(18px,1.5vw,24px);color:#cfc9c1}.intro .do{font-size:clamp(17px,1.3vw,21px);color:var(--light)}
+.told.s{min-height:calc(88svh - 200px);padding:min(24vh,23vw) 5vw 17vh}@media(max-width:760px){.intro{padding-top:62px}.told.s{min-height:0;padding:2vh 7vw 112px}.told .w{font-size:min(11.2vw,5.2vh)}}@media(max-width:760px) and (max-height:640px){.intro{padding-top:50px}.intro h1{font-size:24px}.intro p{margin-top:2px}.intro .what,.intro .do{font-size:15px;line-height:1.3}.told.s{padding:8px 7vw 84px}.told .w{font-size:4.6vh;gap:.36em}.told .w i{font-size:13px}.told .say{font-size:15px}.told .say small{font-size:13px;margin-top:0}}@media(min-width:761px) and (max-height:520px){.intro{padding-top:44px;display:grid;grid-template-columns:auto 1fr;gap:0 24px;align-items:baseline}.intro .do{grid-column:1/3}.intro h1{font-size:26px}.told.s{min-height:0;padding:23vh 5vw 72px}}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 a{color:var(--ink);text-decoration-color:var(--light);text-underline-offset:.25em}a:focus-visible,video:focus-visible,summary:focus-visible{outline:3px solid var(--light);outline-offset:4px}
 .top{position:absolute;z-index:2;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:max(14px,env(safe-area-inset-top)) 5vw 0;font-size:16px}.top a{display:inline-block;min-width:44px;min-height:44px;line-height:44px;text-decoration:none;color:#a8a29b}.top a:last-child{text-align:right}.top a:hover{color:var(--ink)}
@@ -50,16 +54,18 @@ summary{cursor:pointer;min-height:44px;line-height:44px;color:var(--ink)}details
 </style>
 </head>
 <body>
-<nav class="top" aria-label="Site"><a href="/">NYAA</a><a href="/experiments.html">Experiments</a></nav>
+<nav class="top" aria-label="Site"><a href="/">NYAA</a><a href="/labs.html">Labs</a></nav>
 <main>
-<h1 class="vh">Touch a sentence</h1>
-<section class="s" id="sentence" aria-label="A sentence to touch"><svg aria-hidden="true"><g class="glow"></g><g class="line"></g></svg>
+<header class="intro"><h1>Touch a sentence</h1><p class="what">See how an AI links the words of a sentence.</p><p class="do">Tap or click the last words to change them, and watch the thick line move.</p></header>
+<section class="s told" id="sentence" aria-label="A sentence to touch"><svg aria-hidden="true"><g class="glow"></g><g class="line"></g></svg>
 <p class="w"><span data-n="0">The cat<i></i></span> <span data-n="1">drank<i></i></span> <span data-n="2">the milk<i></i></span> <span data-n="3">because<i></i></span> <span class="it">it</span> <span><button type="button" aria-describedby="say">was thirsty.</button></span></p>
-<p class="say"><span id="say" aria-live="polite">“It” means <b>the cat</b>.</span><small>How much “it” looks at each word. The numbers are made up.</small></p></section>
+<p class="say"><span id="say" aria-live="polite">“It” means <b>the cat</b>.</span><small>How strongly “it” is tied to each word. The numbers are made up, to show the idea.</small></p></section>
 <p class="next"><a href="#film">The film, 47 seconds</a></p>
 <div class="film" id="film"><video controls playsinline preload="none" poster="/dojo/still.jpg" width="1280" height="720" aria-label="Film of the VR dojo, 47 seconds, without sound. What it shows is written below."><source src="/dojo/dojo-1080.mp4" type="video/mp4" media="(min-width:1100px)"><source src="/dojo/dojo-720.mp4" type="video/mp4"></video></div>
 <section class="about">
-<h2>This is our VR dojo.</h2>
+<h2>What the line shows</h2>
+<p>Here “it” could be the cat or the milk, and the last words tell you which. AI models link words in a similar way: some count a lot for each other, some hardly at all. That is called attention, and today's chatbots are built on it.</p>
+<h2 style="margin-top:1.4em">This is our VR dojo.</h2>
 <p>You stand inside the way a language model reads, and you change things with your finger.</p>
 <p>The numbers in the scene are made up so that you can follow them; the arithmetic is the real one. A real model has hundreds of these at once. In this film a program moves the hand, and the hand was drawn for the film.</p>
 <p>This is a prototype and a work in progress. Grok, from SpaceXSI (formerly xAI), is still building it, together with the rest of the NYAA crew. It's made for Meta Quest headsets, and there is nothing to download yet.</p>

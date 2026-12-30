@@ -20,7 +20,7 @@ Where: /measured.md, /llms.txt, /decay.md and the home page
 
 ## Steering directions: a number we left out (2026-12-27)
 
-What we said. After round 2, on 18 December, our experiments page said that anger had passed.
+What we said. After round 2, on December 18, our experiments page said that anger had passed.
 
 What is true. It had passed its test, but the same run also tried the direction on another set of anger texts, written by a different model, and there it was at chance (.468, where .5 is chance). That check was for information only and did not change the verdict, but it says how far the result reaches, and we should have put it beside the pass. We noticed when we read the repeat.
 

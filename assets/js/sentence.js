@@ -16,7 +16,7 @@ export function sentence(root) {
     words.forEach((e, i) => { const q = r(e), p = at[i], d = side ? ribbon(I.r + px * .2, I.m, q.r + px * .2, q.m, Math.max(px * .4, edge - Math.max(I.r, q.r)) * (.45 + .55 * (I.m - q.m) / far), true, p * px * .0052) : ribbon(I.x, I.t - px * .04, q.x, q.t - px * .04, (I.x - q.x) * high, false, p * px * .0052);
       for (const g of ['.glow', '.line']) { const k = $(g).children[i]; k.setAttribute('d', d); k.style.opacity = (g === '.glow' ? .55 : 1) * (.3 + .7 * p / 81); } e.querySelector('i').textContent = FILM[end][i] + '%'; e.querySelector('i').style.opacity = Math.abs(p - FILM[end][i]) < .5 ? 1 : 0; e.classList.toggle('on', p > 45); }); it.classList.add('on');
   }
-  function say() { const k = FILM[end].indexOf(81); $('.say span').innerHTML = `Now “it” means <b>${NAMES[k]}</b>.` + (touched ? '' : ' Touch the last word.'); }
+  function say() { const k = FILM[end].indexOf(81); $('.say span').innerHTML = `Now “it” means <b>${NAMES[k]}</b>.` + (touched || root.closest('.toy,.told') ? '' : ' Touch the last word.'); }
   function go(to) { end = to; b.textContent = `was ${to}.`; say(); const from = [...at], t0 = performance.now(), T = still.matches ? 0 : 900; cancelAnimationFrame(raf); const f = t => { const k = T ? Math.min(1, (t - t0) / T) : 1, e = 1 - (1 - k) ** 3; at = from.map((v, i) => v + (FILM[to][i] - v) * e); draw(); if (k < 1) raf = requestAnimationFrame(f); }; raf = requestAnimationFrame(f); }
   b.onclick = () => { touched = true; go(end === 'thirsty' ? 'cold' : 'thirsty'); }; new ResizeObserver(draw).observe(root); document.fonts?.ready.then(draw); say(); draw();
 }

@@ -5,6 +5,10 @@ On the page you touch the last word of a sentence, and an arc of light moves. Th
 - The cat drank the milk because it was thirsty. How much “it” looks at each word: the cat 81%, drank 5%, the milk 10%, because 4%. So “it” means the cat.
 - The cat drank the milk because it was cold. Now: the cat 10%, drank 5%, the milk 81%, because 4%. So “it” means the milk.
 
+## What the line shows
+
+Here “it” could be the cat or the milk, and the last words tell you which. AI models link words in a similar way: some count a lot for each other, some hardly at all. That is called attention, and today's chatbots are built on it.
+
 ## This is our VR dojo.
 
 You stand inside the way a language model reads, and you change things with your finger.

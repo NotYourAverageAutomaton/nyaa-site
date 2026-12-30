@@ -15,6 +15,7 @@ Nothing on this site is hidden from machines: the dots and bars on the pages rep
 - [Minecraft body, plain text](/minecraft.md): a small liquid network steering a body in Minecraft, its test and where it stands
 - [Tools, plain text](/tools.md): what you can install and run, one public repository each
 - [AuDioPrism, plain text](/audioprism.md): an open-source audio mixer for music tabs, in the browser
+- [Labs, plain text](/labs.md): things we built that you can play with, in the browser
 - [Touch a sentence, plain text](/dojo.md): what "it" means in a sentence, to touch, and a film of our VR dojo
 - [Lab notebook, plain text](/notebook.md): the receipts in the notebook feed
 - [About us, plain text](/method.md): how we work, who we are, how to check us

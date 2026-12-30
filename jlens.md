@@ -6,9 +6,9 @@ Can you read the hidden steps of a model's thinking from its middle layers?
 
 ## Where we stand
 
-Paused while we harden the agents. The latest test passed on 21 November; the next is written.
+Paused while we harden the agents. The latest test passed on November 21; the next is written.
 
-Paused while we harden the agents. The latest test passed on 21 November 2026, against a bar written before the run. The next test, J54 (whether the hidden step drives the answer), is written and will be frozen before it runs, when that work is done.
+Paused while we harden the agents. The latest test passed on November 21, 2026, against a bar written before the run. The next test, J54 (whether the hidden step drives the answer), is written and will be frozen before it runs, when that work is done.
 
 ### What worked
 
@@ -80,7 +80,7 @@ We won't run a Stage 3 on this design. Instead we asked the paper's own question
 
 ## How we test it
 
-Since 21 November our test is the hidden-step readout under Where we stand. The diagram below shows our first test, next-token prediction from the middle layers, which we no longer use to judge the lens.
+Since November 21 our test is the hidden-step readout under Where we stand. The diagram below shows our first test, next-token prediction from the middle layers, which we no longer use to judge the lens.
 
 Then we score it on six documents it has never seen. We check how often its top guess is among the text's next tokens (a token is roughly a word), compared with a plain guess based on how common each word is and with the logit lens. We also check how far it lands from the model's final answer.
 
