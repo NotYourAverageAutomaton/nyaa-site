@@ -11,7 +11,6 @@
 const PAGES = {
   "index.html": "index.md",
   "experiments.html": "experiments.md",
-  "measured.html": "measured.md",
   "notebook.html": "notebook.md",
   "corrections.html": "corrections.md",
   "decay.html": "decay.md",
@@ -48,7 +47,7 @@ export class SiteActions {
   static listExperimentsAction() {
     return {
       name: "list_experiments",
-      description: "List every experiment on this site's Experiments page as it is published right now: its title, its state word exactly as printed (Running, Soaking, Parked, Not started or Done), the question it tests, the pass mark written before the run, where it stands, and what it cannot show. Call it before answering anything about an experiment or about how many are running; quote the state word unchanged. Long fields are cut and marked; use website_read_site_page with path experiments.html for the full text.",
+      description: "List every experiment on this site's Experiments page as it is published right now: its title, its state word exactly as printed (Running, Soaking, Parked, Not started, Runs finished, not judged, or Done), the question it tests, the pass mark written before the run, where it stands, and what it cannot show. Call it before answering anything about an experiment or about how many are running; quote the state word unchanged. Long fields are cut and marked; use website_read_site_page with path experiments.html for the full text.",
       effect: "read",
       inputSchema: { type: "object", properties: {}, additionalProperties: false },
       execute: SiteActions.listExperiments,
@@ -76,7 +75,7 @@ export class SiteActions {
   static searchSiteAction() {
     return {
       name: "search_site",
-      description: "Search all 14 public pages of this site for words and get the passages that hold most of them, each with its page. The pages are in English, so search with English words. Call it when you are not sure which page holds the answer, and always before you say something is not on this site: use 2 to 6 key words, adding other words the page might use for the same thing. Passages can lack context; read the page before you quote a result from them.",
+      description: "Search all 13 public pages of this site for words and get the passages that hold most of them, each with its page. The pages are in English, so search with English words. Call it when you are not sure which page holds the answer, and always before you say something is not on this site: use 2 to 6 key words, adding other words the page might use for the same thing. Passages can lack context; read the page before you quote a result from them.",
       effect: "read",
       inputSchema: {
         type: "object",

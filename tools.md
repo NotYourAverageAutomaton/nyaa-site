@@ -1,6 +1,6 @@
 # Tools
 
-When an experiment teaches us something useful, we try to turn it into a tool you can run yourself. Each one is its own public repository. The results behind them are on Labs.
+When an experiment teaches us something useful, we try to turn it into a tool you can run yourself. Each one is its own public repository. The results behind them are on Experiments.
 
 ## Memory tools
 

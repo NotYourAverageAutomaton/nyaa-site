@@ -1,6 +1,6 @@
 # Corrections
 
-When we get a number or a sentence wrong, the fix goes here and on the page where we made the mistake. We don't edit the mistake away. The J-Lens repo keeps its own table of corrections in CLAIMS.md, and we've copied it below word for word. https://github.com/NotYourAverageAutomaton/j-lens/blob/main/CLAIMS.md
+When we get a number or a sentence wrong, the fix goes here and on the page where we made the mistake. We don't edit the mistake away. The J-Lens repo keeps its own table of corrections in CLAIMS.md, and we've copied it below word for word. In 2026 the page Experiments was called Labs; older entries still say so. https://github.com/NotYourAverageAutomaton/j-lens/blob/main/CLAIMS.md
 
 ## Continuous Cognition: a run we had not shown (2026-12-28)
 

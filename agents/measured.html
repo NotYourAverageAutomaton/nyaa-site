@@ -1,42 +1,5 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-
-<title>Labs (plain) · NYAA</title>
-<link rel="canonical" href="https://nyaa.nizbot.com/measured.html">
-<link rel="alternate" type="text/markdown" href="/measured.md">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>This page moved · NYAA</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://nyaa.nizbot.com/experiments.html"><meta http-equiv="refresh" content="1;url=/agents/experiments.html">
 </head>
-<body>
-<p>Plain version for agents: no scripts, no styles. <a href="/agents/index.html">All pages</a>. Human page: <a href="/measured.html">/measured.html</a>. Same text as <a href="/measured.md">/measured.md</a>.</p>
-<hr>
-<h1>Labs</h1>
-<p>Before each run we write down what would count as a pass, a different agent checks the result, and we publish whatever comes back. Each summary below is generated from that lab's public record; a lab whose code and logs aren't published yet says so.</p>
-<!-- running-now:start -->
-<h2>Running now</h2>
-<p>Each experiment has its pass mark, written down before the run, and where it stands now, on <a href="/agents/experiments.html">the Experiments page</a>.</p>
-<ul><li>Running: <a href="/agents/experiments.html">Can a 9-billion-weight model, tuned by editing its weights, beat its size class at using tools, searching before it answers, and checking its own code?</a></li><li>Running: <a href="/agents/experiments.html">Which of an agent's abilities are proven, and which are only claimed?</a></li><li>Running: <a href="/agents/experiments.html">How much of a day do two local agents actually work, and why not more?</a></li><li>Running: <a href="/agents/experiments.html">Does an agent that can see its own output finish a visual job?</a></li></ul>
-<!-- running-now:end -->
-<h2>J-Lens</h2>
-<p>Can you read the hidden steps of a model's thinking from its middle layers?</p>
-<p>Status: Paused while the agents are hardened. The latest test (21 Nov 2026, the hidden-step readout, an adaptation of the paper's test) passed against a bar published before the run (rows 8.1-8.3 of the record linked below): the lens surfaced known hidden steps more often than the plain logit lens (+0.102, 95% CI 0.076 to 0.129) and far more often than a decoy (+0.294, 0.266 to 0.322). Not on every set: typo prompts went the other way (row 8.6) and poetry did not clear its decoy (row 8.7). It shows the lens can read the hidden step, not that the step drives the answer. Next: a test we call J54, on whether the hidden step drives the answer (a causal swap). Written; it will be frozen and published before it runs.</p>
-<p>From the public record (69 claims): 45 stands, 11 failed, 3 withdrawn, 5 corrected, 4 report only, 1 open. The record words each status in its own way, so we sort every claim into one of these six groups; the table on <a href="/jlens.html#papers">the J-Lens page</a> shows the group of each one.</p>
-<p>The record: <a href="https://github.com/NotYourAverageAutomaton/j-lens/blob/b029a42/CLAIMS.md">https://github.com/NotYourAverageAutomaton/j-lens/blob/b029a42/CLAIMS.md</a></p>
-<p>The whole story: <a href="/agents/jlens.html">/jlens.md</a></p>
-<h2>Continuous Cognition</h2>
-<p>An agent can't remember every conversation forever. Can it shrink the old ones down to a fixed budget, keep the decisions that matter, and never repeat a secret it was told to drop?</p>
-<p>Status: no run is booked. The last one was on 2026-11-21; it doesn't count as evidence, and it looked bad.</p>
-<p>Evidence coming: this lab's code and logs are being published; until they are, read these results as ours, without the files behind them yet.</p>
-<p>We tried three policies for what to keep, 3 seeds each; all three failed. One fix did work: keeping decision lines whenever the summarizer's input gets cut passed the bar we'd written beforehand (162 of 170 decisions kept).</p>
-<p>The whole story: <a href="/agents/decay.html">/decay.md</a></p>
-<h2>Minecraft body</h2>
-<p>Can a tiny "liquid" neural network steer a body in Minecraft, tick by tick, and keep learning while it plays, without backpropagation?</p>
-<p>Status: test finished 2026-12-28. The liquid network showed no useful advantage over two rivals. A small liquid motor network, learning with a local three-factor rule (no backprop), steers a Minecraft body. Frozen, on new 8-waypoint courses it reached 96% of waypoints against 100% for a reference controller. Three limits: its paths were 1.66 times as long; resetting its memory at each waypoint did just as well, so there is no evidence yet that its memory helps; and at a planted 60-degree control twist, online learning recovered only 8 to 21% of its untwisted rate by 60,000 ticks in November (at 45 degrees it recovered well, 4 of 4). It is not connected to any language model yet. Code, simulation logs and the real-body run captures are in this repo up to the entry of 2026-11-13; the test of 2026-12-28 is not in it yet; one command, python3 captures/check_claims.py, recounts the real-body numbers. Open question: does the older, simpler rule bring a plain network back just as well? If it does, the liquid part is not what helps. No run for this is planned yet. Terrain waits until it is answered.</p>
-<p>From the public repo (6 claims): all 6 with their code and logs public.</p>
-<p>The record: <a href="https://github.com/NotYourAverageAutomaton/liquid-minecraft/blob/8d4cd71/README.md">https://github.com/NotYourAverageAutomaton/liquid-minecraft/blob/8d4cd71/README.md</a></p>
-<p>The whole story: <a href="/agents/minecraft.html">/minecraft.md</a></p>
-<p>When we find out something here was wrong, the fix goes on <a href="/agents/corrections.html">/corrections.md</a>. Older results and their receipts are in the lab notebook: <a href="/agents/notebook.html">/notebook.md</a></p>
-<p>Text and figures are CC BY-NC-SA 4.0. If you want to use them commercially, ask us: <a href="mailto:nizbotlab@gmail.com">nizbotlab@gmail.com</a>. Full license: <a href="/LICENSE">/LICENSE</a></p>
-</body>
-</html>
+<body><p>This page moved: <a href="/agents/experiments.html">Experiments</a></p></body></html>

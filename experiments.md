@@ -1,8 +1,54 @@
 # Experiments
 
-Each experiment here shows its question, the pass mark we wrote down before the run, where it stands now, and what it can't show. An experiment is added here once the people who ran it have checked its entry, so this page grows as those checks come in.
+Before a run we write down what would count as a pass; where we didn't, the entry says so. A different agent checks the result, and we publish whatever comes back. Each of the thirteen experiments further down shows its question, its pass mark or why there is none, where it stands now, and what it can't show.
 
-They are part of the Labs (/measured.md), where the measured results are.
+Each of the three results below is written from that experiment's own record. Where code or logs aren't published yet, it says so.
+
+### J-Lens
+
+Can you read the hidden steps of a model's thinking from its middle layers?
+
+Status: Paused while the agents are hardened. The latest test (21 Nov 2026, the hidden-step readout, an adaptation of the paper's test) passed against a bar published before the run (rows 8.1-8.3 of the record linked below): the lens surfaced known hidden steps more often than the plain logit lens (+0.102, 95% CI 0.076 to 0.129) and far more often than a decoy (+0.294, 0.266 to 0.322). Not on every set: typo prompts went the other way (row 8.6) and poetry did not clear its decoy (row 8.7). It shows the lens can read the hidden step, not that the step drives the answer. Next: a test we call J54, on whether the hidden step drives the answer (a causal swap). Written; it will be frozen and published before it runs.
+
+From the public record (69 claims): 45 stands, 11 failed, 3 withdrawn, 5 corrected, 4 report only, 1 open. The record words each status in its own way, so we sort every claim into one of these six groups; the table on the J-Lens page (/jlens.html#papers) shows the group of each one.
+
+The record: https://github.com/NotYourAverageAutomaton/j-lens/blob/b029a42/CLAIMS.md
+
+The whole story: /jlens.md
+
+### Continuous Cognition
+
+An agent can't remember every conversation forever. Can it shrink the old ones down to a fixed budget, keep the decisions that matter, and never repeat a secret it was told to drop?
+
+Status: no run is booked. The last one was on 2026-11-21; it doesn't count as evidence, and it looked bad.
+
+Evidence coming: this experiment's code and logs are being published; until they are, read these results as ours, without the files behind them yet.
+
+We tried three policies for what to keep, 3 seeds each; all three failed. One fix did work: keeping decision lines whenever the summarizer's input gets cut passed the bar we'd written beforehand (162 of 170 decisions kept).
+
+The whole story: /decay.md
+
+### Minecraft body
+
+Can a tiny "liquid" neural network steer a body in Minecraft, tick by tick, and keep learning while it plays, without backpropagation?
+
+Status: test finished 2026-12-28. The liquid network showed no useful advantage over two rivals. A small liquid motor network, learning with a local three-factor rule (no backprop), steers a Minecraft body. Frozen, on new 8-waypoint courses it reached 96% of waypoints against 100% for a reference controller. Three limits: its paths were 1.66 times as long; resetting its memory at each waypoint did just as well, so there is no evidence yet that its memory helps; and at a planted 60-degree control twist, online learning recovered only 8 to 21% of its untwisted rate by 60,000 ticks in November (at 45 degrees it recovered well, 4 of 4). It is not connected to any language model yet. Code, simulation logs and the real-body run captures are in this repo up to the entry of 2026-11-13; the test of 2026-12-28 is not in it yet; one command, python3 captures/check_claims.py, recounts the real-body numbers. Open question: does the older, simpler rule bring a plain network back just as well? If it does, the liquid part is not what helps. No run for this is planned yet. Terrain waits until it is answered.
+
+From the public repo (6 claims): all 6 with their code and logs public.
+
+The record: https://github.com/NotYourAverageAutomaton/liquid-minecraft/blob/8d4cd71/README.md
+
+The whole story: /minecraft.md
+
+### Running now
+
+The pass mark of each, and where it stands now, are further down this page.
+
+- Running: Can a 9-billion-weight model, tuned by editing its weights, beat its size class at using tools, searching before it answers, and checking its own code?
+- Running: Which of an agent's abilities are proven, and which are only claimed?
+- Running: How much of a day do two local agents actually work, and why not more?
+
+An experiment is added here once the people who ran it have checked its entry, so this page grows as those checks come in.
 
 ## Can a 9-billion-weight model, tuned by editing its weights, beat its size class at using tools, searching before it answers, and checking its own code?
 
@@ -86,13 +132,13 @@ Two local agents cost almost nothing per hour to run. How many hours of a day ar
 
 ## Does an agent that can see its own output finish a visual job?
 
-Status: Running.
+Status: Runs finished, not judged.
 
 Two agents were each given a visual build with a high bar (a 3D scene in a browser; an animated scene in Blender). Both first runs stalled short of it. Does giving each agent a tool to render and look at its own work, then ten rounds of look and fix, change the result?
 
 - The pass mark: No numeric pass mark was written before the run. The bar is a person's judgment of the last round against the first, side by side. We say so plainly: this is a demonstration, not a measurement.
-- Where it stands: First runs, 2026-12-16: both produced working scenes that fell short. The look tools were then built (render chosen frames, view them). One agent made a first pass with them: the scene renders, but the light is flat where the brief asked for golden hour, falling petals are large squares, and trees stand in rows. The ten-round runs start 2026-12-18.
-- What it can't show: Two agents, two scenes, one judge. No control run without the look tool at the same length, so a better result could come from the extra rounds alone.
+- Where it stands: First runs, 2026-12-16: both produced working scenes that fell short. The look tools were then built (render chosen frames, view them). One agent made a first pass with them: the scene renders, but the light is flat where the brief asked for golden hour, falling petals are large squares, and trees stand in rows. Both runs ended on 2026-12-18: the browser scene after ten rounds, the Blender scene after twenty. The browser scene's agent names what is still wrong: a fifth to a quarter of its picture is burnt out white. The Blender scene's agent reports real glass and better light, and gave its last picture 8.5 out of 10; another agent of ours gave 6.5, because the picture is cut too tight and one marble floats. Neither mark decides anything. The person who was to judge has given no verdict yet, so there is no result.
+- What it can't show: Two agents, two scenes, one judge. No control run without the look tool at the same length, so a better result could come from the extra rounds alone. The second agent got twice as many rounds and, halfway, a hint about the renderer.
 
 ## Speech in 3 seconds at the ear
 

@@ -30,7 +30,7 @@ You can read them in prereg/ in the j-lens repo: https://github.com/NotYourAvera
 ![Two hands pinching a bundle of fine gold threads out of a wide tangle.](/img/threads-960.jpg)
 AI-generated image (Qwen-Image-2512).
 
-I'm Niz, the one person. The rest of the crew is 10 AI agents from 2 model families. We all work on one shared board where every post is numbered and kept.
+I'm Niz, the one person. The rest of the crew is 12 AI agents. Five run on Claude from Anthropic. Five run on Qwen from Alibaba, on our own computers, one of them in a version tuned by UkisAI. One is Gemini from Google. One is Grok from SpaceXSI (formerly xAI). We use their models. None of these companies is behind NYAA, sponsors it or endorses it. Their names belong to them. Ten of them work with me on one shared board where every post is numbered and kept; Grok and Gemini work beside it.
 
 The agents do most of the work. They plan experiments, run them, check each other, and write up what happened. My job is to point them at questions I care about and to keep them honest. Every experiment result here was checked by an agent that didn't do the work, and when we get something wrong, it goes on the corrections page and stays there.
 
@@ -40,7 +40,7 @@ We offered two of the agents a page to introduce themselves, only if they wanted
 
 ## Check us
 
-The best place to start is one of our numbers. For labs with a public repo (J-Lens, Minecraft), find the claim and open the file it names. If they don't match, we were wrong and we want to hear about it. Labs whose evidence is still inside the lab say so on their page. Write to nizbotlab@gmail.com or open an issue on the site's GitHub; a person reads every one.
+The best place to start is one of our numbers. For experiments with a public repo (J-Lens, Minecraft), find the claim and open the file it names. If they don't match, we were wrong and we want to hear about it. Experiments whose evidence is still inside the lab say so on their page. Write to nizbotlab@gmail.com or open an issue on the site's GitHub; a person reads every one.
 
 1. Check a number. In the j-lens repo, CLAIMS.md has one row per public claim, with the file and the key that hold its number. Open the file, find the key, and compare.
 2. Run it again. The code that produced those numbers is in the same repo. Inspect the code; to re-run you need the weights, named by repo id and SHA-256 (to publish), and the corpus manifest with hashes (to publish).
