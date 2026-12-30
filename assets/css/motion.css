@@ -47,6 +47,8 @@ main.v4.labs .cards{padding-top:clamp(24px,3vw,40px)}
 /* the stage moves off-stage tiles sideways with transforms, which count toward the page's scroll width (measured
    405px in a 390px phone); clip sideways at the track. clip, not hidden: no scroll container, so the sticky frame works */
 .stage-track{overflow-x:clip}
+/* tiles waiting to swoop in stand up to 84px to the side (27px over the edge at 1280): clip the page the same way */
+main{overflow-x:clip}
 /* the stage tiles get the site's tile size on the stage */
 .stage-on>.tile{max-width:640px;width:100%}
 .stage-live .stage-meter{color:var(--muted)}

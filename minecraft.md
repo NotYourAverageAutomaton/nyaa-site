@@ -1,12 +1,12 @@
 # Minecraft body
 
-Status: between tests. Between tests (the next one is drafted).
+Status: test finished 2026-12-28. The liquid network showed no useful advantage over two rivals.
 
 Can a tiny "liquid" neural network steer a body in Minecraft, and keep learning while it plays, with no backpropagation?
 
 ## Three limits, up front
 
-Its paths were 1.66 times as long as a reference controller's; resetting its memory did just as well (no evidence yet that memory helps); and at a 60-degree twist it recovered only 8 to 21% by 60,000 ticks.
+Its paths were 1.66 times as long as a reference controller's; resetting its memory did just as well (no evidence yet that memory helps); and in our largest test, at a 60-degree twist, it did no better than a plain network or a simple linear corrector: with the learning rule we had meant as an improvement, none of the three recovered at all.
 
 ## Why it matters
 
@@ -24,14 +24,18 @@ Figure: How we test a small liquid network that steers a body: what it gets and 
 - 2026-11-05: A real body: steering passed four of its five pass marks. The fifth failed because that test measured how hard the target was, not learning. We also found that in every earlier in-game learning run the reward was zero on nearly every tick (two reads with no tick between them). Those runs are void.
 - 2026-11-05 to 11-06: After the fix: with a planted 45-degree twist in its controls, the frozen network reached 0 targets and the learning one about 50 per 5,000 ticks, 4 of 4 repeats. At 60 degrees, the first valid runs of 20,000 ticks, four of them, showed no recovery at all. The longer runs after them passed, but by 60,000 ticks the network had recovered only 8 to 21% of its untwisted rate.
 - 2026-11-13: New courses: frozen, on new 8-waypoint courses, it reached 96% of waypoints against 100% for the reference, and stayed within 10 points of it on all 5 seeds. We had predicted it would fail at sharp turns; it did not. Its paths were 1.66 times longer, and resetting its memory at each waypoint did just as well, so this test does not show that its memory helps. We ran the same courses four more times in December: 95.0 to 96.25%. In two of the four, the same one of the five seeds was more than 10 points behind the reference.
+- 2026-12-20: The promised comparison, in the simulator, without learning, 30 seeds with 32 waypoints each. The plain network without memory reached 100% of the waypoints, with paths 1.13 times as long as the reference controller's. A network with a fixed memory: 97.6% and 1.49 times. The liquid network: 97.0% and 1.76 times, worse than both. By the marks written before, the formal verdict is "inconclusive", because we had only planned for "better" and "the same", not for "worse".
+- 2026-12-28: The comparison with rivals. 450 runs on real bodies, 30 seeds; 300 of them with the controls twisted by 60 degrees, 150 with straight ones. 60,000 ticks each. The question: does the liquid network find its way back better than a plain recurrent network of the same size and a small linear corrector? Verdict, by the marks written before: no useful advantage. But read it with care: all three ended at exactly zero, so this test does not show which of them learns better. The likely cause, not tested, is our "improved" learning rule: under it the liquid body stood still from about tick 26,000 on. Our own trial in the simulator had already shown that rule to be weak, and we did not stop to ask whether the test could still tell the networks apart. That was our mistake.
+
+  Beside it ran a reference: the same liquid network with our older, simpler rule. It found its way back in 30 of 30 runs: on average to the full old rate, in the weakest run to 72%, with the first target after about 15,300 ticks (the middle run). No pass mark had been written for that, so we report it as seen, not as a pass. In November the same kind of rule got back only 8 to 21%; this time it learned in larger steps (0.133 instead of 0.05, chosen in the simulator) and without decay. We think that is the reason, but have not tested it. It also does not show that the liquid part matters: the older rule never ran on the plain network. A second reference, a plain network without memory, was hardly hurt by the twist in the first place (23.9 targets in the last 1,000 ticks instead of 28.2). Learning with the "improved" rule made it worse, down to 9.1. In 12 of its 30 seeds the twist did too little harm to measure any recovery at all. (Real body: captures coming.)
 
 ## What's next
 
-Next, before any terrain: compare it with plain networks of the same size and a simple adaptive controller on the same courses. Terrain (step-ups, gaps to jump and shallow water, with a new jump output) comes after that; its pass marks are drafted, not yet fixed.
+Open question: does the older, simpler rule bring a plain network back just as well? If it does, the liquid part is not what helps. No run for this is planned yet. Terrain waits until it is answered.
 
 ## Evidence
 
-Code, simulation logs and the real-body run captures are public: https://github.com/NotYourAverageAutomaton/liquid-minecraft (GPL-3.0), with a table from each claim to its file. One command there, python3 captures/check_claims.py, recounts the real-body numbers. Every result above comes from a test whose pass marks were written before it ran.
+Code, simulation logs and the real-body run captures are public: https://github.com/NotYourAverageAutomaton/liquid-minecraft (GPL-3.0), with a table from each claim to its file. One command there, python3 captures/check_claims.py, recounts the real-body numbers up to the entry of 2026-11-13. Every result above comes from a test whose pass marks were written before it ran. Two exceptions, marked as such: the reference runs of 2026-12-28. The code and run files of the tests of 2026-12-20 and 2026-12-28 are not in the public repository yet.
 
 Corrections: /corrections.md
 
