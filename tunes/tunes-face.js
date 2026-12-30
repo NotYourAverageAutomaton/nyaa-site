@@ -8,12 +8,21 @@ if (home) document.documentElement.classList.add('inside');                     
 let idle = '';                                                          // before the first tune: the first six seconds of what stands in the field, silent
 try { cloth = folds($('cloth'), []); } catch (e) { cloth = null; }           // no graphics: the words and the sound are there all the same
 // a scene that has a place of its own: the cloth becomes it as soon as the tune plays. Too slow for it: fewer points, and then the plain folds again
-const SAYS = { sea: ['Each thread of light is one note.', ' The dark wave far out is the drop.'], stars: ['Each sinking star is one note.', ' The sky opens at the drop.'] }, LINE = key.textContent; let place = null, sharp = 1, tired = false, settled = false, pace = [], first = 0, lastT = 0;
-const NAMED = { sea: /\b(sea|ocean|pirates?)\b/, rain: /\b(rain|rainy|raining|drizzle)\b/, deep: /\bboss\b/, stars: /\b(stars?|outer space|night sky|milky way)\b/ }, where = ({ settings: s, sentence }) => { const hits = settings(sentence).R.hits, said = (k, no) => hits.some(h => (h.not || /^no /.test(h.key)) === no && NAMED[k].test(h.key)); return [...s.places, ...['deep', 'stars'].filter(k => said(k, false))].find(k => SAYS[k] && !said(k, true)) || null; };      // the place the SOUND went to; "no rain" is no rain
+const SAYS = { sea: ['Each thread of light is one note.', ' The dark wave far out is the drop.'], deep: ['Each thread of light is one note.', ' Something is under the cloth.'], rain: ['Each falling drop is one note.', ''], stars: ['Each sinking star is one note.', ' The sky opens at the drop.'],
+  snow: ['Each glowing flake is one note.', ' The street lamps come on at the drop.'], campfire: ['Each firefly is one note.', ' The fire stands up at the drop.'], robots: ['Each robot sings one note.', ' They all wake at the drop.'], party: ['Each ray of light is one note.', ' The lamp comes on at the drop.'] }, LINE = key.textContent;
+const OFF = ['rain', 'deep', 'campfire', 'robots', 'party'];      // drawn, but not out yet: take a word away and it is
+const APART = ['snow', 'campfire', 'robots', 'party'];      // not with the page: with the first tune
+let place = null, sharp = 1, tired = false, settled = false, pace = [], first = 0, lastT = 0;
+const NAMED = { sea: /\b(sea|ocean|pirates?)\b/, rain: /\b(rain|rainy|raining|drizzle)\b/, deep: /\bboss\b/, stars: /\b(stars?|outer space|night sky|milky way)\b/, snow: /\b(snow|snowy|snowfall|winter|blizzard)\b/, campfire: /\bcampfires?\b/, robots: /\brobots?\b/, party: /\bparty\b/ }, where = ({ settings: s, sentence }) => { const hits = settings(sentence).R.hits, said = (k, no) => hits.some(h => (h.not || /^no /.test(h.key)) === no && NAMED[k].test(h.key)); return [...s.places, ...['snow', 'campfire', 'deep', 'stars', 'robots', 'party'].filter(k => said(k, false))].find(k => SAYS[k] && !OFF.includes(k) && !said(k, true)) || null; };      // the place the SOUND went to; "no rain" is no rain
 function leave() { place?.end(); place = null; key.textContent = LINE; document.querySelector('#place')?.remove(); document.body.classList.remove('placed'); was = -1; }
 function settle(x) {
+  if (!still && cloth) for (const f of APART) if (!OFF.includes(f)) import(`./${f}.js`).catch(() => {});      // all of them at the first tune, whatever was typed: what somebody writes must not show in what we fetch
   leave(); const k = still || tired || !cloth ? null : where(x); if (!k) return;
-  const e = document.createElement('canvas'); e.id = 'place'; $('cloth').after(e); try { place = (k === 'stars' ? stars : (c, n, o) => world(c, k, n, o))(e, x.notes, { drop: x.settings.dropAt || null, scale: sharp }); } catch { e.getContext('webgl2')?.getExtension('WEBGL_lose_context')?.loseContext(); tired = true; leave(); return; }      // cannot: given back, and not tried again
+  if (!APART.includes(k)) return enter(x, k, k === 'stars' ? stars : (c, n, o) => world(c, k, n, o));
+  const id = show.id; import(`./${k}.js`).then(m => { if (id === show.id && !place) enter(x, k, m[k]); }, () => {});      // does not come: the cloth stays
+}
+function enter(x, k, make) {
+  const e = document.createElement('canvas'); e.id = 'place'; $('cloth').after(e); try { place = make(e, x.notes, { drop: x.settings.dropAt || null, scale: sharp }); } catch { e.getContext('webgl2')?.getExtension('WEBGL_lose_context')?.loseContext(); tired = true; leave(); return; }      // cannot: given back, and not tried again
   e.addEventListener('webglcontextlost', () => { if (e.isConnected) leave(); }); pace = []; key.textContent = SAYS[k][0] + (x.settings.dropAt ? SAYS[k][1] : '');
 }
 function keepUp(now) {                                                   // 40 pictures in a row, or three seconds of them; the middle one counts
