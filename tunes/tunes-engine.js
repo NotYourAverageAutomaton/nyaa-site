@@ -58,7 +58,7 @@ e-2 b1 l2: astronaut, deep space, hyperspace cruise, orbit, outer space, spacesh
 e-2 b1: abbey, acoustic ballad, adagio, advent, airy, altar, ambient, ambient pad, ballet, baptism, bed, bless, bossa nova at night, breath, breathe, buddha, buddhism, buddhist, calm, calm sea, candlelit church, cathedral, cathedral choir, celesta, cello, cello solo, cherub, chill, chill-out, chillhop, chillout, chillwave, choirboy, christening, church bells, church service, cloud, clouds pass, comet watching, communion, confession, convent, cool jazz, cosy, cozy, crackling, daybreak, delicate, divine, diwali, don't wake, dreamy, drowsy, eid, evensong, eventide, first light, forgive, forgiveness, fragile, fresh snow, friar, gentle, gentle piano, gentle rain, golden hour, gong, gospel reading, gregorian, hanukkah, harp music, harpist, heavenly, holy, holy night, hum, hush, hymn, hypnotic, icicle, imam, incense, innocent, kindergarten nap, lakeside, lantern, late-night jazz, lazily, lazy, lie down, light snow, lily pad, lo-fi beats, lofi beats, lofi hip hop, lone piano, lounge, lying, mantra, mass, mellow, menorah, milky way, moonlit, moonrise, morning dew, morning light, morning mist, mosque, music box, nativity, new age, night sky, nightfall, nocturne, nun, old photo, old photo album, pad, pajamas, passing clouds, passover, pastor, peace, peaceful, piano, piano piece, pilgrim, pillow, pray, prayer beads, prelude, priest, pyjamas, quiet, quiet piano, rabbi, raft, rain stops, ramadan, reeds, relax, rest, restful, ritual bath, riverbank, riverside, rowboat, sacred, sanctuary, serene, serenity, sermon, service in, shallow, shrine, silence, silent, silent night, singing bowl, sleepy, sloth, slow morning, slow piano, smooth jazz, snowy, snowy field, soft, soft jazz, soft piano, soft wind, solemn vow, solo piano, sonata, soothing, soul searching, spirit, spiritual, spring rain, stained glass, starlight, starlit, still, stillness, streamside, string quartet, summer rain, sunday mass, temple, theremin soft, tide pool, tranquil, tuck in, unwind, vicar, watching snow, watching stars, watching the, watching waves, waterside, winter wonderland
 e-2 b2 M=major: anniversary, bride, first dance, kiss, love, proposal, romance, romantic, sweetheart, tender, valentine, wedding
 e-2 b2 t-1: comfort, comfortable, home again, reunion, reunited, safe, safety, save point, save room, warm, warmth
-e-2 b2: armchair, aurora, baby, bath, bathtub, bedtime story for, blanket, bonsai, book, brushing her hair, brushing my hair, bubble baths, cabin, came home, campfire, candle, candlelight, caress, cat, chapel, christmas eve, christmas night, church, cocoa, come home, coming home, cot, cottage, couch, crackling fire, cradle, crib, cuddle, cup of coffee, cup of tea, dawn, dreamland, dreamy clouds, duvet, embers, finally home, firefly, fireplace, fireside, going home, grandma, grandmother, hammock, hearth, holding her, holding his, holding my, home at last, home for christmas, home sweet home, hot bath, hot chocolate, hot tea, hug, kitten, koi, lagoon, lake, library, lily, meadow, mom sings, monastery, mother and child, mother sings, mum brushing, mum sings, newborn, newborn baby, night light, nightlight, northern lights, nursery, nursery rhyme, ocean, pillows, pond, porch, pram, quiet evening, quiet library, quiet night, quiet place, quilt, reading, rocking, rocking chair, rocking the baby, safe place, sandman, sleeping baby, sleeping cat, sleeping child, slippers, snow, snowfall, snowflake, sofa, star, stargazing, stroller, sunrise, sunset, tea, teddy at night, tucked in, twilight, warm bath, warm bed, warm blanket, warm fire, warm hug, warm kitchen, waves, zen
+e-2 b2: armchair, aurora, baby, bath, bathtub, bedtime story for, blanket, bonsai, book, brushing her hair, brushing my hair, bubble baths, cabin, came home, campfire, bonfire, candle, candlelight, caress, cat, chapel, christmas eve, christmas night, church, cocoa, come home, coming home, cot, cottage, couch, crackling fire, cradle, crib, cuddle, cup of coffee, cup of tea, dawn, dreamland, dreamy clouds, duvet, embers, finally home, firefly, fireplace, fireside, going home, grandma, grandmother, hammock, hearth, holding her, holding his, holding my, home at last, home for christmas, home sweet home, hot bath, hot chocolate, hot tea, hug, kitten, koi, lagoon, lake, library, lily, meadow, mom sings, monastery, mother and child, mother sings, mum brushing, mum sings, newborn, newborn baby, night light, nightlight, northern lights, nursery, nursery rhyme, ocean, pillows, pond, porch, pram, quiet evening, quiet library, quiet night, quiet place, quilt, reading, rocking, rocking chair, rocking the baby, safe place, sandman, sleeping baby, sleeping cat, sleeping child, slippers, snow, snowfall, snowflake, sofa, star, stargazing, stroller, sunrise, sunset, tea, teddy at night, tucked in, twilight, warm bath, warm bed, warm blanket, warm fire, warm hug, warm kitchen, waves, zen
 e-2 b3 M=major: adoration, adore, affection, aisle, beloved, bouquet, bridal, candlelit, crush, dancing together, darling, dinner for two, embrace, engaged, engagement, fell in love, groom, hand in hand, hold hands, holding hands, honeymoon, honeymooners, last dance together, love letter, lover, marriage, married, marry me, serenade, soulmate, sweetheart dance, tenderness, vows, wedding day morning, wedding vows, will you marry
 e-2 b3: back from the war, blue sea, blue sky, home from the war, snow globe, summer evening, summer night, warm summer
 e-2 l1: lo fi, lo-fi, lofi
@@ -154,6 +154,17 @@ function saidSeconds(t){
  if(!m||/(?<![\p{L}\p{N}_])(last|final|every) $/u.test(t.slice(0,m.index)))return null;
  const n=m[1]?parseFloat(m[1]):(Object.hasOwn(NUMBERS,m[3])?NUMBERS[m[3]]:undefined);
  return n===undefined?null:[n&&(n+(m[2]||m[4]||m[6]?.5:0))*UNIT[m[5][0]],m.index,m.index+m[0].length]}
+// words that a "no" refuses: refused word -> its "no". Only small words may stand between, no comma; or/nor/and carry it down a list
+const REFUSE=set("no not never without nor isn't aren't don't doesn't didn't won't wasn't"),BETWEEN=set("a an the any more much of in on at it to sound sounds noise noises song songs music tune want need like please make play hear put have add about be"),CARRY=set("or nor and");
+// "no ocean waves": two words of one place side by side go together (SSET: compose.js)
+const samePlace=(a,b)=>Object.values(SSET).some(s=>stems(a).some(x=>s.has(x))&&stems(b).some(x=>s.has(x)));
+function refused(text,spots){
+ const off=new Map();let by=-1,after=false;
+ spots.forEach((m,i)=>{const w=m[0],gap=i?text.slice(spots[i-1].index+spots[i-1][0].length,m.index):"";
+  if(/[^\s]/.test(gap)){by=-1;after=false}
+  if(REFUSE.has(w)&&!(w=="not"&&i&&spots[i-1][0]=="why")){by=i;after=false}
+  else if(by>=0){if(after&&off.has(i-1)&&samePlace(spots[i-1][0],w))off.set(i,by);else if(after?CARRY.has(w):BETWEEN.has(w)){after=false}else if(after)by=-1;else{off.set(i,by);after=true}}});
+ return off}
 function read(text){
  const spots=[...text.matchAll(/[a-z0-9]+(?:['-][a-z0-9]+)*/g)],words=spots.map(m=>m[0]),score={e:0,b:0,t:0,l:0,u:0},votes={},why=[],unknown=[];
  // the same reading once more as a list, for whoever wants to show it: hits[k] = what one phrase of the table added; helpers = "not" and "very" that changed one
@@ -175,7 +186,7 @@ function read(text){
   else if(STRONG.has(w)||WEAK.has(w)){f=STRONG.has(w)?1.5:.5;fAt=i}
   else if(!SKIP.has(w)&&!Object.hasOwn(NUMBERS,w)&&!/^[0-9]/.test(w))unknown.push(w);
   i++}
- return{score,votes,why,unknown,words,spots:spots.map(m=>[m.index,m.index+m[0].length]),hits,helpers}}
+ return{score,votes,why,unknown,words,off:refused(text,spots),spots:spots.map(m=>[m.index,m.index+m[0].length]),hits,helpers}}
 // sums and votes -> the five settings
 function decide({e,b,t,l,u},votes){
  const mood=b-t;
@@ -263,18 +274,18 @@ const WORLDW={
  drift:"space stars star ocean sea underwater deep fog dream dreams dreaming sleep sleeping sleepy meditation clouds cloud float floating night moon moonlight whale aurora desert ice glacier planet galaxy breathe calm lake mist peace peaceful spa yoga universe satellite",
  chip:"game games pixel pixels arcade 8-bit 8bit retro robot robots level boss coin hero menu hamster guinea pig wheel funny silly jump jumping computer toy toys console dinosaur t-rex slime puzzle platformer mouse cartoon alien aliens bug ninja",
  growl:"bass dubstep monster monsters drop rave wobble heavy metal machine machines fight fighting angry rage explosion explode explodes bomb zombie zombies beast war punch gym workout destroy destruction laser lasers mech tank growl",
- pluck:"kids child children beach picnic garden summer spring sunny sun morning breakfast bird birds farm village island guitar walk walking bee bees flower flowers puppy kitten cat dog forest kitchen baking cookies campfire fireflies river market holiday butterfly grandpa's kalimba music-box rabbit",
+ pluck:"kids child children beach picnic garden summer spring sunny sun morning breakfast bird birds farm village island guitar walk walking bee bees flower flowers puppy kitten cat dog forest kitchen baking cookies campfire bonfire fireflies river market holiday butterfly grandpa's kalimba music-box rabbit",
  neon:"drive driving highway city neon car cars race racing chase night-drive run running speed fast motorcycle dance dancing disco party club synth 80s 80's future cyberpunk train skate roller police escape getaway traffic friday",
  lofi:"cafe coffee rain rainy jazz blues sunday lazy study studying homework tea book reading library lofi lo-fi chill evening bar smoky bath couch bakery slow-dance diner soup umbrella tired",
  epic:"battle dragon dragons king queen castle epic army storm thunder haunted ghost ghosts vampire temple knight sword mountain mountains hero's kingdom viking vikings pirate pirates ship giant volcano ritual witch cathedral ancient legend victory climb climbing horror cave eagle"};
 const BASEW={felt:{slow:2.2,middle:.4,fast:-4,minor:.5},drift:{slow:2,middle:.3,fast:-4},chip:{slow:-2,middle:.5,fast:1.3,major:.7},growl:{slow:-1.5,middle:-.3,fast:1,minor:.9,major:-1,drop:1.8},
  pluck:{slow:.3,middle:1.7,fast:.6,major:1.4,minor:-.4},neon:{slow:-2.5,middle:.8,fast:1.7,drop:.8},lofi:{slow:1,middle:1.5,fast:-3},epic:{slow:.2,middle:.3,fast:.6,minor:.8,major:-.4,swell:1.6,drop:.7}};
 const WSET=Object.fromEntries(Object.entries(WORLDW).map(([k,v])=>[k,new Set(v.split(" "))]));
-const SOUNDS={rain:"rain rainy umbrella drizzle raindrops",sea:"sea ocean beach waves wave harbor harbour island sailing pirate pirates",wind:"snow snowy wind windy desert mountain mountains ice winter blizzard",fire:"fire campfire fireplace candle",clock:"clock clocks midnight waiting countdown",train:"train trains railway",birds:"birds bird morning garden forest spring dawn",crickets:"crickets fireflies night-time camping summer-night"};
+const SOUNDS={rain:"rain rainy umbrella drizzle raindrops",sea:"sea ocean beach waves wave harbor harbour island sailing pirate pirates",wind:"snow snowy wind windy desert mountain mountains ice winter blizzard",fire:"fire campfire bonfire fireplace candle",clock:"clock clocks midnight waiting countdown",train:"train trains railway",birds:"birds bird morning garden forest spring dawn",crickets:"crickets fireflies night-time camping summer-night"};
 const SSET=Object.fromEntries(Object.entries(SOUNDS).map(([k,v])=>[k,new Set(v.split(" "))]));
 function plan(wish,seed){
  const s=settings(wish),norm=s.R.words.join(" ")||String(wish),r=rng(norm+"#"+seed);
- const sc=s.R.score,toks=new Set(s.R.words.flatMap(w=>stems(w)));
+ const sc=s.R.score,toks=new Set(s.R.words.flatMap((w,i)=>s.R.off.has(i)?[]:stems(w)));
  const tempo=s.tempo!="open"?s.tempo:sc.e>=.8?"middle":r.p(["slow","middle","middle"]);
  const mode=s.mode!="open"?s.mode:r.c((tempo=="slow"?.4:.65)+s.mood*.2)?"major":"minor";
  const W={};for(const w in BASEW){const b=BASEW[w];let v=(b[tempo]||0)+(b[mode]||0)+(s.drop=="early"||s.drop=="late"?b.drop||(w=="felt"?-1.5:0):0)+(s.shape=="swelling"?b.swell||0:0)+r()*1.3;for(const t of WSET[w])if(toks.has(t))v+=2.4;if(w=="epic"||w=="growl")v+=Math.min(1.5,Math.max(0,sc.t)*.4);W[w]=v}
@@ -664,7 +675,7 @@ function tune(sentence,seed=1){
  // numbers that were said outright
  for(const[k,a,b]of said)R.spots.forEach(([x,y],i)=>{if(x<b&&y>a){words[i].known=true;words[i].sets[k]=asked[k]}});
  // the second reading: words that pick the instruments, the sounds of the place, or three beats to the bar
- R.words.forEach((w,i)=>{const st=stems(w),o=words[i],on=(k,v)=>{o.known=true;if(v)o.sets[k]=v};
+ R.words.forEach((w,i)=>{const st=stems(w),o=words[i],no=R.off.get(i),on=(k,v)=>{o.known=true;if(no>=0)Object.assign(words[no],{known:true,helps:"not"});else if(v)o.sets[k]=v};
   for(const k in WSET)if(st.some(x=>WSET[k].has(x)))on("instruments",k==p.world&&k);
   for(const k in SSET)if(st.some(x=>SSET[k].has(x)))on("place",p.amb.includes(k)&&k);
   if(p.M==12&&st.some(x=>["waltz","carousel","lullaby"].includes(x)))on("meter","three")});
