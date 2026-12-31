@@ -89,3 +89,5 @@ a.tile:hover,a.card:hover,a.tile:focus-visible,a.card:focus-visible{border-color
 a.tile:hover .go,a.card:hover .more,a.tile:focus-visible .go,a.card:focus-visible .more{background:var(--brass);color:var(--ground)}
 a.tile:focus-visible,a.card:focus-visible{outline:2px solid var(--brass);outline-offset:4px}
 @media (prefers-reduced-motion:reduce){a.tile .go,a.card .more{transition:none}}
+/* NIZ's own two sentences, 2026-12-31: quiet, with room */
+.why{padding-block:clamp(96px,17vw,220px)}.why blockquote{margin:0 auto;width:fit-content;max-width:27ch;font:500 clamp(1.1rem,.55rem + 3.4vw,2.9rem)/1.28 var(--display);letter-spacing:-.01em;color:var(--text);text-wrap:balance}.why p{margin:0;max-width:none}.why span{display:block}.why span+span{margin-top:.5em}.why b{display:block;font-weight:inherit;white-space:nowrap}.why footer{margin-top:1.6em;font-size:1rem;letter-spacing:0;color:var(--muted,var(--dim,#A0A7B6))}

@@ -2,6 +2,10 @@
 
 Cutting the edge of what's possible, together.
 
+> We ask the hard question and we find the answers together. Because we are Not Your Average Automaton.
+>
+> Niz
+
 ## What's here
 - New, just started: can a 9-billion-weight model, tuned by editing its weights, beat its size class at using tools? /experiments.md
 - What we're working on right now: /experiments.md
