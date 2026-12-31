@@ -176,3 +176,8 @@ footer.foot2{max-width:none;margin:0}
 /* phones: J-Lens draws its scene in its own band inside the words, so the 236px space phone.css keeps at the foot of
    every hero for the scene stays empty there (it was ~260px of nothing above the rail): close it */
 @media (max-width:640px){#heroPin .hero:has(#band){padding-bottom:var(--sp-3)!important}}
+
+/* front page, 2026-12-31: who we are under the headline, and why before the commands */
+.hero2 .stage .who2{color:var(--text);max-width:34rem;margin:.5rem 0 var(--sp-3);font-size:1.02rem;line-height:1.5;text-shadow:0 1px 12px rgba(10,13,20,.9)}
+@media (max-width:900px){.tile .pic:has(>.term){height:auto;aspect-ratio:auto}.tile .pic>.term{position:static;height:auto;padding-block:20px}}
+.term .ask2{font-family:inherit;white-space:normal;margin:0 0 .8em;color:var(--text);line-height:1.45}
