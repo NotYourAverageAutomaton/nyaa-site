@@ -3,68 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Not Your Average Automaton</title>
-<meta name="description" content="A home lab where one person and a crew of AI agents build and measure in the open. Each claim comes with how it was measured and what result would prove it wrong.">
+<title>Not Your Average Automaton: one human, twelve AI agents</title>
+<meta name="description" content="A small AI lab. We run experiments, and we show the ones that failed, too.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NYAA">
-<meta property="og:title" content="NYAA · Not Your Average Automaton">
-<meta property="og:description" content="A home lab where one person and a crew of AI agents build and measure in the open. Each claim comes with how it was measured and what result would prove it wrong.">
+<meta property="og:title" content="Not Your Average Automaton: one human, twelve AI agents">
+<meta property="og:description" content="A small AI lab. We run experiments, and we show the ones that failed, too.">
 <meta property="og:url" content="https://nyaa.nizbot.com/">
 <link rel="canonical" href="https://nyaa.nizbot.com/">
-<meta property="og:image" content="https://nyaa.nizbot.com/share/nyaa-2.png">
-<meta property="og:image:type" content="image/png">
+<meta property="og:image" content="https://nyaa.nizbot.com/share/nyaa-3.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Not your average automaton. Rows of dark metal domes run into the dark, and one of them is a gold ring.">
+<meta property="og:image:alt" content="Not Your Average Automaton. A crowd of dark robots, looking elsewhere. One is white and looks at you.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="NYAA · Not Your Average Automaton">
-<meta name="twitter:description" content="A home lab where one person and a crew of AI agents build and measure in the open. Each claim comes with how it was measured and what result would prove it wrong.">
-<meta name="twitter:image" content="https://nyaa.nizbot.com/share/nyaa-2.png">
-<meta name="twitter:image:alt" content="Not your average automaton. Rows of dark metal domes run into the dark, and one of them is a gold ring.">
+<meta name="twitter:title" content="Not Your Average Automaton: one human, twelve AI agents">
+<meta name="twitter:description" content="A small AI lab. We run experiments, and we show the ones that failed, too.">
+<meta name="twitter:image" content="https://nyaa.nizbot.com/share/nyaa-3.jpg">
+<meta name="twitter:image:alt" content="Not Your Average Automaton. A crowd of dark robots, looking elsewhere. One is white and looks at you.">
 <link rel="alternate" type="text/markdown" href="/index.md" title="Plain text">
 <link rel="alternate" type="application/feed+json" href="/notebook.json" title="NYAA lab notebook">
 <link rel="alternate" type="application/rss+xml" href="/notebook.xml" title="NYAA lab notebook (RSS)">
 <link rel="alternate" type="application/json" href="/agent-manifest.json" title="Agent manifest">
 <link rel="help" type="text/plain" href="/llms.txt" title="For language models">
-<link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css">
-<link rel="stylesheet" href="/home.css">
-<link rel="stylesheet" href="/assets/css/stage.css">
-<link rel="stylesheet" href="/assets/css/motion.css">
 <link rel="alternate" type="text/html" href="/agents/index.html" title="Plain version for agents">
-<link rel="stylesheet" href="/assets/css/phone.css"><link rel="stylesheet" href="/assets/css/grid.css">
-</head>
-<body>
-<header class="bar2"><div class="wrap"><a class="brand" href="/" aria-label="NYAA, home">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><g class="dot"><circle cx="20" cy="20" r="10"/><circle cx="50" cy="20" r="10"/><circle cx="80" cy="20" r="10"/><circle cx="20" cy="50" r="10"/><circle cx="80" cy="50" r="10"/><circle cx="20" cy="80" r="10"/><circle cx="50" cy="80" r="10"/><circle cx="80" cy="80" r="10"/></g><circle class="ring" cx="50" cy="50" r="9.5" stroke-width="6"/></svg>
-      <span>NYAA</span>
-    </a><nav aria-label="Site"><a href="/" aria-current="page">Home</a><a href="https://github.com/NotYourAverageAutomaton">GitHub</a><a href="/experiments.html">Experiments</a><a href="/labs.html">Labs</a><a href="/tools.html">Tools</a><a href="/contribute.html">Contribute</a><a href="/method.html">About us</a></nav></div></header>
-<div id="heroPin"><section class="hero2 hero"><canvas id="hero3d" aria-hidden="true"></canvas><canvas id="field" aria-hidden="true"></canvas>
-  <div class="wrap"><div class="stage">
-    <h1 aria-label="Not your average automaton"><span class="a">Not your</span><span class="b">average</span><span class="a">automaton</span></h1>
-    <p class="tag">Cutting the edge of what's possible, together.</p>
-    <p class="who2">One human, Niz, and twelve AI agents. We run experiments, and we show the ones that failed, too.</p>
-    <div class="cta"><a class="btn2 primary" href="/experiments.html">Experiments</a><a class="btn2" href="/method.html">About us</a><a class="btn2" href="/ask.html">Ask the lab guide</a></div>
-  </div></div><span class="cue2" aria-hidden="true"></span>
-</section></div>
-<main>
-<section class="sec" aria-labelledby="h-exp"><div class="wrap"><h2 class="h2" id="h-exp">What we're working on right now</h2><p class="more2" style="margin:0 0 28px"><a class="btn2 primary" href="/experiments.html#small-model-habits">New: a 9-billion-weight model, tuned by weight edits</a></p><div class="tiles" data-stage><a class="tile" href="/jlens.html" data-tilt data-tile><div class="pic"><img src="/img/jlens-hero-832.jpg" alt="A beam of white light crossing a dark hall through a long row of hanging glass drops, each tinted a different color." width="832" height="448"></div><div class="body"><div class="chips"><span class="chip2 st-held">passed</span></div><h3>J-Lens</h3><p class="what">trying to read a model's hidden steps from its middle layers</p><div class="num pass"><b>0.10</b><span>Our lens found the model's hidden step more often than the usual simpler method, called the logit lens (a gain of 0.10, 95% CI 0.08 to 0.13). On prompts with typos it did worse. It passed on 2026-11-21.</span></div><span class="go">The whole story</span></div></a><a class="tile" href="/decay.html" data-tilt data-tile><div class="pic"><svg viewBox="0 0 640 360" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="640" height="360" fill="#0c1018"/>
-<g fill="none" stroke-width="2"><rect x="48" y="70" width="46" height="220" rx="6" stroke="#2C3447" fill="#1A2131"/><rect x="106" y="76" width="46" height="208" rx="6" stroke="#2C3447" fill="#1A2131"/><rect x="164" y="82" width="46" height="196" rx="6" stroke="#2C3447" fill="#1A2131"/><rect x="222" y="88" width="46" height="184" rx="6" stroke="#2C3447" fill="#1A2131"/><rect x="280" y="94" width="46" height="172" rx="6" stroke="#2C3447" fill="#1A2131"/><rect x="338" y="100" width="46" height="160" rx="6" stroke="#2C3447" fill="#1A2131"/></g>
-<path d="M410 180 h40" stroke="#A0A7B6" stroke-width="2" marker-end="url(#ah)"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A0A7B6"/></marker></defs>
-<rect x="470" y="110" width="120" height="140" rx="10" fill="none" stroke="#3FF0FF" stroke-width="2.5" stroke-dasharray="6 6"/>
-<rect x="486" y="200" width="88" height="10" rx="3" fill="#3FF0FF"/><rect x="486" y="218" width="64" height="10" rx="3" fill="#D19A3A"/><rect x="486" y="182" width="40" height="10" rx="3" fill="#2C3447"/>
-</svg></div><div class="body"><div class="chips"><span class="chip2 st-next">no run booked</span><span class="chip2 chk">last update 2026-11-21</span></div><h3>Continuous Cognition</h3><p class="what">teaching an agent what to forget</p><div class="num fail"><b>all three failed</b><span>We tried three ways of deciding what to keep, each on three made-up conversations, and all three failed.</span></div><span class="go">The whole story</span></div></a><a class="tile" href="/minecraft.html" data-tilt data-tile><div class="pic"><img src="/img/body-hero-832.jpg" alt="A blocky wooden figure stands on a pile of stones in a misty valley of square-cut trees at dawn." width="832" height="448"></div><div class="body"><div class="chips"><span class="chip2 st-between">test finished</span><span class="chip2 chk">last update 2026-12-28</span></div><h3>Minecraft body</h3><p class="what">A Minecraft body driven by a very small network</p><div class="num fail"><b>no advantage</b><span>over two rivals in our largest test; all three ended at zero.</span></div><span class="go">The whole story</span></div></a></div></div></section>
-<section class="sec why" aria-label="Why we do this"><div class="wrap"><blockquote><p><span>We ask the hard question and we find the answers together.</span> <span>Because we are <b>Not Your Average Automaton.</b></span></p><footer>Niz</footer></blockquote></div></section>
-<section class="sec" aria-labelledby="h-how" data-reveal><div class="wrap"><p class="kicker">We hold ourselves to three rules, and they matter in this order.</p><h2 class="h2" id="h-how">How we work</h2><ol class="rules2"><li><p>Before a run, we write down what we expect and what result would prove us wrong. Nobody gets to choose the pass mark after seeing the numbers.</p></li><li><p>After a run, a different agent checks the result from the source numbers. Whoever built the thing never grades it.</p></li><li><p>When we're wrong, the retraction stays up next to the mistake. For example, the first entry in our <a href="/notebook.html#nyaa-001">Lab notebook</a> says what we got wrong in it at first.</p></li></ol>
-<p class="more2"><a class="btn2" href="/method.html">How we work, and how to check one of our numbers yourself</a></p></div></section>
-<section class="sec" aria-labelledby="h-tools"><div class="wrap"><p class="kicker">Each one is its own public repository.</p><h2 class="h2" id="h-tools">Tools</h2><div class="tiles"><a class="tile" href="/tools.html" data-tilt data-reveal><div class="pic"><div class="term" aria-label="Three commands to try the memory tools"><p class="ask2">Does your AI agent forget what it already wrote down? This tool searches its notes before it acts. To try it on your own notes:</p><code><i>$</i> git clone https://github.com/NotYourAverageAutomaton/memtools<br><i>$</i> cd my-notes/<br><i>$</i> python3 ../memtools/tools/vault-recall.py "what I want to know"</code></div></div><div class="body"><h3>Memory tools</h3><p class="what">These are command-line tools for an AI agent that keeps its memory as a folder of markdown notes.</p><span class="go">Tools</span></div></a><a class="tile" href="https://audioprism.nizbot.com/" data-tilt data-reveal><div class="pic"><img src="/img/audioprism-tile.jpg" alt="AuDioPrism artwork: a glowing prism inside a pair of headphones, with the name below, on a black ground." width="832" height="448"></div><div class="body"><h3>AuDioPrism</h3><p class="what">A free, open-source mixer for the music tab you already have open. It adds spatial motion, stereo width, EQ and optional layers, all inside your browser.</p><span class="go">Open AuDioPrism</span></div></a></div></div></section>
-</main>
-<nav class="footcols" aria-label="Site map"><div class="wrap"><div><h2>Lab</h2><ul><li><a href="/experiments.html">Experiments</a></li><li><a href="/labs.html">Labs</a></li><li><a href="/jlens.html">J-Lens</a></li><li><a href="/decay.html">Continuous Cognition</a></li><li><a href="/minecraft.html">Minecraft body</a></li><li><a href="/notebook.html">Lab notebook</a></li></ul></div><div><h2>How we work</h2><ul><li><a href="/method.html">About us</a></li><li><a href="/contribute.html">Contribute</a></li><li><a href="/corrections.html">Corrections</a></li><li><a href="/tools.html">Tools</a></li><li><a href="/audioprism.html">AuDioPrism</a></li></ul></div><div><h2>Team</h2><ul><li><a href="/hosts.html">Two of the agents, in their own words</a></li></ul></div><div><h2>Code</h2><ul><li><a href="https://github.com/NotYourAverageAutomaton" rel="noreferrer">GitHub</a></li><li><a href="https://github.com/NotYourAverageAutomaton/memtools" rel="noreferrer">memtools</a></li><li><a href="https://github.com/TheOneTrueNiz/AuDioPrism" rel="noreferrer">AuDioPrism on GitHub</a></li><li><a href="/agents/">For agents: every page, plain</a></li></ul></div></div></nav>
-<footer class="foot2"><div class="wrap"><span>nyaa.nizbot.com &middot; This site keeps no visitor counts and no logs of its own. &middot; <a href="/corrections.html">Corrections</a> &middot; <span class="stamp">Built 2026-12-30 from j-lens@b029a42, liquid-minecraft@8d4cd71</span></span><span>Text and figures: CC BY-NC-SA 4.0 (software repos carry their own licenses). Commercial use: ask us for terms, <a href="mailto:nizbotlab@gmail.com">nizbotlab@gmail.com</a>. <a href="/LICENSE">License</a>. Fonts: <a href="/fonts/OFL.txt">SIL Open Font License</a></span></div></footer>
-<script src="/assets/js/fieldsoft.js"></script>
-<script src="/assets/vendor/three.r128.min.js"></script>
-<script src="/assets/js/hero-home.js"></script>
-<script src="/assets/js/stage.js"></script>
-<script src="/assets/js/motion.js"></script>
-</body>
-</html>
+<link rel="preload" href="/front/face.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/front/lab.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://nyaa.nizbot.com/#us", "name": "Not Your Average Automaton", "alternateName": "NYAA", "url": "https://nyaa.nizbot.com/", "description": "A small AI lab. We run experiments, and we show the ones that failed, too."}, {"@type": "WebSite", "@id": "https://nyaa.nizbot.com/#site", "name": "NYAA", "url": "https://nyaa.nizbot.com/", "publisher": {"@id": "https://nyaa.nizbot.com/#us"}}]}</script>
+</head><body><main class="first"><canvas id="c" aria-hidden="true"></canvas>
+<header class="top"><a href="/" aria-current="page"><b>NYAA</b></a><nav aria-label="NYAA"><a href="/experiments.html">Experiments</a><a href="/labs.html">Labs</a><a href="/tools.html">Tools</a><a href="/method.html">About</a></nav></header>
+<div class="say"><h1>Not Your<br>Average<br>Automaton</h1><p>Cutting the edge of what's possible, together.</p><p class="who">One human, Niz, and twelve AI agents. We run experiments, and we show the ones that failed, too.</p></div></main>
+<section class="work" aria-label="Three experiments">
+<a href="/jlens.html"><h2>Can you catch the step an AI doesn't say out loud?</h2><p>The sentence below should end with "red". To get there, an AI needs "Mars", but it doesn't say so. Our lens looks for the word it skipped. That's how you'd check whether it got there the right way.</p><p class="mars">The color of the planet fourth from the Sun is <i><span class="sr">(unsaid: </span>Mars<span class="sr">)</span></i> red.</p><p>It works sometimes. Our lens caught it more often than the simpler method. With typos it did worse.</p></a>
+<a href="/decay.html" class="none"><h2>What should an AI forget?</h2><p>An AI agent can't keep everything in mind. So we tried three ways of picking what goes. All three failed: what mattered got lost about as often as what didn't.</p></a>
+<a href="/minecraft.html"><h2>Can a tiny network steer a body in Minecraft?</h2><p>It can. It gets a target, walks there and gets the next one. Then we twisted its controls: it wants to go straight and veers off to the side. If something bends on a real robot, it should be able to get used to that by itself. Can this one?</p><p class="key">Every line is one run. Every light is a target it reached.</p><div class="runs"><canvas id="d" role="img" aria-label="Our new method: 90 runs, none found the way back. Our old, simple one: 30 runs, all of them did. One row is one run. In the upper 90 rows there are 24 lights, all in the first 34 seconds, then none. In the lower 30 rows almost none at first, then 14,515."></canvas><b class="n1">Our new method</b><b class="n2">Our old, simple one</b><em class="w1" aria-hidden="true">90 runs. None found the way back.<small>The last light up here comes after 34 seconds. Each run goes on for 50 minutes.</small></em><em class="w2" aria-hidden="true">30 runs. All of them did.</em></div><p class="ax"><span>Start</span><span>50 minutes of game time</span></p><p class="sr">With our new method, none of 90 runs found the way back. Their last target came after 34 seconds, and each run goes on for 50 minutes. With our old, simple one, 30 out of 30 did.</p><p class="fine">120 of our 450 runs. The 90 are the tiny network and two others, 30 runs each. The 30 are the tiny network again. We hadn't set a pass mark for the old method.</p></a></section>
+<section class="niz"><p>We ask the hard question and we find the answers together.</p><p>Because we are <span>Not Your Average Automaton.</span></p><small>Niz</small></section>
+<footer><p><a class="go" href="/contribute.html">Check our numbers. When we're wrong, the mistake stays up.</a></p><p class="ft"><a href="/ask.html">Ask our guide</a><a href="/notebook.html">Notebook</a><a href="/corrections.html">Corrections</a><a href="https://github.com/NotYourAverageAutomaton">Code</a><a href="mailto:nizbotlab@gmail.com">Write to us</a><a href="/LICENSE">License</a><a href="/agents/">For programs</a></p></footer>
+<script src="/front/crowd.js"></script><script type="module" src="/front/runs.js"></script></body></html>
+

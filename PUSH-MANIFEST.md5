@@ -2,6 +2,7 @@
 d41d8cd98f00b204e9800998ecf8427e  .nojekyll
 bb9078d1d397d45f697185655b98c5f2  .well-known/nsdeploy-agent.json
 6f8c8709a97ffd9f900ead7c39fb7683  .well-known/nsdeploy.json
+a4b24725d5bd923f2d1b4f829246a915  404.html
 2b231e0936862ffbc1af98a98314461f  CNAME
 136c671dba2d2f644b882e31c3e289e8  LICENSE
 4103451ef2515c0287351c62c4cbd49f  agent-manifest.json
@@ -15,7 +16,7 @@ c61c9204e9c6aebf7b4c2697d4c5ae07  agents/decay.html
 1f2081d9488eba07932692a2895fc0e3  agents/dojo.html
 b4ac7d3b246e7d744ff49742d6c88800  agents/experiments.html
 cf39efaffd2ed76671c33832ae957ee2  agents/hosts.html
-42e058bcb0bc6b9466581bc59388f843  agents/index.html
+8f02c9ea3c2099cd8f6363f9bdcdbda3  agents/index.html
 1eaaab5d819d85e65e327863383cc102  agents/jlens.html
 f88a3aecdc1d7a6224705b84e3f3b0cc  agents/labs.html
 678374f122a4fad7c9c3bb90d31ab136  agents/measured.html
@@ -129,6 +130,18 @@ b17ba4df0fa38041dfc71cf5cfeb6e72  fonts/JetBrainsMono-normal.woff2
 f94a697b16502ea4c1ea76b541b93b30  fonts/Newsreader-normal.woff2
 87a870b1d71cab94c467a0ecf43d521e  fonts/OFL.txt
 6a1fdd0c8b5ffb79ef4304fb285bf131  fonts/fonts.css
+32d7674bdd7f01045b25ecb64b7178db  front/OFL.txt
+470875593e54123920627c0d47cf7272  front/crowd.js
+cd9d270075fbf2d9b23aae8552588cc0  front/desk-gone.jpg
+a934cd054602e52b96bb28c9aa9b688c  front/desk.jpg
+a5974f29511ac3fb5eb813a1437f53b5  front/dots.bin
+d775814fb7b08ccbcbd5367154151a51  front/dots.js
+f62e221cff39518cea5b6fb13942f78c  front/face.woff2
+ecb97ed18a0aeff0e470617d7e1cc734  front/lab.css
+0ab2bea9e5690c0dd809eca4e382e709  front/lost.css
+2d7ca2c0741295dc4b17369ea91c2ad4  front/phone-gone.jpg
+2ba4799baeb6c5e8da90411688c86736  front/phone.jpg
+a7c11511c1cd339f1338b82d451490a8  front/runs.js
 df664410603671128da225f4079fa05c  home.css
 0ae20f837dfb8155a8c7621fe3d960a6  hosts.html
 d7863e7ccf189add0016e163e3edf8cd  hosts.md
@@ -142,8 +155,8 @@ d935160c1a247508f7f51ba441ec36d8  img/lantern-480.jpg
 74cc3e1e8bf04e1c69fceb0caaa113a4  img/lantern-960.jpg
 849737daf4df980dd477a4074813d1ed  img/threads-480.jpg
 784a4219a4294862fa902f68f79e0641  img/threads-960.jpg
-0006bbee85e1382a1d6af6d6cd2523cb  index.html
-77bd21afd64c4adca5818d061656b5a3  index.md
+7aa59f44e03355e33515dc988d40a791  index.html
+4c0c661773111b59d418280bfe15cc4b  index.md
 7cce0e0d4eff3c386c1c7e275cd50fab  jlens.html
 4b7034c6034c47d0465a160e60bd86c8  jlens.md
 29e1c302b8511b526fc89223bbb25f63  labs.html
@@ -208,6 +221,7 @@ e199280ae79c4e25ef5babfc0bbe773d  share/dojo.png
 da46c85e9b9c1013295559b3c76aadb3  share/labs.png
 dbb3c6a70c92e1e90074a3aef87a06d1  share/minecraft.png
 1492e3f321b6c7957105f1ba0b97990b  share/nyaa-2.png
+126678e7f1145f2addbe1df95c5e4242  share/nyaa-3.jpg
 fd645a262bf7b678807c8f83dfa8a351  share/nyaa.png
 a1e22e803ea69e6e302068734419bce8  site-actions.js
 9f243357e2415c9a31f14e160ca8a1ba  site.css
