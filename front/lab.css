@@ -32,3 +32,11 @@ footer{padding:0 4.7vw 5vh;font-size:clamp(16px,1.3vw,24px)}.ft{display:flex;fle
 @supports not (animation-timeline:view()){@media(scripting:enabled) and (prefers-reduced-motion:no-preference){.mars:not(.now) i{animation:none;opacity:.06}}}
 @media(prefers-contrast:more){.mars i{background:none;color:#f0743f}}
 @media(max-width:319px){.niz span{white-space:normal}}
+
+/* what should an AI forget: two walls of a hundred notes each, beside the words on a wide window, below them on a phone. The counts are real, which note goes dark is only drawn */
+.work .walls{display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);align-items:center;gap:0 3vw;padding-right:4.7vw}.walls .wt p,.walls .wt h2{padding-right:0}.walls .wt h2{padding-top:0}.two{display:grid;grid-template-columns:1fr 1fr;gap:2.6vw}
+.notes{display:grid;grid-template-columns:repeat(10,1fr);gap:min(.9vh,.5vw);height:58vh;min-height:340px;max-height:46vw}.notes b{transform:rotate(var(--r));background:linear-gradient(#3a240899,#3a240899) 20% 26%/62% 2px no-repeat,linear-gradient(#3a240899,#3a240899) 24% 48%/70% 2px no-repeat,linear-gradient(#3a240899,#3a240899) 18% 70%/44% 2px no-repeat,#f7b355;box-shadow:0 0 20px #ffaa4238}.notes b:nth-child(3n){background-size:70% 2px,48% 2px,0 0,auto;background-color:#fbc06c}.notes b:nth-child(7n+2){background-color:#f2a840;background-size:48% 2px,66% 2px,60% 2px,auto}
+.notes .o{animation:off .9s ease-in calc(.5s + var(--d)*45ms) forwards}@keyframes off{to{background-color:#141311;box-shadow:0 0 0 1px #35322e}}.walls:not(.now) .o{animation-play-state:paused}
+.work .cap{padding:.7em 0 0;color:#f3efe8;font-weight:300;letter-spacing:-.025em;line-height:1.15;font-size:clamp(20px,2.3vw,46px)}.cap span{white-space:nowrap}.work .two .fine{grid-column:1/-1;padding:.9em 0 0;max-width:none}
+@media(max-aspect-ratio:1/1){.work .walls{display:block;padding-right:0}.two{gap:16px;margin:2em 22px 0}.notes{gap:3px;height:auto;min-height:0;max-height:none;aspect-ratio:1/1.45}.walls .wt p,.walls .wt h2{padding-right:22px}.cap span{display:block}.notes b{background-size:62% 1px,70% 1px,0 0,auto}}
+@media(prefers-reduced-motion:reduce){.notes b.o:nth-child(n){animation:none;background-color:#141311;box-shadow:0 0 0 1px #35322e}}@media(scripting:none){.walls:not(.now) .o{animation-play-state:running}}

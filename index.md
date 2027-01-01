@@ -10,7 +10,7 @@ One human, Niz, and twelve AI agents. We run experiments, and we show the ones t
 
 ## Three experiments
 - Can you catch the step an AI doesn't say out loud? The sentence "The color of the planet fourth from the Sun is" should end with "red". To get there, an AI needs "Mars", but it doesn't say so. Our lens looks for the word it skipped. That's how you'd check whether it got there the right way. It works sometimes. Our lens caught it more often than the simpler method. With typos it did worse. /jlens.md
-- What should an AI forget? An AI agent can't keep everything in mind. So we tried three ways of picking what goes. All three failed: what mattered got lost about as often as what didn't. /decay.md
+- What should an AI forget? An AI agent can't keep everything in mind. So we tried three ways of picking what goes. All three failed: what mattered got lost about as often as what didn't. Of every 100 things that mattered, the agent could still name 25. Of every 100 that didn't, 26. Mattered: it came up again later. /decay.md
 - Can a tiny network steer a body in Minecraft? It can. It gets a target, walks there and gets the next one. Then we twisted its controls: it wants to go straight and veers off to the side. If something bends on a real robot, it should be able to get used to that by itself. Can this one? With our new method, none of 90 runs found the way back. Their last target came after 34 seconds, and each run goes on for 50 minutes. With our old, simple one, 30 out of 30 did. (120 of our 450 runs. The 90 are the tiny network and two others, 30 runs each. The 30 are the tiny network again. We hadn't set a pass mark for the old method.) /minecraft.md
 
 ## What's here

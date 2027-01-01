@@ -1,2 +1,3 @@
 import{start}from"/front/dots.js";start(document.getElementById("d"),"/front/dots.bin").catch(e=>{for(const q of[".runs",".ax",".fine"])document.querySelector(q).hidden=true;console.error(e)});
 const m=document.querySelector('.mars');if(m)new IntersectionObserver((e,o)=>{if(e.some(x=>x.isIntersecting)){m.classList.add('now');o.disconnect()}},{threshold:.55}).observe(m);      // the word nobody says glows when you get there
+const w=document.querySelector('.walls');if(w)new IntersectionObserver((e,o)=>{if(e.some(x=>x.isIntersecting)){w.classList.add('now');o.disconnect()}},{threshold:.3}).observe(w);      // the notes go dark when you get there
