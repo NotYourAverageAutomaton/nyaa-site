@@ -1,0 +1,61 @@
+/* The nine drawings of J-Lens, Minecraft and Continuous Cognition in the new colors. The drawings themselves stay untouched: every color in them is a name, and only the names get new values.
+   White: what is ours, or passed. Warm light (his eyes): the thing compared with, a bar, a warning. Brick: below zero, or failed. Gray: everything that only helps to read. */
+.body svg{--surface:#060606;--ground:#060606;--panel:#141311;--sc:#141311;--sc-low:#0d0d0c;--sc-high:#1b1a18;--sc-top:#22211e;--on-surface:#f3efe8;--text:#f3efe8;--on-var:#b0aaa1;--muted:#b0aaa1;--outline:#8b857c;--outline-var:#35322e;--hairline:#35322e;
+--secondary:#f3efe8;--cyan:#f3efe8;--secondary-c:#22211e;--on-secondary-c:#f3efe8;--primary:#e0b072;--brass:#e0b072;--primary-c:#4a3818;--on-primary-c:#ffe2b8;--tertiary:#d2603f;--magenta:#d2603f;--tertiary-c:#4a1d12;--on-tertiary-c:#ffd9cc;--body:Face,Stand,sans-serif;--mono:ui-monospace,Consolas,Menlo,monospace;--display:Face,Stand,sans-serif}
+.scroll svg{display:block;width:100%;min-width:560px;height:auto}
+svg.info .in,svg.info .out{fill:var(--sc-top)}
+svg.info .out{stroke:var(--secondary);stroke-width:2}
+svg.info .t{fill:var(--on-surface);font:14px var(--body)}
+svg.info .k{fill:var(--on-var);font:500 10px var(--mono);letter-spacing:.08em}
+svg.info .k.mid{fill:var(--secondary)}
+svg.info .lay{fill:var(--outline-var)}
+svg.info .lay.mid{fill:var(--secondary);opacity:.75}
+svg.info .lens{fill:rgba(243,239,232,.06);stroke:var(--secondary);stroke-width:2;stroke-dasharray:6 5}
+svg.info .arrow,svg.info .beam{stroke:var(--on-var);stroke-width:2;fill:none}
+svg.info .beam{stroke:var(--primary)}
+svg.info .hid{fill:var(--primary-c);stroke:var(--primary);stroke-width:2}
+svg.info .w{fill:var(--on-surface);font:600 18px var(--body)}
+svg.tlv .ax{stroke:var(--outline-var);stroke-width:3}
+svg.tlv .dot{fill:var(--sc-top);stroke:var(--outline);stroke-width:2}
+svg.tlv .k-pass{fill:var(--secondary);stroke:var(--secondary)}
+svg.tlv .k-fail{fill:var(--tertiary);stroke:var(--tertiary)}
+svg.tlv .k-report{fill:var(--primary-c);stroke:var(--primary)}
+svg.tlv .dd{fill:var(--on-var);font:500 11px var(--mono)}
+svg.tlv .dk{fill:var(--on-var);font:500 10px var(--mono);letter-spacing:.08em}
+svg.tlv a:hover .dot{stroke-width:4}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) text{fill:var(--on-var);font:12px var(--mono)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .cl{fill:var(--on-surface);font:13px var(--body)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .cg{fill:var(--on-surface);font:600 13px var(--body)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .cv{fill:var(--on-surface)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .ca{font-style:italic}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .grid{stroke:var(--outline-var)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .zero{stroke:var(--outline);stroke-width:1.5}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .ci{stroke-width:3}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .cc{stroke-width:2}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .pos{stroke:var(--secondary);fill:var(--secondary)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .neg{stroke:var(--tertiary);fill:var(--tertiary)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .ref{fill:var(--outline)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .cb{stroke:none}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .freq{stroke:var(--on-surface);stroke-dasharray:3 3}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .fc{fill:rgba(224,176,114,.18);stroke:var(--primary);stroke-dasharray:5 4}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .floor{stroke:var(--primary);stroke-width:2}
+.charts .scroll svg{min-width:520px}
+.scroll svg.info{min-width:520px}
+svg.tlv .k-downgraded{fill:var(--sc-top);stroke:var(--primary);stroke-dasharray:3 2}
+.scroll{overflow-x:auto}
+/* legend: in the drawing every dot stands nearer to the NEXT word. Moved to the left of its own */
+svg.tlv>circle:nth-of-type(1){transform:translateX(-84px)}
+svg.tlv>circle:nth-of-type(2){transform:translateX(-79px)}
+svg.tlv>circle:nth-of-type(3){transform:translateX(-101px)}
+svg.tlv>circle:nth-of-type(4){transform:translateX(-114px)}
+svg.tlv>circle:nth-of-type(5){transform:translateX(-108px)}
+/* failed has a shape too, for everybody who sees no red */
+svg.tlv .k-fail{clip-path:polygon(50% -12%,112% 50%,50% 112%,-12% 50%);stroke:none}
+svg.tlv .dd{font:11px var(--body)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .cl{font-stretch:75%;font-size:12px}
+svg.diagram [font-family*="body"]{font-stretch:88%}
+/* in the explaining diagrams nothing has failed, so no brick there */
+svg.diagram:not(.x){--tertiary:#f3efe8;--magenta:#f3efe8}
+/* phone: the drawings keep a readable size, one pushes them sideways with a finger inside their own strip (the strip got lost with its class "scroll") */
+@media(max-width:700px){.wide>svg{display:block;width:auto;min-width:700px;height:auto}.wide>svg.info{min-width:560px}svg.info .k{font-size:13px;letter-spacing:0}.wide:has(>svg){margin-right:-22px;padding-bottom:6px}.wide:has(>svg)::before{content:"Swipe it sideways \2192";display:block;position:sticky;left:0;width:max-content;color:var(--dim);font-size:14px;margin-bottom:10px}}
+.p-decay svg.chart text,.p-decay .chart svg text{font-family:Face,Stand,sans-serif;letter-spacing:-.025em}

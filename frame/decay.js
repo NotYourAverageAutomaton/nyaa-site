@@ -1,0 +1,1 @@
+const o=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");o.unobserve(e.target)}}),{threshold:.35});document.querySelectorAll(".notes").forEach(n=>o.observe(n))

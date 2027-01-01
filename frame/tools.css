@@ -1,0 +1,5 @@
+.open{min-height:94vh;min-height:94svh;display:grid;align-content:center;padding-top:110px;padding-bottom:6vh}.open h1{font-size:clamp(30px,3.6vw,68px);max-width:17em;margin-top:.4em}
+.win{margin-top:2.2em;font:400 clamp(13px,1.15vw,21px)/1.55 ui-monospace,Consolas,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-width:74em}.win .in::before{content:"my-notes $ ";color:#8b857c}.win .in{display:block;margin-bottom:.8em}.l{display:block;color:#8b857c}.l.hit{color:#f3efe8}.hit mark{background:linear-gradient(#ffdf3d,#ffdf3d) 0 0/100% 100% no-repeat;color:#14120a;padding:.1em .22em;margin:0 -.1em}@media(prefers-reduced-motion:no-preference){.hit mark{animation:mk .9s .8s cubic-bezier(.3,0,.2,1) both}@keyframes mk{from{background-size:0 100%;color:#f3efe8}60%{color:#14120a}to{background-size:100% 100%;color:#14120a}}}.win i{font-style:normal}
+.open .fine{margin-top:1.4em;font-size:clamp(14px,1.1vw,20px);color:var(--dim)}
+/* LENS look */
+*+.open.ask1{min-height:0;padding-top:clamp(48px,9vh,96px);padding-bottom:clamp(40px,7vh,72px)}

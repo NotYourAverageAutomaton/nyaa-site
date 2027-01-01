@@ -1,0 +1,7 @@
+.first{display:block;position:relative;height:94vh;height:94svh;min-height:560px;overflow:hidden}.first canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .9s}.first::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#060606 0,#06060600 20%),radial-gradient(ellipse 46vw 46vh at 12vw 22vh,#060606e0 0,#06060600 100%)}
+.first .say{position:absolute;z-index:1;left:4.7vw;top:max(100px,14vh)}.first h1{font-weight:300;letter-spacing:-.03em;line-height:1.04;font-size:clamp(38px,4.1vw,80px);margin:.15em 0 0}.first .lo{position:absolute;z-index:1;left:4.7vw;bottom:4vh;color:var(--dim);font-size:clamp(16px,1.3vw,24px)}
+@media(max-aspect-ratio:1/1){.first .say{left:22px;top:100px}.first .lo{left:22px;right:22px}.first::after{background:linear-gradient(0deg,#060606 0,#06060600 16%)}}
+.still{background:#060606 url(/frame/about-desk.jpg) 50% 50%/cover no-repeat}@media(max-aspect-ratio:1/1){.still{background:#060606 url(/frame/about-phone.jpg) 50% 50%/100% auto no-repeat}}
+.say .who{max-width:21em;margin-top:1.1em}
+@media(max-aspect-ratio:1/1){.first .say{bottom:5vh}.first .say .who{position:absolute;left:0;right:0;bottom:0;margin:0}}
+@media(max-aspect-ratio:1/1){.first .say{right:22px}.first .say .who{position:static;margin:1em 0 0}}

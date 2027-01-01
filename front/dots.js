@@ -4,7 +4,7 @@ export function read(buf,rows=120){const v=new DataView(buf),n=[];let o=0,sum=0;
   return n.map(k=>{const r=[];for(let j=0;j<k;j++,o+=2)r.push(v.getUint16(o,true));return r})}
 export const TOP=.36,LOW=.43,ROW=TOP/90,RL=LOW/30;                                        // parts of the height
 export const rowY=(i,h)=>i<90?h*ROW*(i+.5):h*(1-LOW+RL*(i-90+.5));
-export function clock(s){if(s<.8)return s/.8*1000;if(s<2.3)return 1000;return Math.min(60000,1000+(s-2.3)/6*59000)}   // the first 50 seconds of the game in .8 s, then the dark stands for 1.5 s, then the other 49 minutes in 6 s
+export function clock(s){return s<.8?s/.8*1000:s<1.3?1000+(s-.8)/.5*12000:Math.min(60000,13000+(s-1.3)/5*47000)}   // only how fast the dots appear, never where: the first 50 seconds of the game in .8 s, the ten minutes in which almost nothing comes in .5 s, the rest in 5 s
 export async function start(cv,url='dots.bin'){const runs=read(await(await fetch(url)).arrayBuffer()),g=cv.getContext('2d'),calm=matchMedia('(prefers-reduced-motion: reduce)');let w,h,z,at=[],done=-1,t0=0;
   const size=()=>{z=Math.min(devicePixelRatio||1,2);w=cv.clientWidth;h=cv.clientHeight;cv.width=w*z;cv.height=h*z;g.setTransform(z,0,0,z,0,0);g.globalCompositeOperation='lighter';at=runs.map(()=>0);g.fillStyle='rgba(243,239,232,.10)';for(let i=0;i<runs.length;i++)g.fillRect(10,Math.round(rowY(i,h)*z)/z,w-20,1/z);paint(done)};   // a faint line for every run, or nobody sees the 90 in the dark
   const paint=to=>{for(let i=0;i<runs.length;i++){const r=i<90?1.5:Math.max(.8,Math.min(h*RL*.24,2.6));const y=rowY(i,h),q=runs[i],few=i<90;for(let k=at[i];k<q.length&&q[k]<=to;k++){const x=q[k]/60000*(w-20)+10;

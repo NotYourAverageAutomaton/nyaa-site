@@ -1,0 +1,12 @@
+// what our lens read at seven layers, straight from the saved reading (jlens-reading a56edd15): nothing drawn in between. A light comes down on a thread; at each layer it passes, noise turns into the five words read there.
+// The words stand in the page as text (without script, for screen readers, with less motion: all at once). Runs once, when in view
+const AB='abcdefghijklmnopqrstuvwxyz',STOP=[0,700,1400,2100,2900,3900,5600],SET=520;
+export function start(box){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const rows=[...box.querySelectorAll('li')].map(li=>({li,ws:[...li.querySelectorAll('b')].map(b=>({b,t:b.textContent}))})),th=box.querySelector('i'),ans=box.querySelector('.eight');
+  const noise=(t,k,n)=>{let s='';for(let i=0;i<t.length;i++)s+=i<t.length*k||!/\p{L}/u.test(t[i])?t[i]:AB[(i*7+n*11+t.charCodeAt(i))%26];return s};
+  let t0=0,last=-1,ys=[],H=0;
+  const step=n=>{if(!t0){t0=n;const o=box.getBoundingClientRect();H=o.height;ys=rows.map(r=>{const q=r.li.querySelector('b').getBoundingClientRect();return q.top+q.height/2-o.top});ys.push(ans.getBoundingClientRect().top-o.top+6);for(const r of rows)for(const w of r.ws)w.b.style.width=w.b.getBoundingClientRect().width.toFixed(2)+'px'}
+    const t=n-t0,at=[...STOP,6700];let y=0;for(let i=0;i<at.length;i++){const a=i?at[i-1]+(i>4?500:120):-400,b=at[i],k=Math.min(1,Math.max(0,(t-a)/(b-a))),p=i?ys[i-1]:0;if(t>a)y=p+(ys[i]-p)*k*k*(3-2*k)}th.style.transform=`scaleY(${(y/H).toFixed(4)})`;box.style.setProperty('--y',y.toFixed(1)+'px');
+    const q=Math.floor(t/60);if(q!==last){last=q;rows.forEach((r,i)=>{const e=t-STOP[i];if(e<0||r.done)return;r.li.classList.add('on');r.ws.forEach((w,j)=>{const m=Math.min(1,Math.max(0,e/SET*1.3-j*.07));w.b.textContent=m<1?noise(w.t,m,q):w.t});if(e>SET+200){r.done=1;r.ws.forEach(w=>{w.b.textContent=w.t;w.b.style.width=''})}})}
+    if(t>6700)ans.classList.add('on');if(t<7600)requestAnimationFrame(step);else{box.classList.remove('wait');th.style.transform=''}};
+  const fp=performance.getEntriesByName('first-contentful-paint')[0],late=performance.now()-(fp?fp.startTime:0)>700;let first=true;      // came late and somebody is already reading: leave it standing
+  new IntersectionObserver((e,o)=>{const x=e[e.length-1];if(first){first=false;if(late&&x.isIntersecting)return o.disconnect();box.classList.add('wait')}if(x.intersectionRatio>=.45){o.disconnect();document.fonts.ready.then(()=>requestAnimationFrame(step))}},{threshold:[0,.45]}).observe(box)}

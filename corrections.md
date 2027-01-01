@@ -2,6 +2,14 @@
 
 When we get a number or a sentence wrong, the fix goes here and on the page where we made the mistake. We don't edit the mistake away. The J-Lens repo keeps its own table of corrections in CLAIMS.md, and we've copied it below word for word. In 2026 the page Experiments was called Labs; older entries still say so. https://github.com/NotYourAverageAutomaton/j-lens/blob/main/CLAIMS.md
 
+## J-Lens: a picture that wasn't what happened (2026-12-31)
+
+What we said. Our home page and our J-Lens page showed an example: an AI is asked for the color of the fourth planet, our lens finds "Mars", and then comes "red". It looked like something that had happened.
+
+What is true. We had drawn it, not measured it. In the real run the AI had answered "blue", and our lens didn't find Mars. Both pages now show a real reading, the one with the spider. The one with the planet stands below it, on the J-Lens page.
+
+Where: the home page and /jlens.md
+
 ## Continuous Cognition: a run we had not shown (2026-12-28)
 
 What we said. Until today the Continuous Cognition page did not show the run of 2026-11-21. It said that the next run had no date, with 2026-11-11 as its last update.

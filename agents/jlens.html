@@ -14,6 +14,14 @@
 <h1>J-Lens</h1>
 <p>Status: paused. Updated 2026-11-21.</p>
 <p>Can you read the hidden steps of a model's thinking from its middle layers?</p>
+<h2>How did it get to 8?</h2>
+<p>We gave an AI this sentence to finish: "The number of legs on the animal that spins webs is". It said 8. It never said "spider". So was there a spider in there somewhere?</p>
+<p>We built a tool that looks inside. We call it a lens. Seven rows, each a little deeper into the AI. The word our lens put on top: at layer 20 "obody", at 24 "amount", at 28 and 32 only dots, at 36 "animals", at 40 "spider", at 44 "number", with "spider" right behind it. The simpler method: a space at layers 20 to 32, then "number" three times.</p>
+<p>A real reading. The AI answered in November 2026, and we looked inside on December 31. At layer 40, the sixth row, "spider" was on top of 248,320 words and pieces of words. That doesn't prove it's why the AI said 8. With the simpler method, "spider" never got higher than place 46. We picked two questions before we looked. The other one is below.</p>
+<p>It doesn't always work. Of 49 questions the AI got right, our lens had the hidden word in its first ten 15 times. The simpler method: 9. With typos, ours did worse. And in poems, the right word didn't show up clearly more often than a wrong one from another question.</p>
+<h2>It said blue.</h2>
+<p>We asked the same AI for the color of the planet fourth from the Sun. It said "blue". Did it think of the wrong planet? We looked. In six of the seven rows, our lens mostly read "color". In the fifth, "planet" was there, too, just below the first five. Which planet, it didn't show. So we don't know.</p>
+<p>In the fifth row, in fifth place, was "upiter". That may be the end of "Jupiter". It's one piece of a word in one reading, so we don't build anything on it.</p>
 <h2>Where we stand</h2>
 <p>Paused while we harden the agents. The latest test passed on November 21; the next is written.</p>
 <p>Paused while we harden the agents. The latest test passed on November 21, 2026, against a bar written before the run. The next test, J54 (whether the hidden step drives the answer), is written and will be frozen before it runs, when that work is done.</p>

@@ -1,0 +1,2 @@
+// an address with # opens the text it points to
+(()=>{const o=()=>{const t=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(!t)return;const d=t.closest('details')||t.querySelector('details');if(d){d.open=true;t.scrollIntoView()}};addEventListener('hashchange',o);document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)setTimeout(o)});o()})();
