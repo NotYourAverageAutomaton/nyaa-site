@@ -18,7 +18,7 @@ function draw() {
   const win = most(s) === a ? 0 : 1, sh = [share(s, a), share(s, b)], still = Math.max(0, 1 - Math.abs(th - (win ? 1 : -1)) * 2.2), d = ribbon(th, lag, 5 + 13 * sh[win] / 100, grow);
   $(".beam").setAttribute("d", d); $(".halo").setAttribute("d", d);
   const o = $(".thin"), k = win ? -1 : 1, sm = sh[1 - win]; o.setAttribute("d", ribbon(k, k, Math.max(1, 17 * sm / 100), 1)); o.style.opacity = sm >= 1 ? still * grow * .6 : 0;      // no number, no thread
-  ["l", "r"].forEach((c, i) => { const g = Math.max(0, 1 - Math.abs(th - (i ? 1 : -1)) * .9) * grow; $(`.${c} .lit`).style.opacity = g; const p = now[i] < 1 ? 0 : Math.round(now[i]); $(`.${c} .pc`).textContent = p < 1 ? "" : p + "%"; $(`.${c} .of`).textContent = p < 1 ? "" : "of its attention"; $(`.${c}`).style.opacity = .5 + .5 * Math.max(g, now[i] / 100); });
+  ["l", "r"].forEach((c, i) => { const g = Math.max(0, 1 - Math.abs(th - (i ? 1 : -1)) * .9) * grow; $(`.${c} .lit`).style.opacity = g; const p = now[i] < 1 ? 0 : Math.round(now[i]); $(`.${c} .pc`).textContent = p < 1 ? "" : p + "%"; $(`.${c} .of`).textContent = p < 1 ? "" : "of its attention"; $(`.${c}`).style.opacity = .7 + .3 * Math.max(g, now[i] / 100); });
 }
 function run(t) {
   const dt = Math.min(.032, (t - last) / 1000 || .016), to = most(s) === a ? -1 : 1, sh = [share(s, a), share(s, b)]; last = t;
@@ -52,8 +52,9 @@ const odd = rest.flat().find(x => x.w[0] === "The truck" && most(x) !== x.ai);
 if (odd) {                                                         // the one where they don't: the same picture, standing still
   const g = $(".stage").cloneNode(true), q = c => g.querySelector(c), A1 = Math.min(odd.ok, odd.no), B1 = Math.max(odd.ok, odd.no), m = most(odd) === A1 ? -1 : 1; g.querySelector("defs").remove(); g.classList.add("odd");
   const big = ribbon(m, m, 5 + 13 * look(odd, most(odd)) / 100, 1); q(".beam").setAttribute("d", big); q(".halo").setAttribute("d", big); q(".thin").setAttribute("d", ribbon(-m, -m, 17 * look(odd, m < 0 ? B1 : A1) / 100, 1)); q(".thin").style.opacity = .6;
-  [["l", A1, -1], ["r", B1, 1]].forEach(([c, k, z]) => { q(`.${c} .nm`).textContent = low(odd.w[k]); q(`.${c} .pc`).textContent = pc(odd, k); q(`.${c} .of`).textContent = "of its attention"; q(`.${c} .lit`).style.opacity = z === m ? 1 : 0; q(`.${c}`).style.opacity = z === m ? 1 : .75; });
-  const ans = el("p", `That part looks at ${low(odd.w[most(odd)])}. But the AI says: `, "ans"); ans.append(el("b", low(odd.w[odd.ai])), ".");
+  [["l", A1, -1], ["r", B1, 1]].forEach(([c, k, z]) => { q(`.${c} .nm`).textContent = low(odd.w[k]); q(`.${c} .pc`).textContent = pc(odd, k); q(`.${c} .of`).textContent = "of its attention"; q(`.${c} .lit`).style.opacity = z === m ? 1 : 0; q(`.${c}`).style.opacity = z === m ? 1 : .75;
+    const t = document.createElementNS("http://www.w3.org/2000/svg", "text"); t.setAttribute("class", "of"); t.setAttribute("x", z < 0 ? 72 : 288); t.setAttribute("y", 158); t.textContent = k === most(odd) ? "one part looks here" : k === odd.ai ? "the AI says this" : ""; q(`.${c}`).append(t); });
+  const ans = el("p", `One part looks at ${low(odd.w[most(odd)])}. But the AI says: `, "ans"); ans.append(el("b", low(odd.w[odd.ai])), ".");
   sum.append(el("p", odd.w.join(" "), "ln"), g, el("p", "The rest goes to the other words.", "rest0"), ans, el("p", "We mean the truck. It was too tall to fit under.", "sm"), el("p", "So where one part looks doesn’t always tell you what the AI will say."),
     el("h3", "Why it matters"), el("p", "Any AI that reads your letter or your question has to sort out what every “it” means. When it picks the wrong one, it may not tell you. This is one old, small AI. We haven’t tried the newer ones here, and they may do it differently."),
     el("p", "The AI has no eyes, of course. People who build AIs call it attention: while it works on one word, it takes in something from the others. The percent is how much from which word."));
