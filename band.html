@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<title>A band made out of words · NYAA</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/fonts/fonts.css?v=6a1fdd">
+<link rel="stylesheet" href="/band/band.css?v=022da1">
+</head>
+<body>
+<nav class="top" aria-label="Site"><a href="/">NYAA</a><a href="/labs.html">Labs</a></nav>
+<main>
+<h1>Drop a word. It starts to play.</h1>
+<div class="stage"><canvas aria-hidden="true"></canvas><p class="sorry" hidden>This one needs WebGL, and this browser doesn&rsquo;t have it. The music still plays.</p></div>
+<div class="words" role="group" aria-label="Words for the band">
+<button type="button" data-who="toaster" aria-pressed="false" aria-label="Grumpy toaster, bass"><span>grumpy</span> <span>toaster</span></button>
+<button type="button" data-who="moon" aria-pressed="false" aria-label="Sleepy moon, hum"><span>sleepy</span> <span>moon</span></button>
+<button type="button" data-who="popcorn" aria-pressed="false" aria-label="Popcorn, drums"><span>popcorn</span></button>
+</div>
+<p class="live" aria-live="polite"></p>
+<noscript><p>Three words become three players: a grumpy toaster on bass, a sleepy moon that hums, popcorn on drums. This page needs JavaScript.</p></noscript>
+</main>
+<script type="module" src="/band/band.js?v=718911"></script>
+</body>
+</html>

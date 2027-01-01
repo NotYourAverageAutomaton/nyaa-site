@@ -13,7 +13,7 @@ bb9078d1d397d45f697185655b98c5f2  agent-mcp.json
 ae0da04c9f53c0537570792e3af7d7e2  agents/contribute.html
 04d41883e3a1d60955f96bc812f2e878  agents/corrections.html
 94886960161216a5ab0ff99bc2c429b1  agents/decay.html
-b0187f01841abc06a380f7fdb1ed5be7  agents/dojo.html
+c91d0e2d3af124389d105d8288ef5b46  agents/dojo.html
 6e45a6a78a2b2c53ed5fda00fd4273bd  agents/experiments.html
 cf39efaffd2ed76671c33832ae957ee2  agents/hosts.html
 f45179f756e5ee8e8b29ac348ce9a38c  agents/index.html
@@ -106,6 +106,11 @@ eb8549863a97355411c3259a3f93b8e1  assets/vendor/three.r128.min.js
 95c4aad9efdcee04d097e6138693d5f4  assistant.css
 ccb2a282537bd85ff79a25cf3fb44001  audioprism.html
 0ac3ac280c49b0af4c76825a683f31ac  audioprism.md
+28bce2be2313e2d9a22e063b9bcb4f01  band.html
+24cdaa29b3ca70ff03fe4174e77c547a  band/band-figures.js
+22a36e5447fb47c453d6c55eb02a1d68  band/band-sound.js
+022da1f7565f6416ed6643ee7f68b565  band/band.css
+718911f7f734a8b864e210a8be023534  band/band.js
 04a54c2fa9a36a63eb76ce7bfc2735bb  bridge/action-bridge.html
 22411a58ef349622b7328cfc2c33a0e8  bridge/agent-manifest.json
 8a8b80cb2d2acb8d00d7c2871c5ddf03  bridge/bridge-actions.js
@@ -117,8 +122,8 @@ aea577004efecddc9ef421b2205054f2  corrections.html
 f02e4a6bb51c884ed2d690f17cb5f1ab  data/jlens-dose-points.csv
 6b85493a10d6f987a11a63e906704b07  decay.html
 360eb251b95a4d5ba3f91939f819481b  decay.md
-caf7626d2ec0b7eea59f099adc5204e4  dojo.html
-7c3b946d3b215dc3de42950302f7b648  dojo.md
+bd4c10903c13882be81d7a8a50edf8f3  dojo.html
+d4e00b577842de4a5b237fa6c57f630f  dojo.md
 c6d80fb94f0a8e13cb98a979fd323d7f  dojo/daring.json
 e49bbfc5b8b1ff74dffa9a16cb9ec168  dojo/data.js
 10d79314ecf6d54dac96e577ab37d89a  dojo/dojo-film-1080.mp4
@@ -135,8 +140,8 @@ c2fdc21cdd1c1a1f7f7b687fdf17461f  dojo/sets.json
 3e1674a02403ef594b34d10cbb4c5218  dojo/sum.js
 9d6fa195981fc7a8e08d350b89163329  dojo/touch-tall.jpg
 fc4dedf2cbd2a732d386aa6365930ead  dojo/touch-wide.jpg
-cf9bfc684e02ea9ec67258e9d238eaf8  dojo/toy.css
-ce8761b22433639b85119a8dadfef80f  dojo/toy.js
+74d5cb664ff766e115faffd46baf272d  dojo/toy.css
+33fe0511e59d828477e328a6733defe0  dojo/toy.js
 208ca1f9714738d5fd8bea04fda7f112  dojo/trees/breakfast.json
 42aac46b1cdee67f433db88d46aca6c8  dojo/trees/cat.json
 3fe41109aa6b05511989f9890ffd839f  dojo/trees/dog.json

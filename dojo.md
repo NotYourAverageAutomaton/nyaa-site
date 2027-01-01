@@ -2,7 +2,9 @@
 
 An AI reads this sentence: "The cat drank the milk because it was thirsty." At the word "it", one part of the AI looks at the cat. Change one word, "thirsty" to "fresh", and that part looks at the milk. Easy for you. But nobody gave the AI a rule for this. It picked it up from reading. On the page you tap the word and watch the light swing over, in eight sentences.
 
-An AI that sums up your emails has to do this, too. It doesn't always get it right. In "The truck hit the bridge because it was tall." one part looks at the truck most, 57%. But the AI picks the bridge. We mean the truck. It was too tall to fit under. So where one part looks doesn't always tell you what the AI will say.
+An AI that sums up your emails has to do this, too. Say this is in an email: "The check did not cover the bill because it was small." The check was small. The AI says: the bill. So you'd think the bill was small, and you still owe the rest. We made up this sentence. This is a small, older AI, not the one in your mail app.
+
+It doesn't always get it right. In "The truck hit the bridge because it was tall." one part looks at the truck most, 57%. But the AI picks the bridge. We mean the truck. It was too tall to fit under. So where one part looks doesn't always tell you what the AI will say.
 
 Why it matters: any AI that reads your letter or your question has to sort out what every "it" means. When it picks the wrong one, it may not tell you. This is one old, small AI. We haven't tried the newer ones here, and they may do it differently.
 
@@ -39,6 +41,8 @@ How we asked: we left a blank where "it" stands, and let the AI choose between t
 We tried 23 pairs like this. In eight, the AI looks at the right word and picks it too, both times. Those are the eight on the page, and the first eight below.
 
 How good is the AI? The AI picked right both times in 13 of the 23: 5 of our first ten, 8 of the thirteen we added later. A coin would get about 6. That's more than luck, but it still misses a lot.
+
+We tried ten pairs like the ones in an email. Each time only the last word changes. It got both right in six of ten. We show the first clear one it got wrong.
 
 We left out seven more before we tried them, because our readers hesitated over them. The AI got two of those.
 

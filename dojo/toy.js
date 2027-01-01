@@ -59,10 +59,17 @@ if (odd) {                                                         // the one wh
     el("h3", "Why it matters"), el("p", "Any AI that reads your letter or your question has to sort out what every “it” means. When it picks the wrong one, it may not tell you. This is one old, small AI. We haven’t tried the newer ones here, and they may do it differently."),
     el("p", "The AI has no eyes, of course. People who build AIs call it attention: while it works on one word, it takes in something from the others. The percent is how much from which word."));
 }
+{                                                                  // first of all one that could stand in an email, and what it costs when "it" is read wrong. Its two numbers: list 083bc22c, 31.69 and 51.80 percent. Gold is where it looks, as everywhere in this toy
+  const mail = { check: 31.69, bill: 51.80 }, g = $(".stage").cloneNode(true), q = c => g.querySelector(c); g.querySelector("defs").remove(); g.classList.add("odd", "mail");
+  const big = ribbon(1, 1, 5 + 13 * mail.bill / 100, 1); q(".beam").setAttribute("d", big); q(".halo").setAttribute("d", big); q(".thin").setAttribute("d", ribbon(-1, -1, 17 * mail.check / 100, 1)); q(".thin").style.opacity = .6;
+  [["l", "check", "this was small"], ["r", "bill", "the AI says this"]].forEach(([c, name, line], i) => { q(`.${c} .nm`).textContent = "the " + name; q(`.${c} .pc`).textContent = Math.round(mail[name]) + "%"; q(`.${c} .of`).textContent = "of its attention"; q(`.${c} .lit`).style.opacity = i; q(`.${c}`).style.opacity = 1; const t = document.createElementNS("http://www.w3.org/2000/svg", "text"); t.setAttribute("class", "of say"); t.setAttribute("x", i ? 288 : 72); t.setAttribute("y", 158); t.textContent = line; q(`.${c}`).append(t); });
+  sum.prepend(el("h3", "Say this is in an email"), el("p", "The check did not cover the bill because it was small.", "ln"), g, el("p", "The check was small. The AI says: the bill. So you’d think the bill was small, and you still owe the rest.", "ans"), el("p", "We made up this sentence. This is a small, older AI, not the one in your mail app.", "sm"));
+}
 const N = D.p.length, same = D.p.flat().filter(x => most(x) === x.ai).length, asked = $(".asked");
 asked.append(el("p", "How we asked: we left a blank where “it” stands, and let the AI choose between the two."),
   el("p", `We tried ${N} pairs like this. In ${num(turns.length)}, the AI looks at the right word and picks it too, both times. Those are the ${num(turns.length)} above.`),
   el("p", `How good is the AI? The AI picked right both times in ${right} of the ${N}: 5 of our first ten, 8 of the thirteen we added later. A coin would get about 6. That’s more than luck, but it still misses a lot.`),
+  el("p", "We tried ten pairs like the ones in an email. Each time only the last word changes. It got both right in six of ten. We show the first clear one it got wrong."),
   el("p", "We left out seven more before we tried them, because our readers hesitated over them. The AI got two of those."),
   el("p", `In ${same} of our ${N * 2} sentences the AI picked the word it looked at more.`),
   el("p", "This is BERT, a small, free AI from 2018. We picked it because it reads the whole sentence at once. We show one part of 144, the one that did best on our practice sentences. “The cat” counts as one, with its “the”."));

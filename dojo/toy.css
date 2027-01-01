@@ -51,3 +51,5 @@
 #toy{padding-top:12px}#toy .stage{height:clamp(164px,27svh,210px);margin-top:4px}#toy .says{margin-top:.35em}#toy summary{padding:6px 0}#toy .true{margin-top:4px}}
 /* the line that carries the why is as light as the sentence above it (PLUMB 38395) */
 #toy .true>summary{color:#cfc9c1}
+/* the email example: the same picture as the truck; what was meant stands in white */
+#toy .stage.mail{height:225px}#toy .stage.mail .say{font-size:16px}#toy .stage.mail .l .say{fill:#fff}#toy .sum h3:first-child{margin-top:.3em}#toy .stage.mail+.ans{text-align:left;font-size:1.06em;line-height:1.45}
