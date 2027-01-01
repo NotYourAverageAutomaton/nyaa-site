@@ -1,9 +1,11 @@
-.try{min-height:94vh;min-height:94svh;display:grid;align-content:center;padding:110px 4.7vw 6vh}.try h1{font-weight:300;letter-spacing:-.025em;line-height:1.1;font-size:clamp(28px,3.2vw,60px);margin-top:.5em}
+.try{min-height:94vh;min-height:94svh;display:grid;align-content:start;padding:max(104px,15svh) 4.7vw 6vh}.try h1{font-weight:300;letter-spacing:-.025em;line-height:1.1;font-size:clamp(28px,3.2vw,60px);margin-top:.5em}
 .num{position:relative;display:block;width:max-content;max-width:100%;margin:.05em 0}.num output{display:block;font-weight:250;font-size:min(24vw,46vh);line-height:.95;letter-spacing:-.05em;font-variant-numeric:tabular-nums lining-nums;min-width:4.2ch}.num input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}.num:focus-within{outline:2px solid #f3efe8;outline-offset:8px}.num.off output{color:#8b857c}
 .try .what{margin-top:.8em;font-size:clamp(18px,1.7vw,32px);line-height:1.4;max-width:30em}.try .src{margin-top:1.2em;font-size:clamp(16px,1.2vw,22px);color:var(--dim);overflow-wrap:anywhere;min-height:3.2em}.try .src b{font-weight:500;color:#f3efe8}.try .src a{color:#f3efe8}.acts{display:flex;flex-wrap:wrap;gap:0 2.2em;margin-top:.4em;font-size:clamp(16px,1.2vw,22px)}.acts button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
-@media(max-aspect-ratio:1/1){.try{padding:96px 22px 5vh}.num output{font-size:min(31vw,34vh)}}
+@media(max-aspect-ratio:1/1){.try{padding:max(92px,13svh) 22px 5vh}.num output{font-size:min(31vw,34vh)}}
 
 .acts{align-items:baseline}.acts span{flex-basis:100%}.means{color:var(--dim);font-size:clamp(17px,1.5vw,28px);margin-top:.6em}
 @media(max-width:340px){.acts{flex-direction:column;flex-wrap:nowrap}.acts span{flex-basis:auto}}
 
 .try h1{font-size:clamp(46px,8.4vw,170px);line-height:.98;letter-spacing:-.04em;font-weight:250}.try .num output{font-size:clamp(44px,5vw,96px)}.try .means{margin-top:1.4em}
+.try details summary{cursor:pointer;min-height:44px;line-height:44px}.try details p{margin:0;max-width:38em}.try .src:empty{display:none}.try .num{margin-top:.35em}
+.try .num{margin-top:.6em}.try details a{display:inline;min-height:0;line-height:inherit;padding:0}.try details p{line-height:1.5}@media(max-width:359px){.try h1{font-size:39px}}

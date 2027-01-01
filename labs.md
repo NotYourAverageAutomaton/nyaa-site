@@ -12,9 +12,7 @@ Type a sentence and hear it as music. Some words set the mood. The rest is partl
 
 ## Touch a sentence
 
-See how an AI links the words of a sentence. “The cat drank the milk because it was thirsty.” Here “it” could be the cat or the milk, and the last words tell you which. AI models link words in a similar way: some count a lot for each other, some hardly at all. That is called attention, and today's chatbots are built on it. The numbers here are made up, to show the idea.
-
-/dojo.html
+Change one word, and watch where an AI looks. /dojo.md
 
 ## Finished, and ready to use
 

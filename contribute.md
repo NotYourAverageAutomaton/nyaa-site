@@ -10,7 +10,7 @@ If a number or a claim on this site looks wrong, tell us which one and why. The 
 
 ## Rerun an experiment
 
-The code behind our J-Lens numbers is in the j-lens repo. The model weights and the text corpus aren't, and the repo says so. If you run it again, tell us what you ran, on what, and what came out, whether it matches our number or not. A run that disagrees with us is the most useful kind.
+The code for our J-Lens numbers is public. The model and our texts aren't in it, so for a full rerun you need your own. CLAIMS.md lists which file each number comes from, and says so where there's none. Tell us what you ran, on what, and what came out. A run that disagrees with us is the most useful kind.
 
 - Report a rerun: https://github.com/NotYourAverageAutomaton/j-lens/issues/new?template=replication.yml
 

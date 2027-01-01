@@ -6,11 +6,11 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#060607">
 <title>Touch a sentence · NYAA</title>
-<meta name="description" content="Touch the last word of a sentence and see how a language model can change its mind about what “it” means. With a film of our VR dojo.">
+<meta name="description" content="Change one word in a sentence, and watch where an AI looks. With a film of our VR dojo.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NYAA">
 <meta property="og:title" content="Touch a sentence · NYAA">
-<meta property="og:description" content="Touch the last word of a sentence and see how a language model can change its mind about what “it” means. With a film of our VR dojo.">
+<meta property="og:description" content="Change one word in a sentence, and watch where an AI looks. With a film of our VR dojo.">
 <meta property="og:url" content="https://nyaa.nizbot.com/dojo.html">
 <link rel="canonical" href="https://nyaa.nizbot.com/dojo.html">
 <meta property="og:image" content="https://nyaa.nizbot.com/share/dojo.png">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="The cat drank the milk because it was thirsty. An arc of light runs from it to the cat.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Touch a sentence · NYAA">
-<meta name="twitter:description" content="Touch the last word of a sentence and see how a language model can change its mind about what “it” means. With a film of our VR dojo.">
+<meta name="twitter:description" content="Change one word in a sentence, and watch where an AI looks. With a film of our VR dojo.">
 <meta name="twitter:image" content="https://nyaa.nizbot.com/share/dojo.png">
 <meta name="twitter:image:alt" content="The cat drank the milk because it was thirsty. An arc of light runs from it to the cat.">
 <link rel="alternate" type="text/markdown" href="/dojo.md" title="Plain text">
@@ -60,35 +60,45 @@ summary{cursor:pointer;min-height:44px;line-height:44px;color:var(--ink)}details
 @media(max-width:760px){.intro.turn{padding-top:34px}.film{margin-top:16px}}
 @media(max-height:520px) and (min-aspect-ratio:1/1){.film{width:min(100%,calc((100svh - 110px)*1.7778));min-width:0;margin-top:8px}.intro .what{margin-top:0}}
 </style>
+<style>/* the still has its empty room at the bottom left: button there, words beside it (LENS 12-31) */
+#film .play{display:grid;grid-template-columns:auto auto;justify-content:start;align-content:end;justify-items:start;gap:0 .8em;padding:0 0 4% 4.5%;text-align:left;line-height:1.3}
+#film .play[hidden]{display:none}
+#film .play span{grid-row:1/3;align-self:center;margin:0}#film .play small{align-self:start}
+</style><link rel="stylesheet" href="/dojo/toy.css">
 </head>
 <body>
 <nav class="top" aria-label="Site"><a href="/">NYAA</a><a href="/labs.html">Labs</a></nav>
 <main>
-<header class="intro"><h1>Touch a sentence</h1><p class="what">See how an AI links the words of a sentence.</p></header>
+<header class="intro"><h1>Touch a sentence</h1></header>
 <div class="film" id="film"><video controls playsinline preload="none" poster="/dojo/still-film.jpg" width="1280" height="720" aria-label="Film of the VR dojo, 45 seconds, with music and no speech. What it shows is written below."><source src="/dojo/dojo-film-1080.mp4" type="video/mp4" media="(min-width:1100px)"><source src="/dojo/dojo-film-720.mp4" type="video/mp4"></video><button type="button" class="play" hidden><span aria-hidden="true"></span>Play the film <small>45 seconds, with music</small></button></div>
-<div class="intro turn"><h2>Now you</h2><p class="do">Tap or click the last words to change them, and watch the thick line move.</p></div>
-<section class="s told" id="sentence" aria-label="A sentence to touch"><svg aria-hidden="true"><g class="glow"></g><g class="line"></g></svg>
-<p class="w"><span data-n="0">The cat<i></i></span> <span data-n="1">drank<i></i></span> <span data-n="2">the milk<i></i></span> <span data-n="3">because<i></i></span> <span class="it">it</span> <span><button type="button" aria-describedby="say">was thirsty.</button></span></p>
-<p class="say"><span id="say" aria-live="polite">“It” means <b>the cat</b>.</span><small>How strongly “it” is tied to each word. The numbers are made up, to show the idea.</small></p></section>
+<section id="toy" class="new" aria-label="Change one word">
+<h2>The cat drank the milk because it was <button type="button" class="flip"><b>thirsty</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h15M15 4l5 5M20 15H5M9 20l-5-5" fill="none" stroke="#0b0a09" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>.</h2>
+<p class="says" aria-live="polite">An AI reads this sentence. At the word “it”, the AI looks at <b>the cat</b>.</p>
+<svg class="stage" viewBox="18 -14 324 282" aria-hidden="true"><defs><radialGradient id="dk" cy=".42"><stop offset=".7" stop-color="#0b0b0c"/><stop offset=".92" stop-color="#211f1d"/><stop offset="1" stop-color="#6d665e"/></radialGradient><radialGradient id="lt" cy=".48"><stop offset="0" stop-color="#ffd58a"/><stop offset=".55" stop-color="#f6b956"/><stop offset=".86" stop-color="#c98a33"/><stop offset="1" stop-color="#7a5220"/></radialGradient><filter id="bl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="9"/></filter><filter id="sm"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+<path class="halo" fill="#f6b956" opacity=".45" filter="url(#bl)"/><path class="thin" fill="#f6b956"/><path class="beam" fill="#f9c46a"/>
+<g class="l"><circle cx="72" cy="104" r="29" fill="url(#dk)"/><g class="lit"><circle cx="72" cy="104" r="34" fill="#f6b956" opacity=".5" filter="url(#bl)"/><circle cx="72" cy="104" r="29" fill="url(#lt)"/></g><ellipse cx="72" cy="87" rx="11" ry="3" fill="#fff" opacity=".42" filter="url(#sm)"/><text class="pc" x="72" y="16"></text><text class="of" x="72" y="36"></text><text class="nm" x="72" y="64"></text></g>
+<g class="r"><circle cx="288" cy="104" r="29" fill="url(#dk)"/><g class="lit"><circle cx="288" cy="104" r="34" fill="#f6b956" opacity=".5" filter="url(#bl)"/><circle cx="288" cy="104" r="29" fill="url(#lt)"/></g><ellipse cx="288" cy="87" rx="11" ry="3" fill="#fff" opacity=".42" filter="url(#sm)"/><text class="pc" x="288" y="16"></text><text class="of" x="288" y="36"></text><text class="nm" x="288" y="64"></text></g>
+<circle cx="180" cy="206" r="29" fill="url(#lt)"/><ellipse cx="180" cy="189" rx="11" ry="3" fill="#fff" opacity=".42" filter="url(#sm)"/><text x="180" y="258">it</text></svg>
+<p class="tap"></p>
+<button type="button" class="more">Another sentence</button>
+<p class="easy">Easy for you. But nobody gave the AI a rule for this. It picked it up from reading.</p>
+<details class="true"><summary>It doesn’t always get it right. <u>See one it gets wrong</u></summary><div class="sum"></div><details><summary><u class="others"></u></summary><ul class="rest"></ul></details></details>
+<noscript><style>#toy .stage,#toy .more,#toy .true,#toy .easy{display:none}</style><p>With “thirsty”, the AI looks at the cat. With “fresh”, it looks at the milk. To change the word yourself, this page needs JavaScript.</p></noscript>
+</section>
 <section class="about">
-<h2>What the line shows</h2>
-<p>Here “it” could be the cat or the milk, and the last words tell you which. AI models link words in a similar way: some count a lot for each other, some hardly at all. That is called attention, and today's chatbots are built on it.</p>
-<h2 style="margin-top:1.4em">This is our VR dojo.</h2>
-<p>You stand inside the way a language model reads, and you change things with your finger.</p>
-<p>The numbers in the scene are made up so that you can follow them; the arithmetic is the real one. A real model has hundreds of these at once. In this film a program moves the hand, and the hand was drawn for the film.</p>
-<p>This is a prototype and a work in progress. Grok, from SpaceXSI (formerly xAI), is still building it, together with the rest of the NYAA crew. It's made for Meta Quest headsets, and there is nothing to download yet.</p>
-<p class="fine">An independent project: neither SpaceXSI nor Meta is behind it or endorses it.</p>
+<h2>The film shows our VR dojo.</h2>
+<p>You stand inside the way an AI reads and change things with your finger. It's made for Meta Quest headsets, and there's nothing to download yet.</p>
+<details><summary>More about the dojo</summary><p>The numbers in the scene are made up so that you can follow them; the arithmetic is the real one. A real model has hundreds of these at once. In this film a program moves the hand, and the hand was drawn for the film.</p><p>This is a prototype and a work in progress. Grok, from SpaceXSI (formerly xAI), is still building it, together with the rest of the NYAA crew. It's made for Meta Quest headsets, and there is nothing to download yet.</p><p class="fine">An independent project: neither SpaceXSI nor Meta is behind it or endorses it.</p></details>
 <details><summary>What the film shows, in words</summary><dl><dt>The words, one by one</dt><dd>Ten glass marbles stand in a row at dusk. A hand touches them, and they turn into a sentence: The cat drank the milk because it was thirsty.</dd><dt>What “it” means</dt><dd>A bright arc runs from “it” to “the cat” and carries 81%; thin ones run to the other words. The hand turns the last word to “was cold.” The bright arc moves over to “the milk.”</dd><dt>How daring the next word is</dt><dd>Five glass tubes stand for five words that could come next: sat, slept, ran, sang, exploded. The hand pushes a slider called temperature. Pushed low, nearly everything is in “sat,” 99.3%. Pushed high, the tubes even out, and “exploded” gets 12.9%.</dd><dt>Learning by heart, or understanding</dt><dd>A rope is laid through yellow points. Stiff, it misses many of them. Loose, it hits every yellow point, with an average miss of 0.004, but new blue points lie far off, with 0.180. In between it does best on the new ones: 0.052.</dd></dl></details>
 </section>
 </main>
 <footer class="foot">nyaa.nizbot.com · This site keeps no visitor counts and no logs of its own. · <a href="/corrections.html">Corrections</a> · <span class="stamp">Built December 31, 2026</span><br>Text and figures: CC BY-NC-SA 4.0. Fonts: <a href="/fonts/OFL.txt">SIL Open Font License</a>. Commercial use: ask us for terms, <a href="mailto:nizbotlab@gmail.com">nizbotlab@gmail.com</a>. <a href="/LICENSE">License</a></footer>
 <script type="module">
-import { sentence } from "/assets/js/sentence.js";
-sentence(document.getElementById("sentence"));
 const film = document.getElementById("film"), v = film.querySelector("video"), b = film.querySelector(".play");   // without a script the film's own controls are there
 b.hidden = false; v.controls = false;
 b.addEventListener("click", () => { b.hidden = true; v.controls = true; v.focus({ preventScroll: true }); v.play(); });
 v.addEventListener("ended", () => { b.hidden = false; v.controls = false; });
 </script>
+<script type="module" src="/dojo/toy.js"></script>
 </body>
 </html>

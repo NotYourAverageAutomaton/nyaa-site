@@ -22,9 +22,9 @@ In the fifth row, in fifth place, was "upiter". That may be the end of "Jupiter"
 
 ## Where we stand
 
-Paused while we harden the agents. The latest test passed on November 21; the next is written.
+Paused for now. The next test is written, but it hasn't run.
 
-Paused while we harden the agents. The latest test passed on November 21, 2026, against a bar written before the run. The next test, J54 (whether the hidden step drives the answer), is written and will be frozen before it runs, when that work is done.
+The latest test passed on November 21, 2026, against a bar we'd written before the run. The next one asks whether the hidden word really drives the answer. It's written, but it hasn't run.
 
 ### What worked
 
@@ -49,7 +49,7 @@ A small dose helps, on a stricter measure. A blend that's mostly the logit lens 
 
 ### What comes next
 
-Whether the hidden step drives the answer. The test above shows the lens can read the hidden step; it doesn't show that the step drives the answer. That test (J54) is written, and will be frozen before it runs.
+Whether the hidden step drives the answer. The test above shows the lens can read the hidden step; it doesn't show that the step drives the answer. That test is written, and will be frozen before it runs.
 
 (CLAIMS.md rows 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9, 8.10, 6.4)
 
