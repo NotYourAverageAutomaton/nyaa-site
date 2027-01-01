@@ -1,0 +1,26 @@
+/* toy 3, the rope through the dots. Look: LENS 12-31, words: DERON 38093 */
+#rope{--hot:#f6b956;--new:#7fb2ff;--ink:#f1ece4;max-width:900px;margin:0 auto;padding:clamp(10px,2svh,24px) 22px 0;color:var(--ink);font-weight:300}
+#rope .line{margin:0;font-weight:300;font-size:clamp(25px,min(6.9vw,4.4svh),44px);line-height:1.22;letter-spacing:-.02em;text-wrap:balance}#rope .line b{font-weight:300;color:var(--hot)}#rope .line i{font-style:normal;color:var(--new)}
+#rope .box{position:relative;margin:10px 0 0;touch-action:manipulation}#rope svg{position:static;display:block;width:100%;height:clamp(230px,40svh,440px);overflow:hidden}#rope .own svg{cursor:crosshair}#rope .frame{fill:#0d0d0f}#rope path{fill:none}
+#rope .cord{stroke:#f3e3c4;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}#rope .glow{stroke:#f6b956;stroke-width:14;opacity:.28;filter:url(#rb)}#rope .gap{stroke:var(--new);stroke-width:2.5;stroke-linecap:round;opacity:.75}
+#rope .act{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:center;width:max-content;max-width:100%;min-height:54px;margin:14px auto 0;padding:0 1.1em;border-radius:14px;background:#f3efe8;color:#0b0a09;font-size:21px;font-weight:400}#rope .act:active{transform:scale(.97)}#rope .act:focus-visible,#rope input:focus-visible,#rope .two button:focus-visible{outline:3px solid var(--hot);outline-offset:4px}#rope .act[disabled]{opacity:.35;cursor:default}
+#rope.fresh .act{animation:rp 2.6s 1.8s infinite}@keyframes rp{0%,62%,100%{box-shadow:0 0 0 0 #f6b95600}18%{box-shadow:0 0 0 0 #f6b956cc}46%{box-shadow:0 0 0 16px #f6b95600}}
+#rope .pull{margin:8px 0 0}#rope .pull[hidden],#rope .act[hidden],#rope .two[hidden]{display:none}#rope input{-webkit-appearance:none;appearance:none;display:block;width:100%;height:48px;margin:0;background:none;cursor:grab;touch-action:pan-y}#rope input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,#8b857c,#4a4641)}#rope input::-moz-range-track{height:6px;border-radius:3px;background:#6d665e}
+#rope input::-webkit-slider-thumb{-webkit-appearance:none;width:38px;height:38px;margin-top:-16px;border:0;border-radius:50%;background:radial-gradient(circle at 50% 45%,#ffd58a 0,#f6b956 55%,#c98a33 86%,#7a5220);box-shadow:0 0 22px #f6b95688}#rope input::-moz-range-thumb{width:38px;height:38px;border:0;border-radius:50%;background:#f6b956}
+#rope .ends{display:flex;justify-content:space-between;font-size:16px;color:#cfc9c1;margin-top:-2px}#rope .off{margin:6px 0 0;text-align:center;font-size:19px;color:#cfc9c1;font-variant-numeric:tabular-nums}#rope .off b{font-weight:400;font-size:1.5em;color:var(--new);display:inline-block;min-width:1.9em}
+#rope .two{display:flex;justify-content:center;gap:28px;margin-top:6px}#rope .two button{background:none;border:0;border-bottom:1px solid #8b857c;color:var(--ink);font:inherit;font-size:17px;min-height:44px;padding:0 2px;cursor:pointer}
+@media(min-width:900px){#rope .line{;text-align:center}}@media(max-height:520px) and (min-aspect-ratio:1/1){#rope .line{font-size:21px}#rope svg{height:190px}}
+@media(prefers-reduced-motion:reduce){#rope *{animation:none!important}}
+main>h1{max-width:900px;margin:0 auto;padding:2px 22px 0;font-weight:300;font-size:clamp(19px,2.2vw,27px);line-height:1.3;color:#a39d95}
+#rope{padding-top:clamp(4px,1svh,14px)}#rope .line{display:flow-root;align-content:end}
+#rope .honest{margin:26px 0 0;font-size:17px;line-height:1.45;color:#a39d95}#rope .how{margin-top:6px;font-size:18px;color:#cfc9c1}#rope .how summary{cursor:pointer;min-height:44px;display:flex;align-items:center;list-style:none;width:max-content;color:#f1ece4;text-decoration:underline;text-decoration-color:#8b857c;text-underline-offset:6px;text-decoration-thickness:1px}#rope .how summary::-webkit-details-marker{display:none}#rope .how p{margin:.3em 0 .8em}
+#rope .next{margin:10px 0 40px;font-size:18px}#rope .next a{color:#f1ece4;display:inline-flex;min-height:44px;align-items:center;text-decoration-color:#8b857c;text-underline-offset:6px;text-decoration-thickness:1px}#rope .how summary:focus-visible,#rope .next a:focus-visible{outline:3px solid var(--hot);outline-offset:4px}
+@media(min-width:900px){main>h1,#rope .honest{text-align:center}#rope .line{}#rope .how p{max-width:36em}}
+@media(max-height:520px) and (min-aspect-ratio:1/1){#rope .line{}}
+#rope.tug input{animation:tug 2.8s 2.2s 3}@keyframes tug{0%,40%,100%{transform:none}12%{transform:translateX(14px)}22%{transform:translateX(-2px)}30%{transform:translateX(7px)}}
+#rope svg{overflow:hidden}
+@media(max-aspect-ratio:1/1) and (max-width:620px){#rope .line{font-size:clamp(20px,min(5.9vw,3.3svh),27px)}}
+#rope .off{margin:.3em 0;text-align:left;font-size:inherit}#rope .off b{font-size:1em;min-width:0}#rope .how{margin-top:18px}
+@media(max-aspect-ratio:1/1) and (max-width:620px){#rope svg{height:auto;aspect-ratio:36/25}#rope .box{margin-top:16px}#rope .act{margin-top:24px}}
+#rope .say{display:grid}#rope .room,#rope .line,#rope .room span{grid-area:1/1}#rope .room{display:grid;visibility:hidden}#rope .say>p{align-self:end}
+#rope .deg{fill:#a39d95;font-size:14px;font-weight:400}@media(max-width:340px){#rope .deg{display:none}}@media(min-width:900px){#rope .deg{font-size:12px}}@media(max-height:520px) and (min-aspect-ratio:1/1){#rope .deg{font-size:17px}}

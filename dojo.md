@@ -2,7 +2,7 @@
 
 An AI reads this sentence: "The cat drank the milk because it was thirsty." At the word "it", one part of the AI looks at the cat. Change one word, "thirsty" to "fresh", and that part looks at the milk. Easy for you. But nobody gave the AI a rule for this. It picked it up from reading. On the page you tap the word and watch the light swing over, in eight sentences.
 
-An AI that reads your letter has to do this, too. It doesn't always get it right. In "The truck hit the bridge because it was tall." one part looks at the truck most, 57%. But the AI picks the bridge. We mean the truck. It was too tall to fit under. So where one part looks doesn't always tell you what the AI will say.
+An AI that sums up your emails has to do this, too. It doesn't always get it right. In "The truck hit the bridge because it was tall." one part looks at the truck most, 57%. But the AI picks the bridge. We mean the truck. It was too tall to fit under. So where one part looks doesn't always tell you what the AI will say.
 
 Why it matters: any AI that reads your letter or your question has to sort out what every "it" means. When it picks the wrong one, it may not tell you. This is one old, small AI. We haven't tried the newer ones here, and they may do it differently.
 
