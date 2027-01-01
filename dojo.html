@@ -51,18 +51,25 @@ a{color:var(--ink);text-decoration-color:var(--light);text-underline-offset:.25e
 .about .fine{font-size:.86em;color:#96908a}
 summary{cursor:pointer;min-height:44px;line-height:44px;color:var(--ink)}details dt{color:var(--ink);margin-top:1em}details dd{margin:.2em 0 0}
 .foot{padding:0 5vw max(28px,env(safe-area-inset-bottom));font-size:15px;line-height:1.7;color:#96908a;text-align:center}.foot a{color:#b9b3ab;display:inline-block;padding:6px 2px}
-@media(max-width:760px) and (min-aspect-ratio:1/1){.told .w{font-size:26px;gap:.8em}}
+@media(max-width:760px) and (min-aspect-ratio:1/1){.told .w{font-size:19px;gap:.62em}}
+/* film on top (NIZ 12-31) */
+.film{width:min(1280px,100%,calc((100svh - 210px)*1.7778));min-width:min(100%,560px);padding:0;margin:22px auto 0;container-type:inline-size}.film video{transition:none}
+.play{position:absolute;inset:0;width:100%;height:100%;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.1em;padding:0 2% 21% 54%;font-size:clamp(16px,2.7cqw,30px);white-space:nowrap;color:#fff;text-shadow:0 1px 10px #000}.play[hidden]{display:none}.play small{font-size:max(12px,.72em);color:#e6dfd5}
+.play span{width:clamp(50px,11cqw,124px);aspect-ratio:1;border-radius:50%;background:var(--light);display:grid;place-items:center;margin-bottom:.35em}.play span::before{content:"";border-left:clamp(17px,3.7cqw,42px) solid #0b0a09;border-top:clamp(10px,2.3cqw,26px) solid #0000;border-bottom:clamp(10px,2.3cqw,26px) solid #0000;margin-left:12%}.play:hover span{background:#fff}.play:focus-visible{outline-offset:-6px}
+.intro.turn{display:block;padding-top:7vh}.intro.turn h2{margin:0;font-weight:300;font-size:clamp(28px,3vw,48px);line-height:1.15;letter-spacing:-.015em}
+@media(max-width:760px){.intro.turn{padding-top:34px}.film{margin-top:16px}}
+@media(max-height:520px) and (min-aspect-ratio:1/1){.film{width:min(100%,calc((100svh - 110px)*1.7778));min-width:0;margin-top:8px}.intro .what{margin-top:0}}
 </style>
 </head>
 <body>
 <nav class="top" aria-label="Site"><a href="/">NYAA</a><a href="/labs.html">Labs</a></nav>
 <main>
-<header class="intro"><h1>Touch a sentence</h1><p class="what">See how an AI links the words of a sentence.</p><p class="do">Tap or click the last words to change them, and watch the thick line move.</p></header>
+<header class="intro"><h1>Touch a sentence</h1><p class="what">See how an AI links the words of a sentence.</p></header>
+<div class="film" id="film"><video controls playsinline preload="none" poster="/dojo/still-film.jpg" width="1280" height="720" aria-label="Film of the VR dojo, 45 seconds, with music and no speech. What it shows is written below."><source src="/dojo/dojo-film-1080.mp4" type="video/mp4" media="(min-width:1100px)"><source src="/dojo/dojo-film-720.mp4" type="video/mp4"></video><button type="button" class="play" hidden><span aria-hidden="true"></span>Play the film <small>45 seconds, with music</small></button></div>
+<div class="intro turn"><h2>Now you</h2><p class="do">Tap or click the last words to change them, and watch the thick line move.</p></div>
 <section class="s told" id="sentence" aria-label="A sentence to touch"><svg aria-hidden="true"><g class="glow"></g><g class="line"></g></svg>
 <p class="w"><span data-n="0">The cat<i></i></span> <span data-n="1">drank<i></i></span> <span data-n="2">the milk<i></i></span> <span data-n="3">because<i></i></span> <span class="it">it</span> <span><button type="button" aria-describedby="say">was thirsty.</button></span></p>
 <p class="say"><span id="say" aria-live="polite">“It” means <b>the cat</b>.</span><small>How strongly “it” is tied to each word. The numbers are made up, to show the idea.</small></p></section>
-<p class="next"><a href="#film">The film, 45 seconds, with music</a></p>
-<div class="film" id="film"><video controls playsinline preload="none" poster="/dojo/still-film.jpg" width="1280" height="720" aria-label="Film of the VR dojo, 45 seconds, with music and no speech. What it shows is written below."><source src="/dojo/dojo-film-1080.mp4" type="video/mp4" media="(min-width:1100px)"><source src="/dojo/dojo-film-720.mp4" type="video/mp4"></video></div>
 <section class="about">
 <h2>What the line shows</h2>
 <p>Here “it” could be the cat or the milk, and the last words tell you which. AI models link words in a similar way: some count a lot for each other, some hardly at all. That is called attention, and today's chatbots are built on it.</p>
@@ -78,12 +85,10 @@ summary{cursor:pointer;min-height:44px;line-height:44px;color:var(--ink)}details
 <script type="module">
 import { sentence } from "/assets/js/sentence.js";
 sentence(document.getElementById("sentence"));
-const film = document.getElementById("film"), root = document.documentElement;   // dimmed only while it looks in from below; without a script it is simply there
-if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
-  root.classList.add("dim"); const light = () => root.classList.remove("dim");
-  new IntersectionObserver(([e], o) => { if (e.isIntersecting) { light(); o.disconnect(); } }, { rootMargin: "0px 0px -35% 0px" }).observe(film);
-  film.addEventListener("pointerdown", light); film.addEventListener("focusin", light);
-}
+const film = document.getElementById("film"), v = film.querySelector("video"), b = film.querySelector(".play");   // without a script the film's own controls are there
+b.hidden = false; v.controls = false;
+b.addEventListener("click", () => { b.hidden = true; v.controls = true; v.focus({ preventScroll: true }); v.play(); });
+v.addEventListener("ended", () => { b.hidden = false; v.controls = false; });
 </script>
 </body>
 </html>
