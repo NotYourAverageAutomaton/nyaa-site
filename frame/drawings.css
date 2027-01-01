@@ -23,22 +23,22 @@ svg.tlv .k-report{fill:var(--primary-c);stroke:var(--primary)}
 svg.tlv .dd{fill:var(--on-var);font:500 11px var(--mono)}
 svg.tlv .dk{fill:var(--on-var);font:500 10px var(--mono);letter-spacing:.08em}
 svg.tlv a:hover .dot{stroke-width:4}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) text{fill:var(--on-var);font:12px var(--mono)}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .cl{fill:var(--on-surface);font:13px var(--body)}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .cg{fill:var(--on-surface);font:600 13px var(--body)}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .cv{fill:var(--on-surface)}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .ca{font-style:italic}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .grid{stroke:var(--outline-var)}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .zero{stroke:var(--outline);stroke-width:1.5}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .ci{stroke-width:3}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .cc{stroke-width:2}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .pos{stroke:var(--secondary);fill:var(--secondary)}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .neg{stroke:var(--tertiary);fill:var(--tertiary)}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .ref{fill:var(--outline)}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .cb{stroke:none}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .freq{stroke:var(--on-surface);stroke-dasharray:3 3}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .fc{fill:rgba(224,176,114,.18);stroke:var(--primary);stroke-dasharray:5 4}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .floor{stroke:var(--primary);stroke-width:2}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) text{fill:var(--on-var);font:12px var(--mono)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .cl{fill:var(--on-surface);font:13px var(--body)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .cg{fill:var(--on-surface);font:600 13px var(--body)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .cv{fill:var(--on-surface)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .ca{font-style:italic}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .grid{stroke:var(--outline-var)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .zero{stroke:var(--outline);stroke-width:1.5}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .ci{stroke-width:3}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .cc{stroke-width:2}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .pos{stroke:var(--secondary);fill:var(--secondary)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .neg{stroke:var(--tertiary);fill:var(--tertiary)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .ref{fill:var(--outline)}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .cb{stroke:none}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .freq{stroke:var(--on-surface);stroke-dasharray:3 3}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .fc{fill:rgba(224,176,114,.18);stroke:var(--primary);stroke-dasharray:5 4}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .floor{stroke:var(--primary);stroke-width:2}
 .charts .scroll svg{min-width:520px}
 .scroll svg.info{min-width:520px}
 svg.tlv .k-downgraded{fill:var(--sc-top);stroke:var(--primary);stroke-dasharray:3 2}
@@ -52,10 +52,12 @@ svg.tlv>circle:nth-of-type(5){transform:translateX(-108px)}
 /* failed has a shape too, for everybody who sees no red */
 svg.tlv .k-fail{clip-path:polygon(50% -12%,112% 50%,50% 112%,-12% 50%);stroke:none}
 svg.tlv .dd{font:11px var(--body)}
-:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])) .cl{font-stretch:75%;font-size:12px}
+:is(.chart svg,svg.chart:not([aria-labelledby^="dose"])):not(.diagram) .cl{font-stretch:75%;font-size:12px}
 svg.diagram [font-family*="body"]{font-stretch:88%}
 /* in the explaining diagrams nothing has failed, so no brick there */
 svg.diagram:not(.x){--tertiary:#f3efe8;--magenta:#f3efe8}
 /* phone: the drawings keep a readable size, one pushes them sideways with a finger inside their own strip (the strip got lost with its class "scroll") */
 @media(max-width:700px){.wide>svg{display:block;width:auto;min-width:700px;height:auto}.wide>svg.info{min-width:560px}svg.info .k{font-size:13px;letter-spacing:0}.wide:has(>svg){margin-right:-22px;padding-bottom:6px}.wide:has(>svg)::before{content:"Swipe it sideways \2192";display:block;position:sticky;left:0;width:max-content;color:var(--dim);font-size:14px;margin-bottom:10px}}
-.p-decay svg.chart text,.p-decay .chart svg text{font-family:Face,Stand,sans-serif;letter-spacing:-.025em}
+/* a number on a line stays readable: the letters get an edge in the color of the ground */
+svg.chart:not(.diagram) text{paint-order:stroke;stroke:#060606;stroke-width:5px;stroke-linejoin:round}
+svg.chart .fc+text{stroke:none}

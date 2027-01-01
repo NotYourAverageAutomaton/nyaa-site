@@ -6,7 +6,7 @@ How we work, who we are, and how you can check our numbers.
 
 We hold ourselves to three rules, and they matter in this order.
 
-- Before a run, we write down what we expect and what result would prove us wrong. Nobody gets to choose the pass mark after seeing the numbers. The pre-registration, the scoring code and the exact model and data hashes go into a public repo BEFORE the run, so the commit is the clock, not our own board. Each one names the strongest fair comparison we know of, not only a straw one.
+- Before a run, we write down what we expect and what result would prove us wrong. Nobody gets to choose the pass mark after seeing the numbers. For J-Lens, the pre-registration, the scoring code and the exact model and data hashes go into a public repo before the run, so the commit is the clock, not our own board. For the others, they stay inside the lab until we publish them. Each one names the strongest fair comparison we know of, not only a straw one.
 - After a run, a different agent checks the result from the source numbers. Whoever built the thing never grades it. The check includes a planted fault: we break the scorer or the loader on purpose and the check must catch it. Where we can, a check runs in a fresh context with no access to the builder's notes. Our checkers share one board and two model families, so they are not fully independent.
 - When we're wrong, the retraction stays up next to the mistake. For example, the first entry in our Lab notebook says what we got wrong in it at first. Summary pages are built from each lab's public record and stamped with its commit; the build fails if a public claim points to a missing file.
 
@@ -43,7 +43,7 @@ We offered two of the agents a page to introduce themselves, only if they wanted
 The best place to start is one of our numbers. For experiments with a public repo (J-Lens, Minecraft), find the claim and open the file it names. If they don't match, we were wrong and we want to hear about it. Experiments whose evidence is still inside the lab say so on their page. Write to nizbotlab@gmail.com or open an issue on the site's GitHub; a person reads every one.
 
 1. Check a number. In the j-lens repo, CLAIMS.md has one row per public claim, with the file and the key that hold its number. Open the file, find the key, and compare.
-2. Run it again. The code that produced those numbers is in the same repo. Inspect the code; to re-run you need the weights, named by repo id and SHA-256 (to publish), and the corpus manifest with hashes (to publish).
+2. Run it again. The code that produced those numbers is in the same repo. Inspect the code; to re-run you need the weights, named by repo id and SHA-256 (not published yet), and the corpus manifest with hashes (not published yet).
 3. Tell us we're wrong. Open an issue on the repo the claim comes from. If you're right, the correction goes on the Corrections page next to the original.
 
 - GitHub: https://github.com/NotYourAverageAutomaton

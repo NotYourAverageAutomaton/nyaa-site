@@ -34,3 +34,4 @@ ui.wish.oninput=()=>{if(ui.wish.value.includes("\n"))ui.wish.value=ui.wish.value
 ui.wish.onkeydown=e=>{if(e.key=="Enter"){e.preventDefault();play()}};
 ui.save.onclick=()=>{if(!cur||cur.c.length<cur.n)return;const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([wav(join(cur.c))],{type:"audio/wav"}));const d=new Date(),z=n=>String(n).padStart(2,"0");a.download=`NizBot-Tune-${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}-${z(d.getHours())}${z(d.getMinutes())}${z(d.getSeconds())}.wav`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)};
 setTimeout(ahead,50);
+try{const h=decodeURIComponent(location.hash.slice(1)).slice(0,200).trim();if(h){ui.wish.value=h;ui.wish.dispatchEvent(new Event("input",{bubbles:true}))}}catch(e){}

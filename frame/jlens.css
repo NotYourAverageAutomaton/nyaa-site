@@ -26,3 +26,5 @@
 
 .lens1 .now{color:#f3efe8;font-size:clamp(20px,2vw,36px)}.read span i{position:static;display:inline;width:auto;background:none;font-style:normal;opacity:.75;margin-left:.3em}.lens1 p.k{min-height:4.4em}@media(max-aspect-ratio:1/1){.read span i{display:block;margin:0;font-size:.86em}}@media(max-aspect-ratio:1/1){.lens1 p.k{min-height:8.8em}}@media(max-width:340px){.lens1 p.k{min-height:10.3em}}
 .read .sp{padding-bottom:.55em}.read .sp p{row-gap:.1em}
+
+@media(min-aspect-ratio:1/1) and (min-width:1000px){.p-jlens main{display:grid;grid-template-columns:minmax(0,39fr) minmax(0,61fr)}.p-jlens main>*{grid-column:1/-1;min-width:0}.p-jlens main>.lens1:first-of-type{grid-column:1;padding:max(96px,12vh) 0 3vh 4.7vw}.p-jlens main>.work.duo{grid-column:2;grid-row:1;align-self:center;margin:0;padding-top:max(80px,10vh)}.p-jlens .work.duo .read{margin:0 4.7vw 0 3vw;font-size:clamp(15px,1.45vw,28px)}.p-jlens .work.duo .sp b.w{font-size:clamp(56px,7.6vw,150px)}.p-jlens main>.lens1:first-of-type .q{margin-top:1.1em}.p-jlens main>.lens1:first-of-type .sw{margin-top:1.2em}}

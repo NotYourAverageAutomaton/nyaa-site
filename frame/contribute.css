@@ -5,3 +5,5 @@
 
 .acts{align-items:baseline}.acts span{flex-basis:100%}.means{color:var(--dim);font-size:clamp(17px,1.5vw,28px);margin-top:.6em}
 @media(max-width:340px){.acts{flex-direction:column;flex-wrap:nowrap}.acts span{flex-basis:auto}}
+
+.try h1{font-size:clamp(46px,8.4vw,170px);line-height:.98;letter-spacing:-.04em;font-weight:250}.try .num output{font-size:clamp(44px,5vw,96px)}.try .means{margin-top:1.4em}

@@ -2,4 +2,6 @@
 .first .name{position:absolute;z-index:1;left:4.7vw;top:max(100px,13vh)}.me{position:absolute;z-index:2;bottom:7vh;width:45vw;padding-top:62vh;font-weight:300;letter-spacing:-.03em;line-height:1.05;font-size:clamp(30px,4.3vw,84px)}.me.q{left:4.7vw}.me.h{right:4.7vw;text-align:right}.by{color:var(--dim);font-size:.88em}
 @media(max-aspect-ratio:1/1){.me{width:auto;padding:0;font-size:min(9.4vw,46px)}.first .name{left:22px;top:92px}.me.q{left:22px;bottom:auto;top:154px;padding-bottom:12vh}.me.h{right:22px;bottom:9vh;padding-top:14vh}}
 .still{background:#060606 url(/frame/hosts-desk.jpg) 50% 50%/cover no-repeat}@media(max-aspect-ratio:1/1){.still{background:#060606 url(/frame/hosts-phone.jpg) 50% 50%/100% auto no-repeat}}
-@media(max-aspect-ratio:1/1){.first .name{right:22px;font-size:15px;line-height:1.35}.me.q{top:164px}}@media(max-width:380px){.first .name{top:78px;font-size:14px;line-height:1.3}.me.q{top:138px;font-size:30px}}
+/* phone: each name under its robot */
+@media(max-aspect-ratio:1/1){.me,.me.q,.me.h{top:auto;bottom:max(9vh,40px);width:43vw;padding:38vh 0 0;font-size:min(7.4vw,40px);line-height:1.1}}
+@media(max-aspect-ratio:1/1){.first .name{right:22px;font-size:15px;line-height:1.35}}@media(max-width:380px){.first .name{top:78px;font-size:14px;line-height:1.3}}

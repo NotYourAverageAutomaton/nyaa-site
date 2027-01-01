@@ -5,3 +5,5 @@
 .say .who{max-width:21em;margin-top:1.1em}
 @media(max-aspect-ratio:1/1){.first .say{bottom:5vh}.first .say .who{position:absolute;left:0;right:0;bottom:0;margin:0}}
 @media(max-aspect-ratio:1/1){.first .say{right:22px}.first .say .who{position:static;margin:1em 0 0}}
+/* short phone: the table moves down, so the sentence stands free above it */
+@media(max-aspect-ratio:1/1) and (max-height:760px){.first canvas{transform:translateY(15%)}.still{background-position:50% calc(50% + 15svh)}}
