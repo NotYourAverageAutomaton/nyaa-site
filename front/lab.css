@@ -63,3 +63,7 @@ footer{padding:0 4.7vw 5vh;font-size:clamp(16px,1.3vw,24px)}.ft{display:flex;fle
 @media(max-width:334px){.niz span{white-space:normal}}
 .read .sp{padding-bottom:.55em}.read .sp p{row-gap:.1em}
 .read .eight .sr{left:0}
+/* fourth story: the 8 is crossed out when you get there, then the 11 comes. Without motion both just stand there */
+.work a.wrong{display:grid;grid-template-columns:38vw minmax(0,1fr);align-items:center}.wrong .wn{display:flex;align-items:baseline;gap:.26em;font-size:min(30vw,62vh);line-height:.9;letter-spacing:-.06em;font-weight:250;padding-left:4vw}.n8{position:relative;color:#77716a}.n8 i{position:absolute;left:-.09em;top:.60em;width:.80em;height:.045em;border-radius:1em;background:#ea4a2e;transform-origin:0 50%;transform:rotate(-24deg)}.n11{color:#f3efe8}.work .wrong .up{grid-column:1/-1;font-size:clamp(19px,1.75vw,34px);color:#f3efe8;padding-top:1.2em;max-width:none}
+@media(prefers-reduced-motion:no-preference){.wrong.wait .n8{color:#f3efe8}.wrong.wait .n8 i{transform:rotate(-24deg) scaleX(0)}.wrong.wait .n11{opacity:0;transform:translateX(-.06em)}.wrong .n8{transition:color .5s .9s}.wrong .n8 i{transition:transform .5s cubic-bezier(.6,0,.2,1) .8s}.wrong .n11{transition:opacity .5s 1.5s,transform .7s cubic-bezier(.2,.8,.2,1) 1.5s}}
+@media(max-aspect-ratio:1/1){.work a.wrong{display:block}.wrong .wn{font-size:54vw;padding:.12em 22px 0 max(22px,7vw);gap:.2em}}
