@@ -8,4 +8,6 @@
 /* short phone: the table moves down, so the sentence stands free above it */
 @media(max-aspect-ratio:1/1) and (max-height:760px){.first canvas{transform:translateY(15%)}.still{background-position:50% calc(50% + 15svh)}}
 @media(min-aspect-ratio:1/1) and (max-height:500px){.first canvas,.first .still{transform:translateX(15%) scale(.7);-webkit-mask-image:linear-gradient(90deg,#0000 0,#000 22%);mask-image:linear-gradient(90deg,#0000 0,#000 22%)}.first .say{width:min(300px,44vw)}}
-@media(min-aspect-ratio:1/1) and (max-height:500px){.first.still,.still{background:linear-gradient(90deg,#060606 47%,#06060600 60%),#060606 url(/frame/about-desk.jpg) right -6vw top 62%/auto 76% no-repeat}}
+/* the same for the still picture, where the table is not drawn live */
+@media(min-aspect-ratio:1/1) and (max-height:500px){.first.still{background-size:72vw auto;background-position:100% 64px}}
+@media(min-aspect-ratio:1/1) and (max-height:500px){.first.still::after{background:linear-gradient(90deg,#060606 30vw,#06060600 50vw),linear-gradient(180deg,#06060600 calc(64px + 32vw),#060606 calc(64px + 37.5vw))}}

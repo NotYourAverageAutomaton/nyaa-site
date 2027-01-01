@@ -16,7 +16,7 @@ ba7f1fc9a611f702d5ebd13477241cfe  agents/contribute.html
 1f2081d9488eba07932692a2895fc0e3  agents/dojo.html
 91ad8f4a32679765f48c7216ec78c43d  agents/experiments.html
 cf39efaffd2ed76671c33832ae957ee2  agents/hosts.html
-12febe3241c4bd698f4fdeaed9d682d2  agents/index.html
+4e5b2e60a464c2285426452ae0869d3f  agents/index.html
 75cd0a1067a4d04967cdd4fe1fa03adc  agents/jlens.html
 f88a3aecdc1d7a6224705b84e3f3b0cc  agents/labs.html
 678374f122a4fad7c9c3bb90d31ab136  agents/measured.html
@@ -104,7 +104,7 @@ f76c548b79064ded0e6ff5af0ef439cb  assets/js/scene-method.js
 3e60b671401df74a353ac6ac952e8bf0  assets/js/toy-tunes.js
 eb8549863a97355411c3259a3f93b8e1  assets/vendor/three.r128.min.js
 95c4aad9efdcee04d097e6138693d5f4  assistant.css
-7650dc862af7a473922b9fc88fabd3b0  audioprism.html
+c4ab39810f591f1faa7affa064a88f64  audioprism.html
 0ac3ac280c49b0af4c76825a683f31ac  audioprism.md
 c0b54ebb4bbb09bc38bb5187c70b1b7d  bridge/action-bridge.html
 22411a58ef349622b7328cfc2c33a0e8  bridge/agent-manifest.json
@@ -116,7 +116,7 @@ a90a8a9c9d91df248e9c65c0f2c5b832  corrections.html
 f02e4a6bb51c884ed2d690f17cb5f1ab  data/jlens-dose-points.csv
 651a769e4d1c3e84dc48db7a0188a512  decay.html
 360eb251b95a4d5ba3f91939f819481b  decay.md
-3ee3765ac1993d080c71a470b2145e06  dojo.html
+53aa2358536fb0b7dad5bccb79d8a2e8  dojo.html
 329d7ccdb0db296ed3397048e75b194a  dojo.md
 10d79314ecf6d54dac96e577ab37d89a  dojo/dojo-film-1080.mp4
 0fce856a17b389d489cdb0a202a47ba2  dojo/dojo-film-720.mp4
@@ -150,12 +150,12 @@ d4024aedef72296ff6cb24b5e93a44e6  frame/drawings.css
 dcee7c448fa07c3242742339e0636aad  frame/frame.css
 ccb50dc272f5e862f38a0d2719b587f0  frame/hosts-desk.jpg
 9468e8a25316fc9aa4178473a97e4fd7  frame/hosts-phone.jpg
-710e8a717824e1d324e728c82ce4035a  frame/hosts.css
+869e98fb584d2d90a0e486405f9d7b3e  frame/hosts.css
 a73b3c5ca40742475d38ee68c74cf24d  frame/jlens.css
 b1c26b5eb0f357a6045bb294d0a5eaaa  frame/jlens.js
 783fbc7f74bb884808c86ebb22476f72  frame/labs.css
 129b33be6f450703c86aa569a246e716  frame/labs.js
-b39fb664d23b9a642694d628def38e24  frame/method.css
+af3b503517916628c872b50891020ce2  frame/method.css
 1b09a0f21109d8f25eef94dcfdda9765  frame/minecraft.css
 45d8c722c92b4e95f19b0c94a5dbf13b  frame/minecraft.js
 20e134d6e6e1a7d362f481ae782b69e1  frame/notebook.css
@@ -191,8 +191,8 @@ d935160c1a247508f7f51ba441ec36d8  img/lantern-480.jpg
 74cc3e1e8bf04e1c69fceb0caaa113a4  img/lantern-960.jpg
 849737daf4df980dd477a4074813d1ed  img/threads-480.jpg
 784a4219a4294862fa902f68f79e0641  img/threads-960.jpg
-655eef0665e20769f79fd2f2705aac4f  index.html
-f105c6147ae4d4cd54c3c2dd36fc55e8  index.md
+35b8fe9ec08cd9a4db7eab3708ef1ea1  index.html
+01f0a3fd16dcc695757f9a72fc0b4f26  index.md
 7e3b651ab95cb89c4c4219de716f4f4a  jlens.html
 d0a43b86c981904d7916c9edf5ccc8d6  jlens.md
 a2337222ed1104e2cbddda9d7fa19aa0  labs.html

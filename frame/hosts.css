@@ -5,3 +5,4 @@
 /* phone: each name under its robot */
 @media(max-aspect-ratio:1/1){.me,.me.q,.me.h{top:auto;bottom:max(9vh,40px);width:43vw;padding:38vh 0 0;font-size:min(7.4vw,40px);line-height:1.1}}
 @media(max-aspect-ratio:1/1){.first .name{right:22px;font-size:15px;line-height:1.35}}@media(max-width:380px){.first .name{top:78px;font-size:14px;line-height:1.3}}
+@media(min-aspect-ratio:1/1) and (max-height:500px){.first .name{top:74px;right:4.7vw;font-size:14px;line-height:1.3}}
