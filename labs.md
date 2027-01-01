@@ -2,17 +2,17 @@
 
 Early version.
 
-Things we built that you can play with. Each one shows a single idea. They run right here in your browser, and nothing you type leaves it.
+Things we built that you can play with.
+
+## Touch a sentence
+
+Change one word, and watch where an AI looks. /dojo.md
 
 ## NizBot Tunes
 
 Type a sentence and hear it as music. Some words set the mood. The rest is partly chance, so you can ask for another one. A small program in the page writes every note. No recordings. We tested it with 36 requests that a program can check. 28 came out as asked. AI programs wrote and judged them, not people. The code is ours, the sounds are everyone's. Every tune you make here is CC0: use it for anything, no credit needed. No promises that nobody else has one like it.
 
 /tunes/
-
-## Touch a sentence
-
-Change one word, and watch where an AI looks. /dojo.md
 
 ## Finished, and ready to use
 

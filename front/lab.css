@@ -71,3 +71,4 @@ footer{padding:0 4.7vw 5vh;font-size:clamp(16px,1.3vw,24px)}.ft{display:flex;fle
 /* the arrow on the first screen; arrive.js takes it away as the first experiment comes in */
 .down{position:absolute;z-index:1;left:50%;bottom:max(14px,env(safe-area-inset-bottom));width:48px;height:48px;margin-left:-24px;display:grid;place-items:center}.down svg{width:24px;fill:none;stroke:#f3efe8;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.down svg{animation:down 2.6s ease-in-out infinite}@keyframes down{50%{transform:translateY(5px)}}}
+@media(max-height:560px){.down{bottom:auto;top:calc(100svh - 52px)}}      /* a phone lying down: the first screen is taller than the phone there, the arrow stays in sight */

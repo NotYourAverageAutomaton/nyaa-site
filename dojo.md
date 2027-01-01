@@ -38,7 +38,7 @@ How we asked: we left a blank where "it" stands, and let the AI choose between t
 
 We tried 23 pairs like this. In eight, the AI looks at the right word and picks it too, both times. Those are the eight on the page, and the first eight below.
 
-How good is the AI? It picked right both times in 13 of the 23: 5 of our first ten, 8 of the thirteen we added later. A coin would get about 6. That's more than luck, but it still misses a lot.
+How good is the AI? The AI picked right both times in 13 of the 23: 5 of our first ten, 8 of the thirteen we added later. A coin would get about 6. That's more than luck, but it still misses a lot.
 
 We left out seven more before we tried them, because our readers hesitated over them. The AI got two of those.
 
