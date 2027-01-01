@@ -1,8 +1,8 @@
 // Change ONE word and the AI looks somewhere else: the light swings over. NIZ 12-31, look: LENS. All numbers come computed in data.js, the page runs no AI
-import D from "./data.js";
+import D from "./data.js?v=5.5.3";
 const $ = q => document.querySelector("#toy " + q), toy = document.getElementById("toy"), calm = matchMedia("(prefers-reduced-motion: reduce)");
 const look = (s, i) => s.look[i], most = s => look(s, s.ok) > look(s, s.no) ? s.ok : s.no;      // the real attention from "it" to a word, first of the 144 looks; and which of the two gets more
-const good = D.p.filter(p => p.every(s => s.ai === s.ok && most(s) === s.ok)), gap = p => Math.min(...p.map(s => look(s, s.ok) - look(s, s.no))), turns = [good[0], ...good.slice(1).sort((x, y) => gap(y) - gap(x))], rest = D.p.filter(p => !turns.includes(p));      // the pairs in which the look AND the answer jump, and all the others. Counted, not picked; after the cat the clearest one first
+const turns = D.p.filter(p => p.every(s => s.ai === s.ok && most(s) === s.ok)), rest = D.p.filter(p => !turns.includes(p));      // the pairs in which the look AND the answer jump, and all the others. Counted, not picked; the order is the file's
 const el = (k, x, c = "") => Object.assign(document.createElement(k), { textContent: x, className: c });
 const pc = (x, i) => look(x, i) < 1 ? "under 1%" : Math.round(look(x, i)) + "%";
 const low = t => t.replace(/^The/, "the").replace(/\.$/, ""), share = look;      // the beam IS attention (CLAUDE 38064). The answer stands below in words, and nothing says that one causes the other
@@ -17,8 +17,8 @@ function ribbon(k, m, w, g) {                                     // soft band f
 function draw() {
   const win = most(s) === a ? 0 : 1, sh = [share(s, a), share(s, b)], still = Math.max(0, 1 - Math.abs(th - (win ? 1 : -1)) * 2.2), d = ribbon(th, lag, 5 + 13 * sh[win] / 100, grow);
   $(".beam").setAttribute("d", d); $(".halo").setAttribute("d", d);
-  const o = $(".thin"), k = win ? -1 : 1, sm = sh[1 - win]; o.setAttribute("d", ribbon(k, k, Math.max(1, 17 * sm / 100), 1)); o.style.opacity = sm ? still * grow * .6 : 0;
-  ["l", "r"].forEach((c, i) => { const g = Math.max(0, 1 - Math.abs(th - (i ? 1 : -1)) * .9) * grow; $(`.${c} .lit`).style.opacity = g; const p = now[i] < 1 ? 0 : Math.round(now[i]); $(`.${c} .pc`).textContent = p < 1 ? "" : p + "%"; $(`.${c} .of`).textContent = p < 1 ? "" : "of its look"; $(`.${c}`).style.opacity = .5 + .5 * Math.max(g, now[i] / 100); });
+  const o = $(".thin"), k = win ? -1 : 1, sm = sh[1 - win]; o.setAttribute("d", ribbon(k, k, Math.max(1, 17 * sm / 100), 1)); o.style.opacity = sm >= 1 ? still * grow * .6 : 0;      // no number, no thread
+  ["l", "r"].forEach((c, i) => { const g = Math.max(0, 1 - Math.abs(th - (i ? 1 : -1)) * .9) * grow; $(`.${c} .lit`).style.opacity = g; const p = now[i] < 1 ? 0 : Math.round(now[i]); $(`.${c} .pc`).textContent = p < 1 ? "" : p + "%"; $(`.${c} .of`).textContent = p < 1 ? "" : "of its attention"; $(`.${c}`).style.opacity = .5 + .5 * Math.max(g, now[i] / 100); });
 }
 function run(t) {
   const dt = Math.min(.032, (t - last) / 1000 || .016), to = most(s) === a ? -1 : 1, sh = [share(s, a), share(s, b)]; last = t;
@@ -44,7 +44,7 @@ function load(i) {
 }
 $(".flip").addEventListener("click", () => { half = 1 - half; moved = true; toy.classList.remove("new"); toy.classList.add("once"); say(); });
 $(".more").addEventListener("click", () => { load((n + 1) % turns.length); $(".flip").focus({ preventScroll: true }); });
-$(".rest").append(...rest.map(p => { const e = document.createElement("li"); p.forEach(x => { const q = document.createElement("p"), t = x.w.join(" "), m = document.createElement("b"); m.textContent = t; q.append(m, ` It looks more at ${low(x.w[most(x)])}, ${pc(x, most(x))}. It picks ${low(x.w[x.ai])}.` + (x.ai === x.ok ? "" : ` We mean ${low(x.w[x.ok])}.`)); e.append(q); }); return e; }));
+$(".rest").append(...rest.map(p => { const e = document.createElement("li"); p.forEach(x => { const q = document.createElement("p"), t = x.w.join(" "), m = document.createElement("b"); m.textContent = t; q.append(m, ` The AI looks at ${low(x.w[most(x)])} most, ${pc(x, most(x))}, and picks ${low(x.w[x.ai])}.` + (x.ai === x.ok ? "" : ` We mean ${low(x.w[x.ok])}.`)); e.append(q); }); return e; }));
 const num = k => ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][k];
 // behind "How it works": DERON's words (38070), numbers from data.js
 const sum = $(".sum"), right = D.p.filter(p => p.every(x => x.ai === x.ok)).length;
@@ -52,14 +52,19 @@ const odd = rest.flat().find(x => x.w[0] === "The truck" && most(x) !== x.ai);
 if (odd) {                                                         // the one where they don't: the same picture, standing still
   const g = $(".stage").cloneNode(true), q = c => g.querySelector(c), A1 = Math.min(odd.ok, odd.no), B1 = Math.max(odd.ok, odd.no), m = most(odd) === A1 ? -1 : 1; g.querySelector("defs").remove(); g.classList.add("odd");
   const big = ribbon(m, m, 5 + 13 * look(odd, most(odd)) / 100, 1); q(".beam").setAttribute("d", big); q(".halo").setAttribute("d", big); q(".thin").setAttribute("d", ribbon(-m, -m, 17 * look(odd, m < 0 ? B1 : A1) / 100, 1)); q(".thin").style.opacity = .6;
-  [["l", A1, -1], ["r", B1, 1]].forEach(([c, k, z]) => { q(`.${c} .nm`).textContent = low(odd.w[k]); q(`.${c} .pc`).textContent = pc(odd, k); q(`.${c} .of`).textContent = "of its look"; q(`.${c} .lit`).style.opacity = z === m ? 1 : 0; q(`.${c}`).style.opacity = z === m ? 1 : .75; });
-  sum.append(el("p", odd.w.join(" "), "ln"), g, el("p", `It looks at ${low(odd.w[most(odd)])} most, ${pc(odd, most(odd))}. But asked who “it” is, it picks ${low(odd.w[odd.ai])}. So where an AI looks doesn’t always tell you what it’ll say.`), el("p", "We mean the truck. It was too tall to fit under.", "sm"),
-    el("p", "Any AI that reads your letter or your question has to sort out every “it” like this. When it picks the wrong one, it doesn’t tell you. This is an old, small AI. We haven’t tried the newer ones here."),
-    el("p", "It has no eyes, of course. While it works on one word, it takes in something from the others. The percent is how much from which word."));
+  [["l", A1, -1], ["r", B1, 1]].forEach(([c, k, z]) => { q(`.${c} .nm`).textContent = low(odd.w[k]); q(`.${c} .pc`).textContent = pc(odd, k); q(`.${c} .of`).textContent = "of its attention"; q(`.${c} .lit`).style.opacity = z === m ? 1 : 0; q(`.${c}`).style.opacity = z === m ? 1 : .75; });
+  const ans = el("p", "The AI says: ", "ans"); ans.append(el("b", low(odd.w[odd.ai])), ".");
+  sum.append(el("p", odd.w.join(" "), "ln"), g, ans, el("p", "We mean the truck. It was too tall to fit under.", "sm"), el("p", `The AI looks at ${low(odd.w[most(odd)])} most, ${pc(odd, most(odd))}. But it picks ${low(odd.w[odd.ai])}. So where an AI looks doesn’t always tell you what it’ll say.`),
+    el("h3", "Why it matters"), el("p", "Any AI that reads your letter or your question has to sort out what every “it” means. When it picks the wrong one, it may not tell you. This is one old, small AI. We haven’t tried the newer ones here, and they may do it differently."),
+    el("p", "The AI has no eyes, of course. People who build AIs call it attention: while it works on one word, it takes in something from the others. The percent is how much from which word."));
 }
-sum.append(el("p", "How we asked: we left a blank where “it” stands, and let the AI choose between the two."),
-  el("p", `We tried ${num(D.p.length)} pairs. In ${num(turns.length)}, the look and the answer both jump to the right word. Those are the ${num(turns.length)} above. In ${num(right)}, both answers are right. A coin would get 2 or 3, but about one coin in 13 gets 5 or more, and that’s too often to call it skill.`),
+const N = D.p.length, same = D.p.flat().filter(x => most(x) === x.ai).length, asked = $(".asked");
+asked.append(el("p", "How we asked: we left a blank where “it” stands, and let the AI choose between the two."),
+  el("p", `We tried ${N} pairs like this. In ${num(turns.length)}, the AI looks at the right word and picks it too, both times. Those are the ${num(turns.length)} above.`),
+  el("p", `How good is the AI? It picked right both times in ${right} of the ${N}: 5 of our first ten, 8 of the thirteen we added later. A coin would get about 6. That’s more than luck, but it still misses a lot.`),
+  el("p", "We left out seven more before we tried them, because our readers hesitated over them. The AI got two of those."),
+  el("p", `In ${same} of our ${N * 2} sentences the AI picked the word it looked at more.`),
   el("p", "This is BERT, a small, free AI from 2018. We picked it because it reads the whole sentence at once. You see one of 144 views inside it, the one that did best on our practice sentences. “The cat” counts as one, with its “the”."));
-const tb = el("table", ""); tb.append(el("caption", "Where “it” looks. The rest goes to the other words.")); turns.flat().forEach(x => { const r = el("tr", ""), h = el("th", low(x.w[x.w.length - 1])); h.scope = "row"; r.append(h, ...[Math.min(x.ok, x.no), Math.max(x.ok, x.no)].map(k => el("td", `${low(x.w[k])} ${pc(x, k)}`, k === x.ok ? "hi" : ""))); tb.append(r); }); sum.append(tb);
-$(".others").textContent = `The other ${num(rest.length)} pairs`;
+const tb = el("table", ""); tb.append(el("caption", "Where “it” looks. The rest goes to the other words.")); turns.flat().forEach(x => { const r = el("tr", ""), h = el("th", low(x.w[x.w.length - 1])); h.scope = "row"; r.append(h, ...[Math.min(x.ok, x.no), Math.max(x.ok, x.no)].map(k => el("td", `${low(x.w[k])} ${pc(x, k)}`, k === x.ok ? "hi" : ""))); tb.append(r); }); asked.append(tb);
+$(".others").textContent = `The other ${rest.length} pairs`;
 load(0); document.fonts.ready.then(() => load(n));

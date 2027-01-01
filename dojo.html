@@ -64,7 +64,7 @@ summary{cursor:pointer;min-height:44px;line-height:44px;color:var(--ink)}details
 #film .play{display:grid;grid-template-columns:auto auto;justify-content:start;align-content:end;justify-items:start;gap:0 .8em;padding:0 0 4% 4.5%;text-align:left;line-height:1.3}
 #film .play[hidden]{display:none}
 #film .play span{grid-row:1/3;align-self:center;margin:0}#film .play small{align-self:start}
-</style><link rel="stylesheet" href="/dojo/toy.css">
+</style><link rel="stylesheet" href="/dojo/toy.css?v=5.5.3">
 </head>
 <body>
 <nav class="top" aria-label="Site"><a href="/">NYAA</a><a href="/labs.html">Labs</a></nav>
@@ -79,11 +79,12 @@ summary{cursor:pointer;min-height:44px;line-height:44px;color:var(--ink)}details
 <g class="l"><circle cx="72" cy="104" r="29" fill="url(#dk)"/><g class="lit"><circle cx="72" cy="104" r="34" fill="#f6b956" opacity=".5" filter="url(#bl)"/><circle cx="72" cy="104" r="29" fill="url(#lt)"/></g><ellipse cx="72" cy="87" rx="11" ry="3" fill="#fff" opacity=".42" filter="url(#sm)"/><text class="pc" x="72" y="16"></text><text class="of" x="72" y="36"></text><text class="nm" x="72" y="64"></text></g>
 <g class="r"><circle cx="288" cy="104" r="29" fill="url(#dk)"/><g class="lit"><circle cx="288" cy="104" r="34" fill="#f6b956" opacity=".5" filter="url(#bl)"/><circle cx="288" cy="104" r="29" fill="url(#lt)"/></g><ellipse cx="288" cy="87" rx="11" ry="3" fill="#fff" opacity=".42" filter="url(#sm)"/><text class="pc" x="288" y="16"></text><text class="of" x="288" y="36"></text><text class="nm" x="288" y="64"></text></g>
 <circle cx="180" cy="206" r="29" fill="url(#lt)"/><ellipse cx="180" cy="189" rx="11" ry="3" fill="#fff" opacity=".42" filter="url(#sm)"/><text x="180" y="258">it</text></svg>
+<p class="others0">The rest goes to the other words.</p>
 <p class="tap"></p>
 <button type="button" class="more">Another sentence</button>
 <p class="easy">Easy for you. But nobody gave the AI a rule for this. It picked it up from reading.</p>
-<details class="true"><summary>It doesn’t always get it right. <u>See one it gets wrong</u></summary><div class="sum"></div><details><summary><u class="others"></u></summary><ul class="rest"></ul></details></details>
-<noscript><style>#toy .stage,#toy .more,#toy .true,#toy .easy{display:none}</style><p>With “thirsty”, the AI looks at the cat. With “fresh”, it looks at the milk. To change the word yourself, this page needs JavaScript.</p></noscript>
+<details class="true"><summary>It doesn’t always get it right. <u>See one it gets wrong</u></summary><div class="sum"></div><details><summary><u>How we asked, and how good it is</u></summary><div class="asked"></div><details><summary><u class="others"></u></summary><ul class="rest"></ul></details></details></details>
+<noscript><style>#toy .stage,#toy .more,#toy .true,#toy .easy,#toy .others0{display:none}</style><p>With “thirsty”, the AI looks at the cat. With “fresh”, it looks at the milk. To change the word yourself, this page needs JavaScript.</p></noscript>
 </section>
 <section class="about">
 <h2>The film shows our VR dojo.</h2>
@@ -99,6 +100,6 @@ b.hidden = false; v.controls = false;
 b.addEventListener("click", () => { b.hidden = true; v.controls = true; v.focus({ preventScroll: true }); v.play(); });
 v.addEventListener("ended", () => { b.hidden = false; v.controls = false; });
 </script>
-<script type="module" src="/dojo/toy.js"></script>
+<script type="module" src="/dojo/toy.js?v=5.5.3"></script>
 </body>
 </html>
