@@ -1,8 +1,8 @@
 # Touch a sentence
 
-An AI reads this sentence: "The cat drank the milk because it was thirsty." At the word "it", the AI looks at the cat. Change one word, "thirsty" to "fresh", and the AI looks at the milk. Easy for you. But nobody gave the AI a rule for this. It picked it up from reading. On the page you tap the word and watch the light swing over, in eight sentences.
+An AI reads this sentence: "The cat drank the milk because it was thirsty." At the word "it", one part of the AI looks at the cat. Change one word, "thirsty" to "fresh", and that part looks at the milk. Easy for you. But nobody gave the AI a rule for this. It picked it up from reading. On the page you tap the word and watch the light swing over, in eight sentences.
 
-It doesn't always get it right. In "The truck hit the bridge because it was tall." the AI looks at the truck most, 57%. But it picks the bridge. We mean the truck. It was too tall to fit under. So where an AI looks doesn't always tell you what it'll say.
+It doesn't always get it right. In "The truck hit the bridge because it was tall." that part looks at the truck most, 57%. But the AI picks the bridge. We mean the truck. It was too tall to fit under. So where one part looks doesn't always tell you what the AI will say.
 
 Why it matters: any AI that reads your letter or your question has to sort out what every "it" means. When it picks the wrong one, it may not tell you. This is one old, small AI. We haven't tried the newer ones here, and they may do it differently.
 
@@ -44,7 +44,7 @@ We left out seven more before we tried them, because our readers hesitated over 
 
 In 35 of our 46 sentences the AI picked the word it looked at more.
 
-This is BERT, a small, free AI from 2018. We picked it because it reads the whole sentence at once. The numbers come from one of 144 views inside it, the one that did best on our practice sentences. "The cat" counts as one, with its "the".
+This is BERT, a small, free AI from 2018. We picked it because it reads the whole sentence at once. We show one part of 144, the one that did best on our practice sentences. The numbers come from there. "The cat" counts as one, with its "the".
 
 ## This is our VR dojo.
 

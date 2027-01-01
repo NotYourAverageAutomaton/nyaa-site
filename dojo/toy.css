@@ -44,3 +44,5 @@
 #toy .others0{margin:0;text-align:center;font-size:15px;line-height:1.3;color:#a39d95;visibility:hidden}#toy.once .others0{visibility:visible}#toy .ans{text-align:center;font-size:1.25em;color:var(--ink);margin:.2em 0 1em}#toy .ans b{font-weight:400;color:var(--hot)}#toy .asked p{margin:0 0 .8em}
 @media(max-width:760px) and (max-aspect-ratio:1/1){#toy h2{min-height:3.75em}}
 #toy .rest0{text-align:center;font-size:15px;line-height:1.3;color:#a39d95;margin:0 0 .5em}
+/* the narrowest phones: the first line needs three rows, the one after the tap two; the place for three is kept (PLUMB 38340) */
+@media(max-width:359px){#toy .says{min-height:4.05em}}

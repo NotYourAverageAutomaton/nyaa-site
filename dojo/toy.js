@@ -32,7 +32,7 @@ function say() {
   s = turns[n][half]; $(".flip b").textContent = s.w[s.w.length - 1].replace(".", ""); $(".flip").classList.toggle("b", !!half);
   $(".flip").setAttribute("aria-label", `${low(s.w[s.w.length - 1])}. Change it to ${low(turns[n][1 - half].w[s.w.length - 1])}`);
   $("h2").querySelectorAll("[data-i]").forEach(e => e.classList.toggle("on", +e.dataset.i === most(s)));
-  $(".says").replaceChildren(moved ? "One word changed. Now the AI looks at " : "An AI reads this sentence. At the word “it”, the AI looks at ", el("b", low(s.w[most(s)])), ".");      // DERON 38112: one line, it changes with the tap
+  $(".says").replaceChildren(moved ? "One word changed. Now that part looks at " : "An AI reads this sentence. At the word “it”, one part of the AI looks at ", el("b", low(s.w[most(s)])), ".");      // DERON 38112: one line, it changes with the tap
   $(".tap").textContent = `Tap “${low(s.w[s.w.length - 1])}”.`; go();
 }
 function load(i) {
@@ -53,8 +53,8 @@ if (odd) {                                                         // the one wh
   const g = $(".stage").cloneNode(true), q = c => g.querySelector(c), A1 = Math.min(odd.ok, odd.no), B1 = Math.max(odd.ok, odd.no), m = most(odd) === A1 ? -1 : 1; g.querySelector("defs").remove(); g.classList.add("odd");
   const big = ribbon(m, m, 5 + 13 * look(odd, most(odd)) / 100, 1); q(".beam").setAttribute("d", big); q(".halo").setAttribute("d", big); q(".thin").setAttribute("d", ribbon(-m, -m, 17 * look(odd, m < 0 ? B1 : A1) / 100, 1)); q(".thin").style.opacity = .6;
   [["l", A1, -1], ["r", B1, 1]].forEach(([c, k, z]) => { q(`.${c} .nm`).textContent = low(odd.w[k]); q(`.${c} .pc`).textContent = pc(odd, k); q(`.${c} .of`).textContent = "of its attention"; q(`.${c} .lit`).style.opacity = z === m ? 1 : 0; q(`.${c}`).style.opacity = z === m ? 1 : .75; });
-  const ans = el("p", `The AI looks at ${low(odd.w[most(odd)])}. But it says: `, "ans"); ans.append(el("b", low(odd.w[odd.ai])), ".");
-  sum.append(el("p", odd.w.join(" "), "ln"), g, el("p", "The rest goes to the other words.", "rest0"), ans, el("p", "We mean the truck. It was too tall to fit under.", "sm"), el("p", "So where an AI looks doesn’t always tell you what it’ll say."),
+  const ans = el("p", `That part looks at ${low(odd.w[most(odd)])}. But the AI says: `, "ans"); ans.append(el("b", low(odd.w[odd.ai])), ".");
+  sum.append(el("p", odd.w.join(" "), "ln"), g, el("p", "The rest goes to the other words.", "rest0"), ans, el("p", "We mean the truck. It was too tall to fit under.", "sm"), el("p", "So where one part looks doesn’t always tell you what the AI will say."),
     el("h3", "Why it matters"), el("p", "Any AI that reads your letter or your question has to sort out what every “it” means. When it picks the wrong one, it may not tell you. This is one old, small AI. We haven’t tried the newer ones here, and they may do it differently."),
     el("p", "The AI has no eyes, of course. People who build AIs call it attention: while it works on one word, it takes in something from the others. The percent is how much from which word."));
 }
@@ -64,7 +64,7 @@ asked.append(el("p", "How we asked: we left a blank where “it” stands, and l
   el("p", `How good is the AI? The AI picked right both times in ${right} of the ${N}: 5 of our first ten, 8 of the thirteen we added later. A coin would get about 6. That’s more than luck, but it still misses a lot.`),
   el("p", "We left out seven more before we tried them, because our readers hesitated over them. The AI got two of those."),
   el("p", `In ${same} of our ${N * 2} sentences the AI picked the word it looked at more.`),
-  el("p", "This is BERT, a small, free AI from 2018. We picked it because it reads the whole sentence at once. You see one of 144 views inside it, the one that did best on our practice sentences. “The cat” counts as one, with its “the”."));
+  el("p", "This is BERT, a small, free AI from 2018. We picked it because it reads the whole sentence at once. We show one part of 144, the one that did best on our practice sentences. “The cat” counts as one, with its “the”."));
 const tb = el("table", ""); tb.append(el("caption", "Where the AI looks at the word “it”.")); turns.flat().forEach(x => { const r = el("tr", ""), h = el("th", low(x.w[x.w.length - 1])); h.scope = "row"; r.append(h, ...[Math.min(x.ok, x.no), Math.max(x.ok, x.no)].map(k => el("td", `${low(x.w[k])} ${pc(x, k)}`, k === x.ok ? "hi" : ""))); tb.append(r); }); asked.append(tb);
 $(".others").textContent = `The other ${rest.length} pairs`;
 load(0); document.fonts.ready.then(() => load(n));
