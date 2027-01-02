@@ -35,7 +35,7 @@ e-1 b-2 t2: abomination, alone in the dark, asylum ward, banshee, been in my hou
 e-1 b-2 t3 u1: creature, cult, curse, demon, demonic, dread, evil, horror, killer, menace, murder, nightmare, occult, ominous, possessed, ritual, scary, sinister, terror, witch
 e-1 b-2: aching, ashamed, awful, awkward silence, banished, barbed wire, barren, betray, black ice, bleak, bog, broken promise, brown leaves, bullied, bully, burned, burnt, burnt-out, captive, chill in the air, chilly, closed down, closing, closing time, cold coffee, cold dinner, cold water, cracked, crumbled, crumbles, crumbling, dark clouds, dark sky, dark water, dead leaves, decaying, defeat, deserted town, deserted village, disappointed, disappointing, disappointment, dreadful, dreary, drought year, dry land, dust bowl, embarrassed, embarrassment, empty beach, empty mall, empty swing, exile, fading away, fail, failure, failure again, famine, february, fen, fever, feverish, flu, flunk, fog, fogbank, freezing, frost, frostbite, ghost town, gloomy, gray, grey, gust, horrible, hunger, icy, january, last call, last customer, last shift, last song, letdown, lonely child, lose, lost, marshes, midnight, misfortune, moonless, moonlight, mud, nausea, no stars, no wind, no-man's-land, november fog, outcast, poverty, prisoner, raincloud, rainfall, regrets, rotten, rotting, scorched, shame, shameful, shut down, sigh of, smog, sore, starve, storm is over, swing set empty, terrible, thaw, toothache, trench, unlucky, vomit, weary legs, wet socks, wet street, winter, wither, worst, wretched
 e-1 b-3 l-2 D=none: game over, wrong answer, you died
-e-1 b1 l-1: good morning, good night, goodnight, thank you
+e-1 b1 l-1: good morning, thank you
 e-1 b1 l1: space, train, travel
 e-1 b1 l2: all morning, aquarium video, crossing the desert, crossing the ocean, cruise control, email, essay, gaming session, late shift, lazy day, long flight, long ride, long trip, long walk, night shift, paperwork, patrol, rainy afternoon, reading for, screensaver, spreadsheet, taxes, thesis, typing, waiting room music, white noise
 e-1 b1 u1: alien planet, ancient, ancient temple, archaeologist, archaeology, artefact, artifact, asteroid belt, atlantis, awe, black hole, breathtaking, canyon, centaur, cliff, comet, constellation, cosmic, cosmos, dig site, digging, discover, distant planet, dryad, eclipse, elf, elves, enchant, enchantment, explorer, fairies, first contact, flying carpet, fossil, galactic, galaxy, gateway, genie, gravity, hieroglyphs, horizon, infinite sky, intergalactic, interstellar, jungle, landscape, lost city, lost temple, lunar, mage, magic, magic carpet, magic garden, magical, magnificent, majesty, marvel, marvellous, marvelous, moon base, moon surface, moonwalk, mountain, nebula, nymph, observatory, orbiting, pegasus, phoenix, pixie, planet, planetarium, portal opens, potion, rainforest, relic, safari, satellites, savanna, sky, solar system, sorcerer, sorceress, space station, space theme, space travel, spacecraft, spaceship, spacewalk, spell, spellbound, sprite, stardust, starship, stellar, strange planet, sublime, supernova afterglow, telescope, uncharted, unexplored, universe, unknown land, vast, vastness, wand, waterfall, weightlessness, wishes, wishing well, wizard, wonder, wondrous, wormhole, zero gravity, zero-g
@@ -55,7 +55,7 @@ e-2 b-3 u1: die, died, dying, last breath, passed away
 e-2 b-3: abandoned dog, agony, alone, anguish, bereaved, broken-hearted, brokenhearted, burial, buried, bury, cancer, casualties, chemo, condolences, cried, cries, cry, crying alone, deathbed, deathly, depressed, depression, despair, died last, elegy, eulogy, fallen soldier, farewell, funeral, goodbye, grave, gravestone, grief, grieve, headstone, hearse, heartbreak, heartbroken, helpless, hopeless, hopelessness, hospice, hurts, illness, in memory of, intensive care, lament, loneliness, lonely, loss, lost child, lost dog, lost puppy, melancholic, melancholy, memorial, miserable, misery, mourn, obituary, passed, passing, regret, remembrance, requiem, sad, sadness, sob, sorrow, sorry, stillborn, teardrop, tears, tombstone, tragedy, tragic, unhappy, upset, veteran, wake for, war memorial, weep, widow
 e-2 b1 l1: daydreaming, dream, drift, float
 e-2 b1 l2: astronaut, deep space, hyperspace cruise, orbit, outer space, spaceship drifting, void, weightless
-e-2 b1: abbey, acoustic ballad, adagio, advent, airy, altar, ambient, ambient pad, ballet, baptism, bed, bless, bossa nova at night, breath, breathe, buddha, buddhism, buddhist, calm, calm sea, candlelit church, cathedral, cathedral choir, celesta, cello, cello solo, cherub, chill, chill-out, chillhop, chillout, chillwave, choirboy, christening, church bells, church service, cloud, clouds pass, comet watching, communion, confession, convent, cool jazz, cosy, cozy, crackling, daybreak, delicate, divine, diwali, don't wake, dreamy, drowsy, eid, evensong, eventide, first light, forgive, forgiveness, fragile, fresh snow, friar, gentle, gentle piano, gentle rain, golden hour, gong, gospel reading, gregorian, hanukkah, harp music, harpist, heavenly, holy, holy night, hum, hush, hymn, hypnotic, icicle, imam, incense, innocent, kindergarten nap, lakeside, lantern, late-night jazz, lazily, lazy, lie down, light snow, lily pad, lo-fi beats, lofi beats, lofi hip hop, lone piano, lounge, lying, mantra, mass, mellow, menorah, milky way, moonlit, moonrise, morning dew, morning light, morning mist, mosque, music box, nativity, new age, night sky, nightfall, nocturne, nun, old photo, old photo album, pad, pajamas, passing clouds, passover, pastor, peace, peaceful, piano, piano piece, pilgrim, pillow, pray, prayer beads, prelude, priest, pyjamas, quiet, quiet piano, rabbi, raft, rain stops, ramadan, reeds, relax, rest, restful, ritual bath, riverbank, riverside, rowboat, sacred, sanctuary, serene, serenity, sermon, service in, shallow, shrine, silence, silent, silent night, singing bowl, sleepy, sloth, slow morning, slow piano, smooth jazz, snowy, snowy field, soft, soft jazz, soft piano, soft wind, solemn vow, solo piano, sonata, soothing, soul searching, spirit, spiritual, spring rain, stained glass, starlight, starlit, still, stillness, streamside, string quartet, summer rain, sunday mass, temple, theremin soft, tide pool, tranquil, tuck in, unwind, vicar, watching snow, watching stars, watching the, watching waves, waterside, winter wonderland
+e-2 b1: abbey, acoustic ballad, adagio, advent, airy, altar, ambient, ambient pad, ballet, baptism, bed, bless, bossa nova at night, breath, breathe, buddha, buddhism, buddhist, calm, calm sea, candlelit church, cathedral, cathedral choir, celesta, cello, cello solo, cherub, chill, chill-out, chillhop, chillout, chillwave, choirboy, christening, church bells, church service, cloud, clouds pass, comet watching, communion, confession, convent, cool jazz, cosy, cozy, crackling, daybreak, delicate, divine, diwali, don't wake, dreamy, drowsy, eid, evensong, eventide, first light, forgive, forgiveness, fragile, fresh snow, friar, gentle, gentle piano, gentle rain, golden hour, gong, gospel reading, gregorian, hanukkah, harp music, harpist, heavenly, holy, holy night, hum, hush, hymn, hypnotic, icicle, imam, incense, innocent, kindergarten nap, lakeside, lantern, late-night jazz, lazily, lazy, lie down, light snow, lily pad, lo-fi beats, lofi beats, lofi hip hop, lone piano, lounge, lying, mantra, mass, mellow, menorah, milky way, moonlit, moonrise, morning dew, morning light, morning mist, mosque, music box, nativity, new age, night sky, nightfall, nocturne, nun, old photo, old photo album, pad, pajamas, passing clouds, passover, pastor, peace, peaceful, piano, piano piece, pilgrim, pillow, pray, prayer beads, prelude, priest, pyjamas, quiet, quiet piano, rabbi, raft, rain stops, ramadan, reeds, relax, rest, restful, ritual bath, riverbank, riverside, rowboat, sacred, sanctuary, serene, serenity, sermon, service in, shallow, shrine, silence, silent, silent night, singing bowl, sleepy, goodnight, good night, bedtime, sloth, slow morning, slow piano, smooth jazz, snowy, snowy field, soft, soft jazz, soft piano, soft wind, solemn vow, solo piano, sonata, soothing, soul searching, spirit, spiritual, spring rain, stained glass, starlight, starlit, still, stillness, streamside, string quartet, summer rain, sunday mass, temple, theremin soft, tide pool, tranquil, tuck in, unwind, vicar, watching snow, watching stars, watching the, watching waves, waterside, winter wonderland
 e-2 b2 M=major: anniversary, bride, first dance, kiss, love, proposal, romance, romantic, sweetheart, tender, valentine, wedding
 e-2 b2 t-1: comfort, comfortable, home again, reunion, reunited, safe, safety, save point, save room, warm, warmth
 e-2 b2: armchair, aurora, baby, bath, bathtub, bedtime story for, blanket, bonsai, book, brushing her hair, brushing my hair, bubble baths, cabin, came home, campfire, bonfire, candle, candlelight, caress, cat, chapel, christmas eve, christmas night, church, cocoa, come home, coming home, cot, cottage, couch, crackling fire, cradle, crib, cuddle, cup of coffee, cup of tea, dawn, dreamland, dreamy clouds, duvet, embers, finally home, firefly, fireplace, fireside, going home, grandma, grandmother, hammock, hearth, holding her, holding his, holding my, home at last, home for christmas, home sweet home, hot bath, hot chocolate, hot tea, hug, kitten, koi, lagoon, lake, library, lily, meadow, mom sings, monastery, mother and child, mother sings, mum brushing, mum sings, newborn, newborn baby, night light, nightlight, northern lights, nursery, nursery rhyme, ocean, pillows, pond, porch, pram, quiet evening, quiet library, quiet night, quiet place, quilt, reading, rocking, rocking chair, rocking the baby, safe place, sandman, sleeping baby, sleeping cat, sleeping child, slippers, snow, snowfall, snowflake, sofa, star, stargazing, stroller, sunrise, sunset, tea, teddy at night, tucked in, twilight, warm bath, warm bed, warm blanket, warm fire, warm hug, warm kitchen, waves, zen
@@ -273,7 +273,7 @@ function voice(key,c,lo,prev,n,rich){let pcs=[...new Set((rich?c.full:c.q).map(v
  return best||base}
 const WORLDW={
  felt:"piano goodbye farewell letter grandma grandmother grandpa grandfather mother father memory memories remember snow snowy winter train home alone lonely miss missing old photo wedding love window empty funeral rest quiet diary autumn leaves tender heart lullaby candle",
- drift:"space stars star ocean sea underwater deep fog dream dreams dreaming sleep sleeping sleepy meditation clouds cloud float floating night moon moonlight whale aurora desert ice glacier planet galaxy breathe calm lake mist peace peaceful spa yoga universe satellite",
+ drift:"space stars star ocean sea underwater deep fog dream dreams dreaming sleep sleeping sleepy goodnight bedtime meditation clouds cloud float floating night moon moonlight whale aurora desert ice glacier planet galaxy breathe calm lake mist peace peaceful spa yoga universe satellite",
  chip:"game games pixel pixels arcade 8-bit 8bit retro robot robots level boss coin hero menu hamster guinea pig wheel funny silly jump jumping computer toy toys console dinosaur t-rex slime puzzle platformer mouse cartoon alien aliens bug ninja",
  growl:"bass dubstep monster monsters drop rave wobble heavy metal machine machines fight fighting angry rage explosion explode explodes bomb zombie zombies beast war punch gym workout destroy destruction laser lasers mech tank growl",
  pluck:"kids child children beach picnic garden summer spring sunny sun morning breakfast bird birds farm village island guitar walk walking bee bees flower flowers puppy kitten cat dog forest kitchen baking cookies campfire bonfire fireflies river market holiday butterfly grandpa's kalimba music-box rabbit",
@@ -320,11 +320,11 @@ function plan(wish,seed){
  secs.push({k:"out",n:outro,I:d<0?.4:.5});
  let b0=0;for(const x of secs){x.at=b0;b0+=x.n}
  const key=r.i(-5,6);
- const amb=Object.keys(SSET).filter(k=>[...SSET[k]].some(w=>toks.has(w))).slice(0,2);
+ const amb=[]&&Object.keys({}).filter(k=>[...SSET[k]].some(w=>toks.has(w))).slice(0,2);
  const lift=n>=8&&d<0&&shape!="even"&&mode=="major"&&r.c(.4)?2:0;
- return{wish,seed,s,world,tempo,mode,drop,shape,length,bpm,M,bs,secs,bars:b0,T:b0*bs+2.2,key,amb,lift,lead:[],dropAt:d>0?secs.find(x=>x.drop).at*bs:null,tense:sc.t,e:sc.e,r}}
+ return{wish,seed,s,world,tempo,mode,drop,shape,length,bpm,M,bs,secs,bars:b0,T:b0*bs+2.2,key,amb,lift,lead:[],band:r.p(BANDOF[world]),dropAt:d>0?secs.find(x=>x.drop).at*bs:null,tense:sc.t,e:sc.e,r}}
 // ---- turn the plan into notes
-function compose(pl){
+function compose0(pl){
  const{r,M,world:w,tempo,secs,bs}=pl,mode=pl.mode=="minor"?"min":"maj",u=bs/M,ev=[],K=48+pl.key;
  const pool=PROG[mode],dark=pl.tense>=1.5||(mode=="maj"&&["felt","drift"].includes(w)&&r.c(.35));
  const A=r.p(dark?pool.dark:r.c(.15)?pool.dor:pool.A).split("|").map(P),B=r.p(pool.B).split("|").map(P);
@@ -341,7 +341,7 @@ function compose(pl){
  const at=(bar,x)=>{let o=0;if(sw8){if(mod(Math.floor(x),4)==2)o=swing*2}else if(Math.floor(x)%2==1)o=swing;return bar*bs+(x+o)*u};
  const add=(i,bar,x,d,p,v,o={})=>ev.push({i,t:Math.max(0,at(bar,x)+(o.tight?0:(r()-.5)*2*loose)),d:d*u,p,v:Math.max(.05,Math.min(1,v*(1+(r()-.5)*.12))),...o});
  const lay={r,M,K,add,u,bs,pl,mode,tempo};
- const st=STYLE[w](lay,r);let prev=null,lastTune=null;
+ const st=STYLE.real(lay,r);pl.mel={a:tA.a,b:tA.b,c:tB.a};let prev=null,lastTune=null;
  secs.forEach((s,si)=>{
   const nx=secs[si+1],k=s.k[0],close=s.k.endsWith("'"),lift=pl.lift&&si>=secs.length-3?pl.lift:0;
   let ch=k=="B"?(close?Bc:Bo):k=="i"?[Ao[0],Ao[s.n>2?1:3],Ao[2],Ao[3]].slice(0,s.n):k=="U"?(s.n==2?[Ao[2],Ao[3]]:mode=="min"?C(["VI","iv","V","V"]):C(["vi","IV","V","V"])):k=="o"?[Ac[3],Ac[3]].slice(0,s.n):close?Ac:Ao;
@@ -367,11 +367,11 @@ function compose(pl){
    if(st.answer&&s.I>=.6&&(k=="A"||k=="B")){const m=(k=="B"?tB:tA).m;for(const b of[1,3]){const inBar=tune.filter(n=>n.b==b),end=inBar.length?Math.max(...inBar.map(n=>n.t+n.d))-b*M:0;if(M-end>=4){let x=end;const c=ch[b];m.x.slice(0,3).forEach(([t,d],j)=>{const dd=Math.min(d,4);if(x+dd<=M){const g=snap((inBar.at(-1)?.g??4)+m.ox[j]+(j?0:0),mode,c);st.answer({s,bar:s.at+b,x,d:dd,p:K+lift+(tune[0].oc||0)+deg2(g,scaleFor(mode,c)),v:.45,I:s.I});x+=dd}})}}}
   }});
  if(pl.dropAt!=null){const d=pl.dropAt,U=secs.find(x=>x.k=="U"),br=Math.min(bs/2,Math.max(.45,bs/M*4));pl.breath=[d-br,d];
-  ev.push({i:"riser",t:U.at*bs,d:d-br-U.at*bs,p:60,v:.8},{i:"boom",t:d,d:3,p:30,v:1},{i:"crash",t:d,d:3,p:60,v:.8})}
+  }
  // hands slow down a little on the way into the last chord
- if(["felt","lofi","pluck"].includes(w)&&pl.dropAt==null){const t1=(secs.at(-1).at-1)*bs;for(const e of ev)if(e.t>t1){const x=e.t-t1;e.t+=.1/bs*x*x}}
+ if(pl.dropAt==null){const t1=(secs.at(-1).at-1)*bs;for(const e of ev)if(e.t>t1){const x=e.t-t1;e.t+=.1/bs*x*x}}
  // the last note rings as long as its world lets it, then one second of silence
- let hit=0;for(const e of ev)if(e.t>hit)hit=e.t;pl.T=hit+({felt:4.6,drift:5,lofi:3.4,pluck:2.6,chip:1.3,neon:2.6,growl:2.6,epic:3.6}[w])*(pl.length=="short"?.75:1)+1;
+ let hit=0;for(const e of ev)if(e.t>hit)hit=e.t;pl.T=hit+({felt:4.6,drift:5,lofi:3.4,real:3.4,pluck:2.6,chip:1.3,neon:2.6,growl:2.6,epic:3.6}.real)*(pl.length=="short"?.75:1)+1;
  return{ev,plan:pl}}
 
 // styles.js: who plays what in each sound world
@@ -603,7 +603,8 @@ function*stream(piece){
  const duck=F(Math.ceil(n/64)+3).fill(1);if(["neon","growl"].includes(pl.world))for(const e of ev)if(e.i=="kick"){const s=Math.floor(e.t*SR/64),g=pl.world=="neon"?.62:.5;for(let i=0;i<220;i++){const x=1-g*e.v*Math.min(1,i/4)*Math.exp(-Math.max(0,i-4)/75);if(s+i<duck.length)duck[s+i]=Math.min(duck[s+i],x)}}
  ev.sort((a,b)=>a.t-b.t);let rr=0,ei=0;const[dL,dR,sL,sR]=ring;
  const play=e=>{const m=MIX[e.i];let b,loop=0,rate=1,a=0,rel=.09,hold=e.d;
-  if(DR[e.i]){b=once("dr"+e.i+(rr=(rr+1)%3),()=>tail(norm(DR[e.i]()),200));hold=9;rate=1+(e.v-.6)*.04;if(e.i=="tom"||e.i=="taiko"&&pl.world=="epic")rate*=Math.pow(2,mod(pl.key,5)/24)}
+  if(RV[e.i]){b=realNote(e);rel=RV[e.i][3]||.09;hold=RV[e.i][1]?e.d:9}
+  else if(DR[e.i]){b=once("dr"+e.i+(rr=(rr+1)%3),()=>tail(norm(DR[e.i]()),200));hold=9;rate=1+(e.v-.6)*.04;if(e.i=="tom"||e.i=="taiko"&&pl.world=="epic")rate*=Math.pow(2,mod(pl.key,5)/24)}
   else if(TV[e.i]){b=tun(e.i)(e.p,e.v,e.d,e);rel=/piano|ep/.test(e.i)?.22:e.i=="ubass"?.06:.5}
   else if(SUST.has(e.i)){const q=Math.round(e.p/3)*3;b=padLoop(e.i,q);rate=Math.pow(2,(e.p-q)/12);loop=1;a=e.a||.1;rel=e.i=="hum"?.35:.7}
   else if(e.i=="growl"){b=once("g"+e.p+"|"+e.m+"|"+e.d.toFixed(3),()=>growl(e.p,e.d,e.m,beat,pl.mode=="minor"));hold=9}
@@ -616,7 +617,7 @@ function*stream(piece){
     let g=g1;if(i<A)g*=i/A;if(i>H){const z=1-(i-H)/R;g*=z>0?z*z:0}if(du){const z=(s+i)>>6,d=duck[z];g*=d+(duck[z+1]-d)*((s+i)&63)/64}const l=xl*g*gl,r=xr*g*gr,w=(s+i)&RM;dL[w]+=l;dR[w]+=r;sL[w]+=l*snd;sR[w]+=r*snd}};
   put(e.t,1,pan);if(m[3]&&!e.orn)for(let j=1;j<=3;j++){const g=Math.pow(m[3],j)*1.1;if(g>.03&&e.t+j*echoT<pl.T-1)put(e.t+j*echoT,g,(j%2?.75:-.75)*(pan<0?-1:1))}};
  const amb=pl.amb.filter(a=>a!="train").map(a=>ambience(a,rng(a+pl.seed))),drop=(c,i,v)=>{if(i<n)ring[c][i&RM]+=v},train=pl.amb.includes("train");let chug=0;const chugs=[.02,.009,0,0],cb=train&&norm(svf(nz(.12,.03),900,.8,"b"),1);
- const[sec,wet,fc]=ROOM[pl.world],T=TONE[pl.world],rm=makeRoom(sec,fc),eq=[0,1].map(()=>[biquad("hp",30),biquad("ls",110,T[0]),biquad("pk",T[1],T[2],.8),biquad("hs",5000,T[3])]),br=pl.breath&&pl.breath.map(x=>Math.round(x*SR)-120);
+ const[sec,wet,fc]=ROOM.real,T=TONE.real,rm=makeRoom(sec,fc),eq=[0,1].map(()=>[biquad("hp",30),biquad("ls",110,T[0]),biquad("pk",T[1],T[2],.8),biquad("hs",5000,T[3])]),br=pl.breath&&pl.breath.map(x=>Math.round(x*SR)-120);
  let ce=0,cg=1;const at=1-Math.exp(-21/(SR*.02)),rl=1-Math.exp(-21/(SR*.22)),meter=kMeter(),E=new Float64Array(k),X=[];
  const make=c=>{const s0=c*HALF,s1=s0+HALF;while(ei<ev.length&&ev[ei].t*SR<s1)play(ev[ei++]);for(const a of amb)a(s0,HALF,still/SR,drop);
   if(train)for(;chug*beat/4*SR<s1&&chug*beat/4<pl.T-4;chug++){const s=Math.round(chug*beat/4*SR),g0=chugs[chug%4]*Math.min(1,chug/12);for(let i=0;i<cb.length;i++){const g=g0*Math.min(1,i/90);drop(0,s+i,cb[i]*g*.9);drop(1,s+i,cb[i]*g*.6);drop(2,s+i,cb[i]*g*.3);drop(3,s+i,cb[i]*g*.4)}}
@@ -632,13 +633,13 @@ function*stream(piece){
  const f1=i=>isNaN(mid[i])?mid[i]=avg(f0,i):mid[i],f2=i=>isNaN(G[i])?G[i]=avg(f1,i):G[i],avg=(f,i)=>{let q=0,c=0;for(let j=Math.max(0,i-6);j<=Math.min(k-1,i+6);j++)if(!pl.breath||side(j*.1)==side(i*.1)){q+=f(j);c++}return q/c};
  const gain=h=>Math.pow(10,f2(Math.min(k-1,h))/20),B=63,NB=n/B,top=Math.pow(10,-2.7/20),q=F(NB+9).fill(1),e=F(NB+9).fill(1);let done=-1,y=1;
  const ride=c=>{const[L,R]=X[c];for(let j=0;j<5;j++){const h=c*5+j,a=gain(h),b=pl.breath&&side(h*.1)!=side(h*.1+.1)?a:gain(h+1),o=pl.breath&&h&&side(h*.1)!=side(h*.1-.1)?gain(h-1)-a:0;for(let i=0;i<HOP;i++){const v=a+(b-a)*i/HOP+(o&&i<900?o*(1-i/900):0);L[j*HOP+i]*=v;R[j*HOP+i]*=v}}
-  const fo=SR*({felt:2.6,drift:2.8,lofi:2.2,epic:2.2}[pl.world]||1.4),s0=c*HALF;if(s0+HALF>still-fo)for(let i=0;i<HALF;i++){const v=Math.max(0,Math.min(1,(still-1-s0-i)/fo)),s=v*v*(3-2*v);L[i]*=s;R[i]*=s}if(!c)for(let i=0;i<200;i++){L[i]*=i/200;R[i]*=i/200}
+  const fo=SR*2,s0=c*HALF;if(s0+HALF>still-fo)for(let i=0;i<HALF;i++){const v=Math.max(0,Math.min(1,(still-1-s0-i)/fo)),s=v*v*(3-2*v);L[i]*=s;R[i]*=s}if(!c)for(let i=0;i<200;i++){L[i]*=i/200;R[i]*=i/200}
   for(let b=0;b<HALF/B;b++){let p=0;for(let i=b*B;i<b*B+B;i++)p=Math.max(p,Math.abs(L[i]),Math.abs(R[i]));q[c*HALF/B+b]=p>top?top/p:1}};
  const env=k=>{while(done<k){done++;let m=1;for(let j=Math.max(0,done-3);j<=done+3;j++)if(q[j]<m)m=q[j];y=Math.min(m,y+(1-y)*.012);e[done]=y}return e[k]},soft=k=>(env(k+1)+e[k]+e[Math.max(0,k-1)])/3;
  let made=-1,rode=-1;for(let c=0;c<NC;c++){while(made<Math.min(NC-1,c+6))make(++made);while(rode<Math.min(NC-1,c+1))ride(++rode);
   const[L,R]=X[c];X[c]=null;for(let b=0;b<HALF/B;b++){const z=c*HALF/B+b,a=soft(z),d=soft(z+1);if(a<1||d<1)for(let i=0;i<B;i++){const v=a+(d-a)*i/B;L[b*B+i]*=v;R[b*B+i]*=v}}
   yield[L,R]}}
-function begin(wish,seed,all){memo.clear();const p=plan(wish,seed),piece=compose(p);delete p.r;return{p,chunks:stream(piece),n:Math.ceil(p.T*SR/HALF),notes:piece.ev.filter(e=>p.lead.includes(e.i)).map(e=>[e.t,e.d,e.p]),starts:all&&piece.ev.map(e=>[e.t,e.i])}}
+function begin(wish,seed,all){memo.clear();const p=plan(wish,seed),piece=compose(p);delete p.r;return{p,ev:piece.ev,players:piece.ev.filter(e=>RV[e.i][1]).map(e=>[e.t,e.d,Math.round(e.p),RV[e.i][0].replace(/[fp]$/,"").replace("violi","violin").replace("violinn","violin")]),chunks:stream(piece),n:Math.ceil(p.T*SR/HALF),notes:piece.ev.filter(e=>p.lead.includes(e.i)).map(e=>[e.t,e.d,e.p]),starts:all&&piece.ev.map(e=>[e.t,e.i])}}
 const join=c=>[0,1].map(s=>{const o=F(c.length*HALF);c.forEach((x,i)=>o.set(x[s],i*HALF));return o});
 function wav([L,R]){const n=L.length,b=new DataView(new ArrayBuffer(44+n*4)),w=(o,s)=>[...s].forEach((c,i)=>b.setUint8(o+i,c.charCodeAt(0)));w(0,"RIFF");b.setUint32(4,36+n*4,true);w(8,"WAVEfmt ");b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,2,true);b.setUint32(24,SR,true);b.setUint32(28,SR*4,true);b.setUint16(32,4,true);b.setUint16(34,16,true);w(36,"data");b.setUint32(40,n*4,true);const r=rng("dither");for(let i=0;i<n;i++)for(const[k,x]of[[0,L[i]],[2,R[i]]])b.setInt16(44+i*4+k,Math.max(-32768,Math.min(32767,Math.round(x*32767+r()-r()))),true);return b.buffer}
 
@@ -690,13 +691,140 @@ function tune(sentence,seed=1){
  return{sentence:String(sentence),seed,words,settings:{tempo:p.tempo,bpm:p.bpm,mode:p.mode,drop:p.drop,dropAt:p.dropAt,length:p.length,shape:p.shape,instruments:p.world,meter:p.M==12?"three":"four",places:p.amb,chosen:five.filter(k=>asked[k]=="open")},
   seconds:Math.ceil(p.T*SR/HALF)*HALF/SR,notes:out}}
 
-// writer.js: writes a piece half a second at a time and hands each stretch to send(). The same code serves the worker and the page.
-// It may stop after the first stretches ("cap") and go on when told to: that is how a tune is ready before the tap.
-// writer(send) gives a function: (job, wish, seed, cap) starts a piece, () lets a stopped one go on.
-function writer(send){let J=0,cap=0,wait=null;
- return(...a)=>{if(!a.length){cap=1e9;const f=wait;wait=null;f&&f();return}
-  const[j,w,s,c]=a;J=j;cap=c;wait=null;const o=begin(w,s),m={j,p:o.p,n:o.n,notes:o.notes};let i=0;
-  const step=()=>{if(j!=J)return;if(i>=cap){wait=step;return}const x=o.chunks.next();if(x.done)return;send(i++?{j,x:x.value}:{...m,x:x.value});setTimeout(step,0)};step()}}
 // what a worker does with it; called only inside a worker
-function work(){const go=writer(m=>postMessage(m,m.x.map(b=>b.buffer)));onmessage=e=>{try{go(...e.data)}catch(x){postMessage({j:e.data[0],bad:String(x)})}}}
+function work(){const go=writer(m=>postMessage(m,m.x?m.x.map(b=>b.buffer):[]));onmessage=e=>{try{go(...e.data)}catch(x){postMessage({j:e.data[0],bad:String(x)})}}}
 
+
+const BANK={},NOTELIST='bass-C1:35.93 bass-E2:52.01 bass-G0:31.01 bells-C5:84.12 bells-C6:96.15 claves:0.00 conga:0.00 cowbell:0.00 guitar-A2:45.03 guitar-A4:69.04 guitar-B3:59.14 guitar-D3:50.05 guitar-E2:39.99 guitar-E4:64.00 guitar-G3:55.05 harp-B3:58.87 harp-C3:47.97 harp-C5:71.89 harp-D2:37.93 harp-D4:61.87 kick:0.00 marimba-C2:48.02 marimba-C4:72.04 marimba-G2:54.99 marimba-G4:78.98 rockguitar-A2:45.03 rockguitar-B3:59.00 rockguitar-C5:71.99 rockguitar-E2:40.01 rockguitar-E3:52.03 rockguitar-E4:63.99 shaker:0.00 snare:0.00 strings-D3:61.93 strings-G4:79.02 tuba-As2:57.99 tuba-D2:49.95 tuba-F1:41.15 crash:0.00 swell:0.00 swellong:0.00 cymb:0.00 cymbs:0.00 hat:0.00 hatb:0.00 hato:0.00 piano-A2:44.94 piano-A3:57.02 piano-A4:69.04 piano-A5:81.04 piano-A6:93.14 piano-Cs2:36.90 piano-Cs3:49.00 piano-Cs4:61.04 piano-Cs5:73.06 piano-Cs6:85.12 piano-F2:41.00 piano-F3:53.00 piano-F4:65.04 piano-F5:77.04 piano-F6:89.14 violinf-A3:57.04 violinf-A4:69.14 violinf-A5:80.92 violinf-A6:93.10 violinf-C4:59.90 violinf-C5:71.96 violinf-C6:83.80 violinf-C7:95.80 violinf-E4:64.02 violinf-E5:76.26 violinf-E6:88.16 violinf-G3:55.00 violinf-G4:67.10 violinf-G5:79.00 violinf-G6:91.18 violinp-A3:57.06 violinp-A4:69.08 violinp-A5:80.96 violinp-A6:92.94 violinp-C4:60.20 violinp-C5:72.02 violinp-C6:83.90 violinp-C7:96.06 violinp-E4:64.08 violinp-E5:76.08 violinp-E6:87.96 violinp-G3:54.96 violinp-G4:66.94 violinp-G5:79.08 violinp-G6:91.06 clarinet-As3:58.01 clarinet-As4:70.02 clarinet-As5:82.03 clarinet-D3:50.03 clarinet-D4:62.02 clarinet-D5:74.02 clarinet-D6:86.06 clarinet-F3:53.01 clarinet-F4:65.05 clarinet-F5:77.05 flute-A4:68.99 flute-A5:80.89 flute-A6:92.95 flute-C4:59.96 flute-C5:72.02 flute-C6:83.88 flute-C7:96.02 flute-E4:63.97 flute-E5:75.98 flute-E6:88.04 trumpet-A3:57.07 trumpet-A5:80.97 trumpet-As4:69.99 trumpet-C4:59.95 trumpet-C6:83.97 trumpet-D5:73.96 trumpet-Ds4:63.02 trumpet-F3:52.99 trumpet-F4:64.97 trumpet-F5:77.02 trumpet-G4:66.97'.split(' ');
+/* REAL INSTRUMENTS for NizBot Tunes. The composer writes, recorded instruments play. Seven bands, the sentence picks one. (2027-01-02) */
+// voice: [recording, lowest, highest, rings on (s), level dB, pan, room, half steps for drums]
+const RV={
+ guit:["guitar",40,73,.45,-9.5,-.38,.20],guitM:["guitar",45,76,.5,-3,-.05,.24],
+ clar:["clarinet",57,81,.14,-6,.10,.32],clarL:["clarinet",55,74,.16,-12,.34,.34],flut:["flute",70,90,.16,-7,.18,.38],
+ harp:["harp",36,77,.9,-9,.42,.34],harpM:["harp",48,77,1,-3,-.08,.36],
+ mari:["marimba",46,84,.4,-6.5,.40,.26],mariM:["marimba",52,84,.4,-1.5,.06,.28],
+ pizz:["strings",57,84,.3,-11,-.30,.34],pizzM:["strings",57,84,.3,-4,-.1,.34],
+ gloc:["bells",82,101,1.1,-10,.30,.42],glocM:["bells",82,101,1.1,-7,.1,.42],
+ trum:["trumpet",60,86,.10,-5,.08,.34],trumL:["trumpet",65,79,.14,-6,.08,.36],
+ tubR:["tuba",38,61,.10,-5,-.06,.16],tubH:["tuba",50,61,.10,-10,-.28,.22],
+ rock:["rockguitar",40,64,.10,-13.5,-.34,.14],rockM:["rockguitar",52,76,.22,-9,.06,.24],
+ bassR:["bass",28,41,.16,-2,0,.06],
+ piano:["piano",36,84,.28,-7,-.24,.24],pianoM:["piano",48,94,.34,-2,.04,.26],viol:["violinf",55,98,.16,-7,.14,.38],violL:["violinp",55,80,.5,-10,-.36,.44],
+ hat:["hat",0,0,0,-11,.34,.06,0],hato:["hato",0,0,0,-11,.34,.1,0],crash:["crash",0,0,0,-3,-.3,.24,0],cymb:["cymb",0,0,0,-6,.3,.24,0],swell:["swell",0,0,0,-5,.2,.3,0],
+ kickR:["kick",0,0,0,-2.5,0,.10,-2],kickB:["kick",0,0,0,-5,0,.14,-4],brus:["snare",0,0,0,-9,.14,.20,3],snar:["snare",0,0,0,-7,.06,.2,0],roll:["snare",0,0,0,-8,.1,.26,1],
+ shak:["shaker",0,0,0,-11,-.34,.12,0],cong:["conga",0,0,0,-5.5,-.22,.18,0],conl:["conga",0,0,0,-5,-.26,.18,-5],clav:["claves",0,0,0,-15,.36,.28,0],cowb:["cowbell",0,0,0,-15,.3,.2,0]};
+for(const k in RV)MIX[k]=[RV[k][4],RV[k][5],RV[k][6]];
+const SWELL=1.1;const fitTo=(p,lo,hi)=>{while(p<lo)p+=12;while(p>hi)p-=12;return p},LEADV=new Set(["clar","flut","guitM","harpM","mariM","pizzM","glocM","trum","trumL","rockM","pianoM","viol"]),COMPV=new Set(["guit","harp","pizz","mari","rock","clarL","tubH","piano","violL"]);
+// who accompanies takes the octave in which the recording is bent least; the tune stays where it was written
+const seat=e=>{const[g,lo,hi]=RV[e.i],m=fitTo(Math.round(e.p),lo,hi);if(!/^(pizz|mari|harp|gloc|tubH|piano|violL)$/.test(e.i))return m;let b=m,q=1e9;for(const k of[-12,0,12]){const x=m+k;if(x<lo||x>hi)continue;const d=Math.min(...BANK[g].map(z=>Math.abs(z.m-x)))+(k?1.5:0);if(d<q){q=d;b=x}}return b};
+// one note out of the recordings. Three takes of each, a hair apart in tuning; softer notes are also duller
+// a blown or bowed note longer than its recording: the steady middle again, blended over half a second, until it is long enough
+const HELD=/^(clar|flut|trum|viol)/;
+function longer(x,len){const A=Math.round(.9*SR),B=Math.min(x.length-3000,Math.round(2.6*SR)),X=Math.round(.5*SR);if(x.length>=len||B-A<2*X)return x;const o=F(len);let n=B;o.set(x.subarray(0,B));while(n<len){const s=n-X;for(let i=0;i<B-A&&s+i<len;i++){const w=i<X?i/X:1,v=x[A+i];o[s+i]=i<X?o[s+i]*Math.sqrt(1-w)+v*Math.sqrt(w):v}n=s+B-A}return o}
+function realNote(e){let[g,lo]=RV[e.i];const drum=!lo;if(g=='violinf'&&e.v<.5)g='violinp';const m=drum?0:seat(e),take=Math.floor(NS()*3),V=Math.round(e.v*8)/8,far=HELD.test(e.i)&&e.d>2.2?Math.ceil(e.d):0;return once("R"+e.i+m+"|"+take+"|"+V+"|"+far,()=>{const a=BANK[g];let z=a[0];for(const q of a)if(Math.abs(q.m-m)<Math.abs(z.m-m))z=q;
+ const src=far?longer(z.x,Math.ceil((far+.6)*SR*1.25)):z.x,cents=(take-1)*(drum?18:2.5),r=2**(((drum?RV[e.i][7]:m-z.m)+cents/100)/12),n=Math.floor((src.length-2)/r),b=F(n);for(let i=0;i<n;i++){const p=i*r,j=Math.floor(p),f=p-j;b[i]=src[j]*(1-f)+src[j+1]*f}
+ for(let i=Math.max(0,n-1500);i<n;i++)b[i]*=(n-i)/1500;
+ const up=/^(clar|flut|trum|viol)/.test(e.i)?10**(-.3*Math.max(0,m-74)/20):1;if(up<1)for(let i=0;i<n;i++)b[i]*=up;
+ return lp1(b,drum?(e.i=="brus"?3800:3000+9000*V):2200+9500*V)})}
+/* THE BANDS. lead: who may have the tune, in turn. comp: who carries the chords. low: who has the bass. beat: what the drums do. col: who fills in */
+const BANDS={
+ campfire:{lead:["guitM","clar","viol","flut"],comp:"pick",low:"bassR",beat:"hands",col:["mari","pizz","harp"]},
+ night:{lead:["pianoM","viol","flut","clar"],comp:["keys","keys","harp"],low:"bassR",beat:"hush",col:["gloc","bow"]},
+ cafe:{lead:["clar","pianoM","guitM","mariM"],comp:["chop","chopk"],low:"walk",beat:"swing",col:["mari","clarL"]},
+ parade:{lead:["trum","clar","flut","pianoM"],comp:"pah",low:"tubR",beat:"march",col:["gloc","pizz","swell"]},
+ rock:{lead:["rockM","viol","trum","pianoM"],comp:"riff",low:"drive",beat:"rock",col:["cowb"]},
+ toybox:{lead:["mariM","pizzM","clar","glocM"],comp:"pluck",low:"tubR",beat:"tick",col:["gloc","clav","cowb"]},
+ quest:{lead:["viol","trum","clar","flut"],comp:["harp","keys"],low:"tubR",beat:"drums",col:["pizz","bow","gloc","swell"]}};
+// the sentence has already chosen a mood; each mood has one or two bands
+const BANDOF={felt:["night","night","campfire"],drift:["night"],lofi:["cafe","cafe","campfire"],pluck:["campfire","campfire","cafe"],chip:["toybox","toybox","parade"],growl:["rock"],neon:["rock","rock","parade"],epic:["quest"]};
+// an instrument named in the sentence begins with the tune; "no piano" or "without drums" keeps it out. An instrument we don't have isn't replaced by another one
+const SAYS=[["rockM",/electric guitars?|rock guitars?/,["rockguitar"]],["guitM",/guitars?/,["guitar"]],["pianoM",/pianos?|pianist/,["piano"]],["viol",/violins?|violinist|fiddles?|fiddler/,["violinf","violinp"]],["trum",/trumpets?|trumpeter/,["trumpet"]],["clar",/clarinets?/,["clarinet"]],["flut",/flutes?|flutist|flautist/,["flute"]],["harpM",/harps?|harpist/,["harp"]],["mariM",/marimbas?|xylophones?/,["marimba"]],["glocM",/glockenspiels?|bells|chimes/,["bells"]],[null,/drums?|drummer|percussion/,["kick","snare","conga","shaker","hat","hato","claves","cowbell","cymb","crash","swell"]]];
+function named(w){w=" "+w.toLowerCase().replace(/[^a-z']+/g," ")+" ";const yes=[],no=new Set();for(const[i,q,g]of SAYS){const m=w.match(new RegExp("(?:( no| without| hates?)(?: a| an| any| the| my)?)? (?:"+q.source+")(?= )"));if(!m)continue;if(m[1])g.forEach(x=>no.add(x));else if(i)yes.push([m.index,i]);w=w.replace(m[0]," "+",".repeat(m[0].length-1))}return{yes:yes.sort((a,b)=>a[0]-b[0]).map(x=>x[1]),no}}
+STYLE.real=(L,r)=>{const M=L.M,T=M/16,pl=L.pl,B={...BANDS[pl.band]},slow=L.tempo=="slow",fast=L.tempo=="fast",four=M==16;
+ if(Array.isArray(B.comp))B.comp=r.p(B.comp);
+ // in turn: first the one who begins, then the next. Somebody new begins with every sentence
+ const first=r.p([0,0,1,2]),say=named(pl.wish),gone=i=>say.no.has(RV[i][0]),swap={pick:"keys",chop:"chopk",pluck:"harp",pah:"keys",riff:"keys"};
+ if(say.no.size){if(gone("guit")&&/pick|chop$/.test(B.comp)||gone("rock")&&B.comp=="riff")B.comp=swap[B.comp];if(gone("piano")&&/keys|chopk/.test(B.comp))B.comp=gone("guit")?"harp":"pick";if(gone("harp")&&B.comp=="harp")B.comp=gone("piano")?"pick":"keys"}
+ const order0=B.lead.map((_,i)=>B.lead[(i+first)%B.lead.length]).filter((x,i,a)=>a.indexOf(x)==i),order=[...new Set([...say.yes,...order0])].filter(x=>!gone(x)),body=(order.length<2&&order.push(order[0]||"glocM"),pl.secs.filter(s=>"ABC".includes(s.k[0])));
+ let j=0;for(const s of body){const n=body.length,late=j>=n-2&&n>3;s.who=s.k[0]=="C"?[order[(j+2)%order.length]]:s.k[0]=="B"?[order[2%order.length],...(s.k=="B'"?[order[1]]:[])]:j==0?[order[0]]:late&&j==n-1?[order[1],order[0]]:[order[j%2?1:0]];s.full=late&&s.k[0]!="C"||s.I>=.9;s.calm=s.k[0]=="C"||s.I<.45;s.new=j==0;j++}
+ for(const s of pl.secs)s.who??=[order[0]];
+ const pick=r.p(four?[["T.1.t.2.T.1.t.2.","T.12t.1.T.21t.2."],["T.2.t1.2T.2.t1.2","T.1.t2.1T.1.t2.1"],["T..1t.2.T.1.t.2.","T..2t.1.T.2.t.1."]]:[["T.1.2.","T.2.1."],["T12121","T21212"]]),
+  harpP=r.p(four?["0.1.2.3.4.3.2.1.","0...1...2...3...","0.2.1.3.2.4.3.1."]:["012321","0.1.2.","021324"]),riff=r.p(["8.6.8.6.8.6.8.68","8..68...8..68.6.","8.668.668.668.66"]),t0=r.p(["..4...4.....4.4.","..4..4..4...4...","....4.......4..4"]),walkA=r.p([0,1]);
+ const dru=(o,i,p,g)=>dr(L,o,i,p,g),near1=(o,c,x)=>near(o.key+c.r,x);
+ return{
+ bar(o){const{I,bar,v,c,k,s}=o,b=near1(o,c,33),gb=near1(o,c,45),gf=near(o.key+c.r+o.c.q[2],gb+2),full=s.full,calm=s.calm||k=="i",nx=o.next||c,A=(i,x,d,p,q,z)=>L.add(i,bar,x,d,p,q,z);
+  if(k=="o"){if(!o.first)return;const g=B.comp=="riff"?"rock":B.comp=="pah"||B.comp=="pluck"?"pizz":B.comp=="harp"?"harp":/keys|chopk/.test(B.comp)?"piano":"guit",hi=[gb,...v,near1(o,c,69)];hi.forEach((p,i)=>A(g,g=="rock"?0:i*(slow?.5:.3),M*2,g=="rock"&&i>1?gb+12:p,.7-.04*i));
+   A(B.low=="tubR"?"tubR":"bassR",0,M*1.5,B.low=="tubR"?near1(o,c,46):b,.72);if(B.low=="tubR")A("bassR",0,M*1.5,b,.6);if(!/riff/.test(B.comp))for(let i=0;i<7;i++)A("harp",2+i*.8,M,near(o.key+c.r+[0,c.q[1],c.q[2]][i%3],50+i*3.4),.26+.035*i);A("gloc",M*.62,M,near1(o,c,93),.3);if(B.beat!="hush")A(B.beat=="rock"||B.beat=="drums"?"kickB":"kickR",0,1,0,.6);return}
+  // chords
+  const loud=.72+.35*I;
+  if(B.comp=="pick"){const P=pick[o.b%2];for(let x=0;x<P.length;x++){const q=P[x];if(q=="."||s.k[0]=="C"&&x%4)continue;A("guit",x*M/P.length,5,q=="T"?gb:q=="t"?gf:v[+q%v.length],(q=="T"?.66:.5)*loud)}if(o.first&&k!="i")v.forEach((p,i)=>A("guit",.12*i,M,p,.34))}
+  else if(B.comp=="harp"){const S=[gb,...v,...v.map(p=>p+12)],E=harpP,st=M/E.length;for(let x=0;x<E.length;x++)if(E[x]!="."&&(!calm||x%(four?4:2)==0))A("harp",x*st,9,S[+E[x]%S.length],(x%(four?8:3)?.44:.6)*loud);if(!calm&&I>.55)v.forEach((p,i)=>A("guit",four?8+.15*i:.15*i,M/2,p,.34))}
+  else if(B.comp=="keys"){const S=[gb,...v,...v.map(p=>p+12)],E=harpP,st=M/E.length;A("piano",0,M*.95,gb-(gb>=48?12:0),.5*loud);if(slow||calm)for(let x=0;x<E.length;x++){if(E[x]!="."&&(!calm||x%(four?4:2)==0))A("piano",x*st,10,S[+E[x]%S.length],(x%(four?8:3)?.42:.54)*loud)}else for(const x of four?[0,6,12]:[0,8])v.forEach((p,i)=>A("piano",x+.05*i,5,p,(x?.44:.54)*loud))}
+  else if(B.comp=="chopk"){for(const x of four?(calm?[4]:o.b%2?[2,7,12]:[4,10]):[4,8])v.forEach((p,i)=>A("piano",x+.04*i,slow?4:2.6,p,.5*loud))}
+  else if(B.comp=="chop"){if(four){for(const x of calm?[4]:[4,12])v.forEach((p,i)=>A("guit",x+.06*i,slow?4:2.2,p,.5*loud));if(!calm)for(let x=0;x<16;x++)if(t0[x]!="."&&I>.55)A("mari",x,2,v[(x>>1)%v.length]+12,.34)}else for(const x of[4,8])v.forEach((p,i)=>A("guit",x+.06*i,3,p,.48*loud))}
+  else if(B.comp=="pah"){for(const x of four?(fast?[4,12]:[2,6,10,14]):[4,8])v.forEach((p,i)=>A("pizz",x+.04*i,2,p+12,.6*loud));if(I>.6&&!calm)for(const x of four?[4,12]:[4,8])v.slice(0,2).forEach(p=>A("tubH",x,1.6,p,.42))}
+  else if(B.comp=="riff"){if(calm)[gb,gf,gb+12].forEach((p,i)=>A("rock",.1*i,M,p,.5));else for(let x=0;x<M;x++){const q=riff[x%16];if(q==".")continue;const a=+q/10*loud*(x%4?.85:1);A("rock",x,q=="8"?2.2:1.1,gb,a);A("rock",x,q=="8"?2.2:1.1,gf<gb?gf+12:gf,a*.85)}}
+  else{const S=[...v,v[0]+12];for(let x=0;x<M;x+=2)if(!calm||x%4==0)A("pizz",x,2,S[[0,2,1,3][(x/2+o.b)%4]%S.length]+12,(x%4?.46:.6)*loud)}
+  // the low one
+  if(!(k=="i"&&o.b<o.n-1)){const to=near1(o,nx,b),lead2=to==b?fifth(o,35):to>b?to-2:to+2;
+   if(B.low=="tubR"){const tb=near1(o,c,46),tf=near(o.key+c.r+c.q[2],tb-3);if(calm||slow){A("tubR",0,M*.5,tb,.55);A("bassR",0,M*.9,b,.66)}else{A("tubR",0,2.4,tb,.78);A("tubR",four?8:M*2/3,2.4,tf,.62);A("bassR",0,M*.4,b,.5)}}
+   else if(calm)A("bassR",0,M*.9,b,.62);
+   else if(B.low=="walk"&&four){const q=[b,near(o.key+c.r+c.q[1],b+3),near(o.key+c.r+c.q[2],b+5),to>b?to-1:to+1];if(walkA&&o.b%2)q.splice(1,2,q[2],q[1]);(slow?[0,2]:[0,1,2,3]).forEach(i=>A("bassR",i*4,slow?6:3.6,q[i],i%2?.66:.78))}
+   else if(B.low=="drive"){for(let x=0;x<M;x+=2)A("bassR",x,1.7,x==M-2?lead2:b,x%4?.5:.66)}
+   else if(slow){A("bassR",0,M*.6,b,.76);A("bassR",four?10:8,M*.3,fifth(o,b>38?33:35),.56)}
+   else{A("bassR",0,M*.42,b,.86);if(four){A("bassR",6,1.8,b,.5);A("bassR",8,4.8,fifth(o,b>38?33:35),.72);A("bassR",14,1.9,lead2,.56)}else A("bassR",8,3.6,fifth(o,35),.62)}}
+  // drums
+  const lively=!calm&&!s.new,be=B.beat;
+  if(k=="U"){const n=M*o.n,at=o.b*M;for(let x=0;x<M;x+=(at+x)/n>.66?1:(at+x)/n>.33?2:4)A("roll",x,1,0,.34+.5*(at+x)/n);if(!o.last)for(let x=0;x<M;x+=4)A("kickR",x,1,0,.6);return}
+  if(s.drop&&o.first){A("kickB",0,1,0,.95);A("snar",0,1,0,.8)}
+  if(k!="i"){
+   if(be=="hush"){if(I>.62&&!calm){dru(o,"brus",four?"....4.......4...":"..3.4.",.7);dru(o,"kickR",four?"6...............":"6.....",.7)}if(full)dru(o,"shak",four?"3...4...3...4...":"3.4.4.",.7)}
+   else if(be=="hands"){if(s.k[0]!="C")dru(o,"shak",four?"5.3.6.3.5.3.6.35":"4.53.5",.8);if(lively){dru(o,"kickR",four?(o.b%2?"8.....5.7..4....":"8.......7......."):"8.....",.85);dru(o,"brus",four?"....7.......8..3":"..5.6.",.8)}if(lively&&(k=="B"||full)){dru(o,"cong",four?"..4...5...4..5.4":"..4.45",.8);if(four)dru(o,"conl","......5.......4.",.7)}if(full&&four)dru(o,"clav","6..5..4...5.4...",.7)}
+   else if(be=="swing"){if(!calm)dru(o,"brus",four?"4...6.3.4...6.35":"4.5.5.",.75);if(lively)dru(o,"kickR",four?(o.b%2?"6.......5.4.....":"6.......5......."):"6.....",.75);if(!calm)dru(o,"hat",four?"5...6..45...6..4":"5.6.6.",.7)}
+   else if(be=="march"){if(!calm){dru(o,"snar",four?(o.b%2?"5..46.445..46.66":"5..46.4.5..46.44"):"5.4.44",.62);dru(o,"kickR",four?"8.......7.......":"8.....",.9)}if(full)dru(o,"cowb",four?"....4.......4...":"..3.3.",.7)}
+   else if(be=="rock"){if(!calm){dru(o,"kickB",four?(o.b%2?"9.....7.8.7.....":"9.....6.8......."):"9.....",.85);dru(o,"snar",four?"....9.......9...":"..8.8.",.9);dru(o,"hat","7.4.6.4.7.4.6.5.".slice(0,M),.9);if(o.last)dru(o,"hato",four?"..............6.":"..........6.",.8);if(full)dru(o,"cowb",four?"6...6...6...6...":"6.5.5.",.8)}else dru(o,"kickR",four?"6.......6.......":"6.....",.7)}
+   else if(be=="tick"){dru(o,"clav",four?"5...4...5...4.4.":"5.4.4.",.8);if(lively){dru(o,"kickR",four?"7.......6.......":"7.....",.8);dru(o,"brus",four?"....6.......6...":"..5.5.",.75)}if(full)dru(o,"cowb",four?"..4...4...4...44":"..4.44",.7)}
+   else if(be=="drums"){if(!calm){dru(o,"kickB",four?(o.b%2?"9.....6.8...7.7.":"9.......8......."):"9...6.",.85);dru(o,"conl",four?"..5.5...6.5.5.6.":"..5.55",.85);if(full||k=="B")dru(o,"snar",four?"....6..3....7.33":"..5.55",.7)}else dru(o,"kickR",four?"7...............":"7.....",.8)}
+   if(o.last&&lively&&be!="hush"&&!(o.to&&o.to.k=="out")){const z=be=="rock"||be=="march"||be=="drums"?[["snar",M-4,.6],["snar",M-3,.5],["conl",M-2,.75],["snar",M-1,.72]]:be=="swing"?[["brus",M-3,.6],["brus",M-2,.5],["brus",M-1,.66]]:[["cong",M-4,.5],["cong",M-3,.42],["conl",M-2,.62],["brus",M-1,.5]];for(const[n,x,g]of z)A(n,x,1,0,g)}}
+  // who fills in
+  if(!calm){if(B.col.includes("mari")&&k=="B"&&B.comp!="chop")[0,3,6,8,11,14].map(x=>x*T).forEach((x,i)=>A("mari",x,3,v[[0,1,2,1,0,2][i]%v.length]+12,.42+.14*(i%3==0)));
+   if(B.col.includes("pizz")&&B.comp!="pah"&&(full||s.k=="B'"))(four?[4,12]:[4,8]).forEach(x=>v.slice(-2).forEach((p,i)=>A("pizz",x+.06*i,2,p+12,.52)));
+   if(B.col.includes("harp")&&full&&o.b%2==0)[0,1,2,3].forEach(i=>A("harp",i*2*(four?1:1.5),8,i==0?gb:v[(i-1)%v.length]+(i==3?12:0),.44))}
+  if(B.col.includes("bow")&&k!="i"&&(!calm||s.k[0]=="C")&&(slow||full||k=="B"))v.slice(-2).forEach((p,i)=>A("violL",i*.1,M*1.02,p+(p<60?12:0),.4,{a:.35}));
+  // cymbals: swell into a new part, one stroke on its first beat
+  if(B.col.includes("swell")&&o.last&&o.to&&/A|B/.test(o.to.k[0])&&o.to.I>s.I+.04)A("swell",M-SWELL/L.u,1,0,.5);
+  if(o.first&&!s.new&&!calm&&k!="i"&&/rock|march|drums/.test(be)&&(s.full||s.k=="B"))A(be=="rock"?"crash":"cymb",0,1,0,.62);
+  if(B.col.includes("clarL")&&!s.who.some(w=>w=="clar")&&(k=="B"||full)&&!calm)A("clarL",0,M*.94,near(v[1%v.length],64),.4,{a:.12})},
+ tune(n){n.s.who.forEach((w,j)=>{let i=w,p=n.p+24;if(j&&n.orn)return;
+   if(j){let q=p-3;const pcs=n.c.pcs.map(x=>mod(x+n.key,12));while(!pcs.includes(mod(q,12)))q--;p=q}
+   if(i=="guitM"||i=="harpM"||i=="rockM")p-=12;if(i=="flut"&&p<74)p+=12;if(i=="glocM")p+=12;
+   if(i=="trum"&&n.d>=6&&n.d*L.u>.62&&p>=69&&p<=79)i="trumL";
+   const blown=/clar|flut|trum/.test(i),d=i=="trum"?Math.min(n.d,4):n.d;L.add(i,n.bar,n.x,blown?d*(n.d<=2?.86:.97):n.d+2,p,n.v*(j?.62:1))});
+  if(B.col.includes("gloc")&&n.s.full&&!n.orn&&n.x%8==0&&!n.s.who.includes("glocM"))L.add("gloc",n.bar,n.x,6,n.p+36,.34)},
+ // in the gaps somebody else answers with the first notes of the tune
+ answer:a=>{const w=order.find(x=>!a.s.who.includes(x)&&!/trum|rockM/.test(x))||"mariM",p=a.p+(/guitM|harpM/.test(w)?12:w=="glocM"?36:24);L.add(w,a.bar,a.x,a.d+1,p,a.v*.95)}}};
+// nobody leans a half step against a held note of the tune: whoever accompanies leaves that note out
+function noRub(ev){const c=(a,b)=>Math.min(a.t+a.d,b.t+b.d)-Math.max(a.t,b.t),S=ev.map(e=>RV[e.i]?.[1]?seat(e):0),lead=[],kept=[],out=[],O=ev.map((_,i)=>i).sort((a,b)=>ev[a].t-ev[b].t);for(const i of O)if(LEADV.has(ev[i].i))lead.push(i);
+ let a=0;for(const i of O){const e=ev[i];if(!COMPV.has(e.i)){out.push(e);continue}while(a<lead.length&&ev[lead[a]].t<e.t-4)a++;let ok=1;for(let q=a;q<lead.length&&ev[lead[q]].t<e.t+e.d;q++)if([1,11,13].includes(Math.abs(S[lead[q]]-S[i]))&&c(ev[lead[q]],e)>.16){ok=0;break}
+  if(ok)for(let q=kept.length-1;q>=0&&q>kept.length-24;q--)if([1,13].includes(Math.abs(S[kept[q]]-S[i]))&&c(ev[kept[q]],e)>.2){ok=0;break}if(ok){kept.push(i);out.push(e)}}return out}
+// how well a tune can be sung: small steps, few jumps, not too many notes, the second part lies higher
+function singable(m,M){const f=q=>q.map(n=>n.p),A=f(m.a),A1=f(m.b),B=f(m.c),av=a=>a.reduce((x,y)=>x+y,0)/a.length,st=a=>a.slice(1).filter((x,i)=>Math.abs(x-a[i])<=2).length/Math.max(1,a.length-1),big=a=>a.slice(1).filter((x,i)=>Math.abs(x-a[i])>7).length,rg=Math.max(...A,...A1)-Math.min(...A,...A1),rise=av(B)-av(A);
+ return Math.abs(A.length-(M==12?11:13))*.5+Math.max(0,B.length-16)*.3+big(A)*3+big(A1)*2+big(B)*3+Math.abs(st(A)-.65)*6+Math.abs(st(B)-.6)*5+Math.max(0,rg-14)+Math.max(0,8-rg)+(rise>1&&rise<9?0:3)+(A.at(-1)==A[0]?.5:0)}
+// the composer tries eighteen tunes for every sentence and keeps the one that sings best. Same sentence, same tune
+function compose(pl){let best=null;const base=pl.r.i(1,1e6);for(let k=0;k<18;k++){const p={...pl,secs:pl.secs.map(s=>({...s})),lead:[],r:rng(base+"/"+k)},c=compose0(p),q=singable(p.mel,p.M);if(!best||q<best.q)best={q,c,p}}
+ const{secs,lead,T,breath,mel}=best.p;Object.assign(pl,{secs,lead,T,breath});const no=named(pl.wish).no;best.c.ev=noRub(no.size?best.c.ev.filter(e=>!no.has(RV[e.i][0])):best.c.ev);best.c.plan=pl;return best.c}
+ROOM.real=[1.25,.62,5600];TONE.real=[1,280,-2,2];
+
+/* The recordings come one by one, and only those a song needs. The list of names and pitches is here from the start, the sound comes after Play. */
+for(const k of NOTELIST){const[n,m]=k.split(":"),g=n.replace(/-[A-G]s?\d$/,"");(BANK[g]??=[]).push({m:+m,n,x:null})}
+const zone=e=>{let g=RV[e.i][0],lo=RV[e.i][1];if(g=="violinf"&&e.v<.5)g="violinp";const m=lo?seat(e):0;let z=BANK[g][0];for(const q of BANK[g])if(Math.abs(q.m-m)<Math.abs(z.m-m))z=q;return z};
+const missing=ev=>[...new Set(ev.map(zone).filter(z=>!z.x).map(z=>z.n))];
+// trims the silence in front and levels, the same way for every recording
+function noteIn(n,x){let pk=0;for(const v of x)pk=Math.max(pk,Math.abs(v));let s=0;while(s<x.length&&Math.abs(x[s])<pk*.03)s++;x=x.slice(Math.max(0,s-60));norm(x);for(const g in BANK)for(const q of BANK[g])if(q.n==n)q.x=x}
+// writer as before, with one step more: if recordings are missing it asks for them and waits
+function writer(send){let J=0,cap=0,wait=null,hold=null;
+ return(...a)=>{if(a[0]=="notes"){for(const n in a[1])noteIn(n,a[1][n]);const f=hold;hold=null;f&&f();return}
+  if(!a.length){cap=1e9;const f=wait;wait=null;f&&f();return}
+  const[j,w,s,c]=a;J=j;cap=c;wait=hold=null;const o=begin(w,s),m={j,p:o.p,n:o.n,notes:o.notes,players:o.players};let i=0;
+  const step=()=>{if(j!=J)return;if(i>=cap){wait=step;return}const x=o.chunks.next();if(x.done)return;send(i++?{j,x:x.value}:{...m,x:x.value});setTimeout(step,0)};
+  const go=()=>{if(j!=J)return;const need=missing(o.ev);if(need.length){hold=go;send({j,need})}else step()};go()}}

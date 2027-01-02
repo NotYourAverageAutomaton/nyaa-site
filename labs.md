@@ -18,7 +18,7 @@ Draw a creature, and it teaches itself to walk. Or draw two, and race a friend. 
 
 ## NizBot Tunes
 
-Type a sentence and hear it as music. Some words set the mood. The rest is partly chance, so you can ask for another one. A small program in the page writes every note. No recordings. We tested it with 36 requests that a program can check. 28 came out as asked. AI programs wrote and judged them, not people. The code is ours, the sounds are everyone's. Every tune you make here is CC0: use it for anything, no credit needed. No promises that nobody else has one like it.
+Type a sentence and hear it as music. Some words set the mood. The rest is partly chance, so you can ask for another one. A small program in the page writes every note. Real instruments play it, from recordings of single notes that are free for everyone. The code is ours, the sounds are everyone's. Every tune you make here is CC0: use it for anything, no credit needed. No promises that nobody else has one like it.
 
 /tunes/
 

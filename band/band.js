@@ -1,5 +1,5 @@
 "use strict";
-importScripts(new URLSearchParams(location.search).get("engine") || "/tunes/tunes-engine.js");
+importScripts(new URLSearchParams(location.search).get("engine") || "/band/engine.js");
 // real notes (VSCO 2 Community Edition and FreePats, both CC0): name -> [{m, x}], trimmed, tuned to the cent, equally loud
 const BANK={},PITCH=Object.fromEntries("bass-C1:35.93 bass-E2:52.01 bass-G0:31.01 bells-C5:84.12 bells-C6:96.15 clarinet-D3:62.03 clarinet-D4:74.04 flute-A4:81.00 flute-C4:71.97 flute-E5:88.06 guitar-A2:45.03 guitar-A4:69.04 guitar-B3:59.14 guitar-D3:50.05 guitar-E2:39.99 guitar-E4:64.00 guitar-G3:55.05 harp-B3:58.87 harp-C3:47.97 harp-C5:71.89 harp-D2:37.93 harp-D4:61.87 marimba-C2:48.02 marimba-C4:72.04 marimba-G2:54.99 marimba-G4:78.98 rockguitar-A2:45.03 rockguitar-B3:59.00 rockguitar-C5:71.99 rockguitar-E2:40.01 rockguitar-E3:52.03 rockguitar-E4:63.99 strings-D3:61.93 strings-G4:79.02 trumpet-C5:84.09 trumpet-D4:74.03 trumpet-F3:65.00 trumpet-long-D4:74.08 tuba-As2:57.99 tuba-D2:49.95 tuba-F1:41.15".split(" ").map(s=>{const[k,v]=s.split(":");return[k,+v]}));
 function bankAdd(name,x,hz0){let pk=0;for(const v of x)pk=Math.max(pk,Math.abs(v));let s=0;while(s<x.length&&Math.abs(x[s])<pk*.03)s++;s=Math.max(0,s-60);x=x.slice(s);let hz=hz0;
