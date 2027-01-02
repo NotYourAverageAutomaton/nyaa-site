@@ -1,4 +1,4 @@
-/* NYAA v4 inner pages: the home layout carried to every page (Niz 16:38: "the whole site ... that way").
+/* NYAA v4 inner pages: the home layout carried to every page.
    Layout: a full-width 3D hero per page; then sections on the 1200px grid, a sticky heading column on the left and
    a 68-character reading column on the right; timelines and citations as cards; one column on a phone.
    Tokens are the live site's (site.css :root). Words are untouched: this file only places them. */

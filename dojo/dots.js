@@ -1,4 +1,4 @@
-/* BY HEART, OR UNDERSTOOD? The sum behind the toy (t_23f12d31, Deron). No outside code, nothing leaves the page.
+/* BY HEART, OR UNDERSTOOD? The sum behind the toy. No outside code, nothing leaves the page.
    fit(yellow, k): a smooth curve through or past the yellow dots. k from 0 (follow every dot) to 1 (keep it simple).
    Method: a straight line plus one small bump per yellow dot (kernel ridge regression), and a penalty on big bumps.
    miss(curve, dots): how far off on average, in the same unit as the picture's height (0 to 1). */

@@ -1,4 +1,4 @@
-/* v4.12: one design system on every page (Niz 20:1x: "Things are still not scaled and aligned properly").
+/* v4.12: one design system on every page.
    Loaded last on every page, so it is the one place the layout is decided. Words are untouched: this file only places
    and sizes them.
    CONTAINER: one max-width (1200px) centred, one gutter (16px on phones up to 48px). The header, the title block, the
@@ -105,7 +105,7 @@ body{font-size:var(--fs-body)}
 .shell main .grid2.charts{grid-template-columns:minmax(0,1fr)}
 /* v4.13: two tables are wider than the cols 4-10 column (at 1440: 634px inside it). The prose tables (.vt: 4-5 short columns;
    min-width 620/720px was set for phones, where they scroll) fit the column on wide screens instead of being cut mid-word at
-   the card edge. J-Lens's claims table (.ctable, 5 columns of numbers and file keys): its card alone spans the free columns
+   the card edge. J-claims table (.ctable, 5 columns of numbers and file keys): its card alone spans the free columns
    through col 12 (cols 4-12; 12-04: width A had hidden its File : key column behind a sideways scroll), and the table
    fits that card (860px min-width -> 0: at 1440 the card is 894px, ~838 inside). Phones keep their scroll + fade cue. */
 @media (min-width:981px){

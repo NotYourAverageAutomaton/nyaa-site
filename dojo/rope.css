@@ -1,4 +1,4 @@
-/* toy 3, the rope through the dots. Look: LENS 12-31, words: DERON 38093 */
+/* toy 3, the rope through the dots */
 #rope{--hot:#f6b956;--new:#7fb2ff;--ink:#f1ece4;max-width:900px;margin:0 auto;padding:clamp(10px,2svh,24px) 22px 0;color:var(--ink);font-weight:300}
 #rope .line{margin:0;font-weight:300;font-size:clamp(25px,min(6.9vw,4.4svh),44px);line-height:1.22;letter-spacing:-.02em;text-wrap:balance}#rope .line b{font-weight:300;color:var(--hot)}#rope .line i{font-style:normal;color:var(--new)}
 #rope .box{position:relative;margin:10px 0 0;touch-action:manipulation}#rope svg{position:static;display:block;width:100%;height:clamp(230px,40svh,440px);overflow:hidden}#rope .own svg{cursor:crosshair}#rope .frame{fill:#0d0d0f}#rope path{fill:none}

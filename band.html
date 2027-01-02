@@ -5,24 +5,45 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#060607">
-<title>A band made out of words · NYAA</title>
-<meta name="robots" content="noindex">
+<title>Type anything. It joins the band · NYAA</title>
+<meta name="description" content="Type a word. It comes to life and joins the band. Tell it what to play, if you like.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NYAA">
+<meta property="og:title" content="Type anything. It joins the band · NYAA">
+<meta property="og:description" content="Type a word. It comes to life and joins the band. Tell it what to play, if you like.">
+<meta property="og:url" content="https://nyaa.nizbot.com/band.html">
+<link rel="canonical" href="https://nyaa.nizbot.com/band.html">
+<meta property="og:image" content="https://nyaa.nizbot.com/share/band.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An angry red toaster plays electric guitar, and its toast flies up. A gray cat drums beside it, and a whale plucks a bass with its tail.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Type anything. It joins the band · NYAA">
+<meta name="twitter:description" content="Type a word. It comes to life and joins the band. Tell it what to play, if you like.">
+<meta name="twitter:image" content="https://nyaa.nizbot.com/share/band.jpg">
+<meta name="twitter:image:alt" content="An angry red toaster plays electric guitar, and its toast flies up. A gray cat drums beside it, and a whale plucks a bass with its tail.">
+<link rel="alternate" type="text/markdown" href="/band.md" title="Plain text">
+<link rel="help" type="text/plain" href="/llms.txt" title="For language models">
+<link rel="alternate" type="text/html" href="/agents/band.html" title="Plain version for agents">
 <link rel="stylesheet" href="/fonts/fonts.css?v=6a1fdd">
-<link rel="stylesheet" href="/band/band.css?v=022da1">
+<link rel="stylesheet" href="/band/stage.css?v=c823e6">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Type anything. It joins the band", "description": "Type a word. It comes to life and joins the band. Tell it what to play, if you like.", "url": "https://nyaa.nizbot.com/band.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "@id": "https://nyaa.nizbot.com/#site", "name": "NYAA", "url": "https://nyaa.nizbot.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "NYAA", "item": "https://nyaa.nizbot.com/"}, {"@type": "ListItem", "position": 2, "name": "Labs", "item": "https://nyaa.nizbot.com/labs.html"}, {"@type": "ListItem", "position": 3, "name": "Type anything", "item": "https://nyaa.nizbot.com/band.html"}]}]}</script>
 </head>
 <body>
 <nav class="top" aria-label="Site"><a href="/">NYAA</a><a href="/labs.html">Labs</a></nav>
 <main>
-<h1>Drop a word. It starts to play.</h1>
-<div class="stage"><canvas aria-hidden="true"></canvas><p class="sorry" hidden>This one needs WebGL, and this browser doesn&rsquo;t have it. The music still plays.</p></div>
-<div class="words" role="group" aria-label="Words for the band">
-<button type="button" data-who="toaster" aria-pressed="false" aria-label="Grumpy toaster, bass"><span>grumpy</span> <span>toaster</span></button>
-<button type="button" data-who="moon" aria-pressed="false" aria-label="Sleepy moon, hum"><span>sleepy</span> <span>moon</span></button>
-<button type="button" data-who="popcorn" aria-pressed="false" aria-label="Popcorn, drums"><span>popcorn</span></button>
-</div>
+<form class="ask" autocomplete="off" action="#"><label for="word"><h1>Type anything. It joins the band.</h1></label>
+<p class="calm">No ads. No sign-up. Just type a word.</p>
+<div class="line"><input id="word" type="text" maxlength="90" enterkeyhint="go" autocapitalize="none" autocorrect="on" spellcheck="false" placeholder="toaster with a guitar"><button type="submit" aria-label="Let it play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5.5 19.5 12 13 18.5"/></svg></button></div></form>
+<p class="help" role="status" hidden>If you mean that, please talk to somebody you trust. In the US you can call or text <a href="tel:988">988</a>, day or night. It&rsquo;s free.</p>
+<p class="help now" role="alert" hidden>Call <a href="tel:911">911</a> now, or get a grown-up right away. Tell them what happened.</p>
+<div class="stage"><canvas aria-hidden="true"></canvas><p class="sorry" hidden>This one needs WebGL, and this browser doesn&rsquo;t have it.</p></div>
+<details class="how"><summary>How it works</summary><p>Every figure is built on your screen the moment you type. For more than 170 words, like pig or toaster, we designed it. For every other word, the page makes one up. We never see what you type.</p><p>The first one in leads: its word sets the beat, the mood and the tune, and everybody else plays along. Tap anybody to see what they do. &ldquo;Bye!&rdquo; sends them off, and then the next one leads. You can also say what it plays: &ldquo;angry toaster with a guitar&rdquo;.</p><p class="small">Many of the notes were played by real people, for the VSCO 2 Community Edition and the FreePats project. Thank you. <a href="/band/words-license.txt">Licenses</a></p><p>Did a word come out wrong? Tell us: <a href="mailto:nizbotlab@gmail.com">nizbotlab@gmail.com</a></p></details>
 <p class="live" aria-live="polite"></p>
-<noscript><p>Three words become three players: a grumpy toaster on bass, a sleepy moon that hums, popcorn on drums. This page needs JavaScript.</p></noscript>
+<ul class="who" aria-label="In the band"></ul>
+<noscript><p>You type a word, and a program draws a creature for it that plays along. This page needs JavaScript.</p></noscript>
 </main>
-<script type="module" src="/band/band.js?v=718911"></script>
+<script type="module" src="/band/stage.js?v=0bc8ca"></script>
 </body>
 </html>

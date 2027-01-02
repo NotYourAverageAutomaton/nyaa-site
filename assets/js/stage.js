@@ -1,4 +1,4 @@
-/* NYAA stage, from Claude's J-Lens v10 kit stage.js 558d8bb6 with only its <script> wrapper removed so it loads as a file. */
+/* NYAA stage, from J-Lens v10 kit stage.js 558d8bb6 with only its <script> wrapper removed so it loads as a file. */
 /* ===== NYAA stage v1: scroll-driven tile exchange. Self-contained, no dependencies; reuse as is.
    Markup:  <ol data-stage [data-stage-step="0.75"]> <li data-tile>...</li> ... </ol>   (any elements; tiles are direct children)
    When motion is allowed and the tallest tile fits the screen, it wraps the stage in

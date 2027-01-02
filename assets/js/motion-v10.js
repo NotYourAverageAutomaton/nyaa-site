@@ -1,5 +1,5 @@
 /* J-Lens v10 motion (fe670a2f), byte-identical below this line except one change, loaded as a file by the v10-level pages.
-   v4.10 (Niz 11-26, "mindful of the empty space"): wantPin() returns false, as motion.js did on 19:09. The pin held the
+   v4.10: wantPin() returns false, as motion.js did on 19:09. The pin held the
    hero for a further screen of scroll before any page text, so no page could show its first paragraph on the first screen. */
 /* v10 motion (presentation only). Scroll drives the hero scene, tiles tilt toward the pointer and lift in with depth,
    section layers reveal at different depths, numbers count up to their exact original text.

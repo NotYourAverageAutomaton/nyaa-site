@@ -1,5 +1,5 @@
-// Toy 2: how daring may the AI be? A marble per word, as big as its odds. "Say it": a light hops over them, lands by the odds, and the word flies into the gap. Movement: LENS
-// Odds, words and the 300 real tries behind them: DERON 2361569a, SmolLM2-360M, eleven places on the slider
+// Toy 2: how daring may the AI be? A marble per word, as big as its odds. "Say it": a light hops over them, lands by the odds, and the word flies into the gap
+// Odds, words and the 300 real tries behind them: SmolLM2-360M, eleven places on the slider
 const starts = await (await fetch("/dojo/daring.json")).json();
 const $ = q => document.querySelector("#say " + q), root = document.getElementById("say"), calm = matchMedia("(prefers-reduced-motion: reduce)"), NS = "http://www.w3.org/2000/svg", C = [[48, 62], [136, 62], [224, 62], [312, 62], [92, 191], [180, 191], [268, 191]];
 let n = 0, k = 0, p = [], r = new Array(7).fill(6), v = new Array(7).fill(0), heat = new Array(7).fill(0), on = -1, raf = 0, last = 0, busy = false, said = [], M = [];
@@ -8,7 +8,7 @@ function build() {
   $(".all").replaceChildren(); M = C.map(([x, y], i) => { const g = document.createElementNS(NS, "g"); g.innerHTML = `<circle class="h" fill="#f6b956" filter="url(#bl)"/><circle class="d" fill="url(#dk)"/><circle class="l" fill="url(#lt)"/><ellipse fill="#fff" opacity=".4"/><text></text><text class="pc"></text>`; $(".all").append(g); const q = s => g.querySelector(s); g.querySelectorAll("circle").forEach(c => { c.setAttribute("cx", x); c.setAttribute("cy", y); }); q("text").setAttribute("x", x); q(".pc").setAttribute("x", x); q("text").textContent = word(i); q("ellipse").setAttribute("cx", x); return { h: q(".h"), d: q(".d"), l: q(".l"), e: q("ellipse"), t: q("text"), c: q(".pc"), y }; });
 }
 function draw() {
-  M.forEach((m, i) => { const R = Math.max(2, r[i]); [m.d, m.l].forEach(c => c.setAttribute("r", R)); m.h.setAttribute("r", R + 5); m.l.style.opacity = heat[i]; m.h.style.opacity = heat[i] * .6; m.e.setAttribute("cy", m.y - R * .6); m.e.setAttribute("rx", R * .36); m.e.setAttribute("ry", R * .1); m.t.setAttribute("y", m.y + 60); m.c.setAttribute("y", m.y + 76); m.c.textContent = i < 6 ? pct(p[i]) : rest();      // the last heap is the rest of 100, so the numbers add up (DERON 38261)
+  M.forEach((m, i) => { const R = Math.max(2, r[i]); [m.d, m.l].forEach(c => c.setAttribute("r", R)); m.h.setAttribute("r", R + 5); m.l.style.opacity = heat[i]; m.h.style.opacity = heat[i] * .6; m.e.setAttribute("cy", m.y - R * .6); m.e.setAttribute("rx", R * .36); m.e.setAttribute("ry", R * .1); m.t.setAttribute("y", m.y + 60); m.c.setAttribute("y", m.y + 76); m.c.textContent = i < 6 ? pct(p[i]) : rest();      // the last heap is the rest of 100, so the numbers add up
   });
 }
 function step(t) {

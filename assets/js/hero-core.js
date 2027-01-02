@@ -7,12 +7,12 @@
    Falls back to the live 2D field (/assets/js/field2d.js) without THREE or WebGL, under reduced motion, with no scene
    registered within 1.5 s, at zero size after retries, on context loss, if a frame throws, or if no frame arrives.
    html[data-hero] names the path running: 3d:running:WxH:raf|timer, or 2d:<reason>. */
-/* v4.12 (Niz 20:1x: "not scaled and aligned properly"): the drawing has a box on the grid, set by CSS (grid.css): on a
+/* v4.12: the drawing has a box on the grid, set by CSS (grid.css): on a
    wide screen (over 980px) columns 8-12 of the container, top line = the title block's top, a 3:2 box. The canvas no
    longer moves and no geometry is computed here (v4.11 moved it into #heroPin and measured the words around it).
    On a tablet (641-980px) it is a band of its own under the words, the container's width (v4.11 drew it behind
    the title there). Phones (640px and under) are unchanged. __placeHero() only reports the mode (html[data-place] =
-   "grid" or "band"; absent on phones and on J-Lens's own phone/tablet band) and returns true when it changed.
+   "grid" or "band"; absent on phones and on J-own phone/tablet band) and returns true when it changed.
    FIT, SETTLE THEN HOLD (kept from v4.11, now scaling and centring instead of pushing right): the scene is drawn in its
    box, then the rendered pixels say where the drawing really is, and one zoom + shift fits it inside the box with a
    7% margin, centred, never clipped. A renderer calls f=__heroFit() once, then f.after(gl,now,W,H,placed) right
@@ -64,7 +64,7 @@ place();
 var D=document.documentElement,cv=document.getElementById("hero3d")||document.getElementById("beam3d"),host=cv&&(document.querySelector("#heroPin>.hero")||cv.parentElement),fell=false,build=null;
 function why(t){D.setAttribute("data-hero",t);}
 function fall(t){if(fell)return;fell=true;why("2d:"+t);D.classList.remove("has3d");if(cv)cv.style.display="none";
- /* Niz 19:09: the fallback is the soft full-bleed CSS dot field behind every hero (motion.css), not the hard ranked grid */}
+ /* the fallback is the soft full-bleed CSS dot field behind every hero (motion.css), not the hard ranked grid */}
 window.NYAAHero={scene:function(b){if(!build&&!fell){build=b;start();}}};
 if(!cv){return;}
 if(!window.THREE){fall("nothree");return;}

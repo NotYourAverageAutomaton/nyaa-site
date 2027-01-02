@@ -1,11 +1,11 @@
-// Change ONE word and the AI looks somewhere else: the light swings over. NIZ 12-31, look: LENS. All numbers come computed in data.js, the page runs no AI
+// Change ONE word and the AI looks somewhere else: the light swings over. All numbers come computed in data.js, the page runs no AI
 import D from "./data.js?v=e49bbf";
 const $ = q => document.querySelector("#toy " + q), toy = document.getElementById("toy"), calm = matchMedia("(prefers-reduced-motion: reduce)");
 const look = (s, i) => s.look[i], most = s => look(s, s.ok) > look(s, s.no) ? s.ok : s.no;      // the real attention from "it" to a word, first of the 144 looks; and which of the two gets more
 const turns = D.p.filter(p => p.every(s => s.ai === s.ok && most(s) === s.ok)), rest = D.p.filter(p => !turns.includes(p));      // the pairs in which the look AND the answer jump, and all the others. Counted, not picked; the order is the file's
 const el = (k, x, c = "") => Object.assign(document.createElement(k), { textContent: x, className: c });
 const pc = (x, i) => look(x, i) < 1 ? "under 1%" : Math.round(look(x, i)) + "%";
-const low = t => t.replace(/^The/, "the").replace(/\.$/, ""), share = look;      // the beam IS attention (CLAUDE 38064). The answer stands below in words, and nothing says that one causes the other
+const low = t => t.replace(/^The/, "the").replace(/\.$/, ""), share = look;      // the beam IS attention. The answer stands below in words, and nothing says that one causes the other
 let moved = false, n = 0, half = 0, s, a, b, raf = 0, last = 0, th = 0, v = 0, lag = 0, grow = 0, now = [0, 0];      // th: where the light points, -1 left .. 1 right; lag: its middle follows, that is the whip
 const W = 360, H = 300, IT = { x: 180, y: 206 }, R = 29, X = 108, Y = 104, A = Math.atan2(X, IT.y - Y), L = Math.hypot(X, IT.y - Y);
 const at = (k, r) => [IT.x + Math.sin(k * A) * r, IT.y - Math.cos(k * A) * r];
@@ -32,7 +32,7 @@ function say() {
   s = turns[n][half]; $(".flip b").textContent = s.w[s.w.length - 1].replace(".", ""); $(".flip").classList.toggle("b", !!half);
   $(".flip").setAttribute("aria-label", `${low(s.w[s.w.length - 1])}. Change it to ${low(turns[n][1 - half].w[s.w.length - 1])}`);
   $("h2").querySelectorAll("[data-i]").forEach(e => e.classList.toggle("on", +e.dataset.i === most(s)));
-  $(".says").replaceChildren(moved ? "One word changed. Now that part looks at " : "An AI reads this sentence. At the word “it”, one part of the AI looks at ", el("b", low(s.w[most(s)])), ".");      // DERON 38112: one line, it changes with the tap
+  $(".says").replaceChildren(moved ? "One word changed. Now that part looks at " : "An AI reads this sentence. At the word “it”, one part of the AI looks at ", el("b", low(s.w[most(s)])), ".");      // one line, it changes with the tap
   $(".tap").textContent = `Tap “${low(s.w[s.w.length - 1])}”.`; go();
 }
 function load(i) {
@@ -46,7 +46,7 @@ $(".flip").addEventListener("click", () => { half = 1 - half; moved = true; toy.
 $(".more").addEventListener("click", () => { load((n + 1) % turns.length); $(".flip").focus({ preventScroll: true }); });
 $(".rest").append(...rest.map(p => { const e = document.createElement("li"); p.forEach(x => { const q = document.createElement("p"), t = x.w.join(" "), m = document.createElement("b"); m.textContent = t; q.append(m, ` The AI looks at ${low(x.w[most(x)])} most, ${pc(x, most(x))}, and picks ${low(x.w[x.ai])}.` + (x.ai === x.ok ? "" : ` We mean ${low(x.w[x.ok])}.`)); e.append(q); }); return e; }));
 const num = k => ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][k];
-// behind "How it works": DERON's words (38070), numbers from data.js
+// behind "How it works": words (38070), numbers from data.js
 const sum = $(".sum"), right = D.p.filter(p => p.every(x => x.ai === x.ok)).length;
 const odd = rest.flat().find(x => x.w[0] === "The truck" && most(x) !== x.ai);
 if (odd) {                                                         // the one where they don't: the same picture, standing still

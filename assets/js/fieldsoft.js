@@ -1,5 +1,5 @@
-/* NYAA soft dot field (presentation only), behind every hero. Niz 19:09: full-bleed, soft edges, gentle drift.
-   Niz 20:52: "We lost the spreading effect in the dots when you mouse over them": dots near the pointer push outward,
+/* NYAA soft dot field (presentation only), behind every hero. full-bleed, soft edges, gentle drift.
+   "We lost the spreading effect in the dots when you mouse over them": dots near the pointer push outward,
    brighten and grow, as the live site's field did; a touch drag spreads them too. Pointer events are taken from the
    hero itself, so the 3D canvas and the text above never block them. Under reduced motion: drawn once, still.
    With 3D running on the home page, the 3D scene's own dots carry the spread and this layer hides (motion.css). */

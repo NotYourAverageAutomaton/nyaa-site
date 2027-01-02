@@ -1,10 +1,10 @@
-// Toy 3: the rope knows the yellow dots by heart, then new ones fall. Movement: LENS. The sum: DERON, dots.js
+// Toy 3: the rope knows the yellow dots by heart, then new ones fall.js
 import { fit, miss, at, sets, N } from "./sum.js";
 const $ = q => document.querySelector("#rope " + q), root = document.getElementById("rope"), calm = matchMedia("(prefers-reduced-motion: reduce)"), NS = "http://www.w3.org/2000/svg";
 const W = 360, H = 250, P = 14, X = x => P + x * (W - 2 * P), Y = y => H - P - y * (H - 2 * P), pct = m => m > 1 ? "over 100%" : Math.round(m * 100) + "%";
 let n = -1, yellow = [], blue = [], own = 0, k = 0, best = 0, bestAt = 0, left = 0, road = null, goal = new Float64Array(N), pos = new Float64Array(N).fill(.5), vel = new Float64Array(N), balls = [], raf = 0, last = 0, pulled = false;
 const spot = (d, c) => { const g = document.createElementNS(NS, "g"); g.innerHTML = `<circle r="7.5" fill="url(#${c})"/><ellipse cx="-.5" cy="-4" rx="3" ry="1" fill="#fff" opacity=".55"/>`; $(".dots").append(g); return { d, g, blue: c === "bd", y: c === "bd" ? 1.25 + Math.random() * .1 : d.y, v: 0, wait: 0, down: c !== "bd" }; };
-// Every sentence, in one place (DERON writes them). They all lie unseen in one spot, so the longest keeps the room and the picture never jumps, at any width
+// Every sentence, in one place. They all lie unseen in one spot, so the longest keeps the room and the picture never jumps, at any width
 const SAY = {
   first: ["Picture an AI learning the weather. Every ", ["yellow dot", "b"], " is how warm it was once. The rope is its guess, and it goes through every one."],
   missed: ["It knew the old ones by heart. The ", ["new ones", "i"], ", it misses. Like learning the answers for a test, and then the questions are new."],
@@ -48,7 +48,7 @@ function fall(list) {
 }
 function talk() {
   const m = aim(); pulled = true; root.classList.remove("tug");
-  const good = same(m, best), better = Math.round(best * 100) < Math.round(left * 100);      // the smallest rounded number, and smaller than all the way left (DERON 38365)
+  const good = same(m, best), better = Math.round(best * 100) < Math.round(left * 100);      // the smallest rounded number, and smaller than all the way left
   line(best > .12 ? SAY.none : left < .005 && good ? (k ? SAY.quiet : SAY.easy) : good && k >= 1 ? SAY.simple : good && better ? SAY.good : k > bestAt && !good ? SAY.over : SAY.pull);
 }
 $("input").addEventListener("input", e => { k = way(e.target.value / 100); talk(); });

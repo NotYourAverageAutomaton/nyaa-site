@@ -11,7 +11,7 @@ var fine=!!(window.matchMedia&&matchMedia("(hover:hover) and (pointer:fine)").ma
 /* 1. hero pin: wide screens with 3D running hold the hero still while the scroll flies the camera in */
 var prog=document.createElement("span");prog.className="hero-prog";prog.setAttribute("aria-hidden","true");prog.appendChild(document.createElement("i"));if(hero)hero.appendChild(prog);
 var pinD=0,pinned=false,top0=function(){return bar?bar.offsetHeight:0;};
-/* Niz 19:09: the pin added hundreds of px of empty space under the hero on the first screen. No pin: the scene is
+/* the pin added hundreds of px of empty space under the hero on the first screen. No pin: the scene is
    still scroll-driven while the hero scrolls away. */
 function wantPin(){return false&&!!(hero&&pin)&&D.classList.contains("has3d")&&innerWidth>980&&innerHeight>=560&&hero.offsetHeight<=innerHeight;}
 function layoutPin(){var w=wantPin();if(w!==pinned){pinned=w;D.classList.toggle("pinned",w);}
@@ -20,7 +20,7 @@ function layoutPin(){var w=wantPin();if(w!==pinned){pinned=w;D.classList.toggle(
 if(window.MutationObserver)new MutationObserver(function(){if(D.classList.contains("has3d")!==layoutPin.h){layoutPin.h=D.classList.contains("has3d");layoutPin();}}).observe(D,{attributes:true,attributeFilter:["class"]});
 /* 2. entrances: text rises first, tiles after it; left column swoops from the left, right from the right, middle drops, lone tiles rise */
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("vin");io.unobserve(e.target);}});},{rootMargin:"0px 0px 8% 0px"});
-/* Niz 19:09: anything already on the first screen (or just below it) shows at rest; only what is further down enters */
+/* anything already on the first screen (or just below it) shows at rest; only what is further down enters */
 var seen=function(el){var r=el.getBoundingClientRect();return r.top<(innerHeight||800)*1.08;};
 var _obs=io.observe.bind(io);io.observe=function(el){if(seen(el)){el.classList.add("vin");return;}_obs(el);};
 function sib(el){var i=0,x=el;while((x=x.previousElementSibling))i++;return i;}

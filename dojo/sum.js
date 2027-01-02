@@ -1,4 +1,4 @@
-// The bridge: DERON's dots.js (647a125b, unchanged) and his three sets, for the rope. LENS
+// The bridge: dots.js and its three sets, for the rope.
 import "./dots.js";
 export const N = 121, sets = (await (await fetch("/dojo/sets.json")).json()).map(s => Object.fromEntries(["yellow", "blue"].map(c => [c, s[c].map(([x, y]) => ({ x, y }))])));
 const pair = d => d.map(p => [p.x, p.y]);

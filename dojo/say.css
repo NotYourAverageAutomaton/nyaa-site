@@ -1,4 +1,4 @@
-/* toy 2, how daring. Look and movement: LENS. Words: draft until DERON */
+/* toy 2, how daring */
 main>h1{max-width:900px;margin:0 auto;padding:2px 22px 0;font-weight:300;font-size:clamp(19px,2.2vw,27px);line-height:1.3;color:#a39d95}
 #say{--hot:#f6b956;max-width:900px;margin:0 auto;padding:clamp(6px,1.4svh,18px) 22px 40px}
 #say h2{margin:0;font-weight:300;font-size:clamp(31px,min(8.6vw,5.2svh),58px);line-height:1.22;letter-spacing:-.025em;min-height:2.44em}#say .gap{display:inline-block;min-width:4.6em;height:1.2em;vertical-align:bottom;border-bottom:2px solid #8b857c;text-align:center;color:var(--hot)}#say .gap b{font-weight:300;display:inline-block}

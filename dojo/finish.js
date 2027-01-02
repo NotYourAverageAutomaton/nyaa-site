@@ -1,6 +1,6 @@
-// Toy 4: pick word after word out of what the AI would say, then it writes the rest by itself. Tree and odds: DERON, SmolLM2-360M, computed ahead. Words: DERON 38184, 38206, 38222. Movement: LENS
+// Toy 4: pick word after word out of what the AI would say, then it writes the rest by itself. Tree and odds: SmolLM2-360M, computed ahead
 const NOTE = "It picks among the words you see, the likely ones more often.", STUCK = "It got stuck. Small AIs do that.", MOON = "It also says things that aren’t true. The moon isn’t made of cheese.";
-const STARTS = ["dog", "robot", "moon", "cat", "breakfast"];      // one file each in /dojo/trees/ (DERON 2361569a), loaded when it is picked
+const STARTS = ["dog", "robot", "moon", "cat", "breakfast"];      // one file each in /dojo/trees/, loaded when it is picked
 const FIRST = "An AI writes one word at a time. Here are four words it likes here. You pick.", WHY = "It writes one word at a time. Each word changes what can come next.";
 const root = document.getElementById("fin"), $ = q => root.querySelector(q), calm = matchMedia("(prefers-reduced-motion: reduce)"), wait = ms => new Promise(f => setTimeout(f, calm.matches ? 0 : ms));
 let tree, path = [], busy = true, at = 0;
@@ -12,7 +12,7 @@ const say = t => { $(".line").textContent = t; };
 function rows() {
   const c = here(), box = $(".rows"); box.replaceChildren(); c.forEach((x, i) => { const b = document.createElement("button"); b.type = "button"; b.className = x.w === "." ? "row end" : "row"; b.innerHTML = `<span class="m" style="--d:${Math.max(7, Math.round(50 * Math.sqrt(x.p)))}px"></span><b></b><small></small>`; b.querySelector("b").textContent = show(x.w); b.querySelector("small").textContent = pct(x.p); b.onclick = () => pick(i); box.append(b);
     if (!calm.matches) { b.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, delay: i * 70, fill: "backwards" }); b.firstChild.animate([{ transform: "translateX(-70px)" }, { transform: "translateX(5px)", offset: .75 }, { transform: "none" }], { duration: 480, delay: i * 70, easing: "cubic-bezier(.2,.8,.3,1)", fill: "backwards" }); } });
-  const o = c.reduce((a, x) => a - part(x.p), 100), none = 1 - c.reduce((a, x) => a + x.p, 0) < .005 || o < 1;      // the rest of 100, so that the numbers add up (DERON 38261, PLUMB 38259)
+  const o = c.reduce((a, x) => a - part(x.p), 100), none = 1 - c.reduce((a, x) => a + x.p, 0) < .005 || o < 1;      // the rest of 100, so that the numbers add up
   $(".rest").replaceChildren(Object.assign(document.createElement("span"), { textContent: "all other words together" }), Object.assign(document.createElement("small"), { textContent: none ? "under 1%" : o + "%" })); $(".act").textContent = "Let the AI pick"; busy = false; root.classList.remove("busy");
 }
 async function pick(i) {

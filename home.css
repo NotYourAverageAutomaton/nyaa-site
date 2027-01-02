@@ -69,7 +69,7 @@
 .term code{display:block;font:inherit;white-space:pre;overflow-x:auto;line-height:1.9}
 .chip2.chk{font-style:normal}
 .term code{white-space:pre-wrap;overflow-wrap:anywhere;overflow:visible;font-size:.84rem}
-/* footer site map (Niz 15:39: links move from the grid into a designed footer) */
+/* footer site map */
 .footcols{border-top:1px solid var(--hairline);padding-block:clamp(40px,6vw,72px) 8px}
 .footcols .wrap{display:grid;gap:32px var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
 .footcols h2{margin:0 0 14px;font:600 .78rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
@@ -77,7 +77,7 @@
 .footcols a{text-decoration:none;color:var(--text)} .footcols a:hover{color:var(--brass)}
 /* v10 stage slot (module contract): the .tiles grid is [data-stage]; its direct children are the [data-tile] tiles. Static until the module lands. */
 .stage-wrap{position:relative}
-/* Niz 23:44: "there needs to be more of a indication that the cards are clickable". Every linked card: the pointer,
+/* "there needs to be more of a indication that the cards are clickable". Every linked card: the pointer,
    its existing label ("The whole story", "Tools", "More about it") shown as a button with an arrow, always visible
    (phones have no hover), a clear hover and keyboard-focus state (accent edge, lift by shadow, the label fills) and a
    focus ring. Lift is a shadow, not a transform: the tilt and the stage write transforms inline on these tiles. */
@@ -89,5 +89,5 @@ a.tile:hover,a.card:hover,a.tile:focus-visible,a.card:focus-visible{border-color
 a.tile:hover .go,a.card:hover .more,a.tile:focus-visible .go,a.card:focus-visible .more{background:var(--brass);color:var(--ground)}
 a.tile:focus-visible,a.card:focus-visible{outline:2px solid var(--brass);outline-offset:4px}
 @media (prefers-reduced-motion:reduce){a.tile .go,a.card .more{transition:none}}
-/* NIZ's own two sentences, 2026-12-31: quiet, with room */
+/* own two sentences, 2026-12-31: quiet, with room */
 .why{padding-block:clamp(96px,17vw,220px)}.why blockquote{margin:0 auto;width:fit-content;max-width:27ch;font:500 clamp(1.1rem,.55rem + 3.4vw,2.9rem)/1.28 var(--display);letter-spacing:-.01em;color:var(--text);text-wrap:balance}.why p{margin:0;max-width:none}.why span{display:block}.why span+span{margin-top:.5em}.why b{display:block;font-weight:inherit;white-space:nowrap}.why footer{margin-top:1.6em;font-size:1rem;letter-spacing:0;color:var(--muted,var(--dim,#A0A7B6))}

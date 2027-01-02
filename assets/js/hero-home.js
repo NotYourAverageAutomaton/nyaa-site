@@ -6,7 +6,7 @@
 var D=document.documentElement,cv=document.getElementById("hero3d"),host=cv&&cv.parentElement;
 function why(t){D.setAttribute("data-hero",t);}
 var fell=false;function fall(t){if(fell)return;fell=true;why("2d:"+t);D.classList.remove("has3d");if(cv)cv.style.display="none";
- /* Niz 19:09: the fallback is the soft full-bleed CSS dot field behind every hero (motion.css), not the hard ranked grid */}
+ /* the fallback is the soft full-bleed CSS dot field behind every hero (motion.css), not the hard ranked grid */}
 if(!cv||!window.THREE){fall("nothree");return;}
 if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){fall("motion-off");return;}
 var R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:"low-power"});}catch(e){fall("nowebgl");return;}
@@ -14,7 +14,7 @@ D.classList.add("has3d");why("3d:starting");
 var css=getComputedStyle(D),col=function(n,d){return new THREE.Color((css.getPropertyValue(n)||d).trim()||d);};
 var C_DOT=col("--muted","#A0A7B6"),C_BRASS=col("--brass","#D19A3A"),C_DIM=col("--hairline","#2C3447");
 var S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(42,1,.1,400);
-/* Niz 19:09: the field must be full-bleed and soft, not a boxed grid. So the grid is far wider than the view (its
+/* the field must be full-bleed and soft, not a boxed grid. So the grid is far wider than the view (its
    edges always off-screen), tilted into depth at rest, and fogged into the page colour with distance. */
 S.fog=new THREE.Fog(col("--ground","#121722"),12,44);
 var COLS=71,ROWS=41,P=1.0,N=COLS*ROWS,ox=-(COLS-1)*P/2,oy=-(ROWS-1)*P/2,RC=Math.floor(COLS/2)+7,RR=Math.floor(ROWS/2)-3;
@@ -26,12 +26,12 @@ for(var j=0;j<ROWS;j++)for(var i=0;i<COLS;i++){var gx=ox+i*P,gy=-(oy+j*P);
  dly[n]=hash(i,j,4)*.55+(i/COLS)*.45;if(i===RC&&j===RR)ringI=n;n++;}
 var tex=(function(){var c=document.createElement("canvas");c.width=c.height=64;var x=c.getContext("2d");x.fillStyle="#fff";x.beginPath();x.arc(32,32,26,0,Math.PI*2);x.fill();var t=new THREE.CanvasTexture(c);return t;})();
 var G=new THREE.BufferGeometry();G.setAttribute("position",new THREE.BufferAttribute(pos,3));
-/* Niz 20:52: the dots spread from the pointer. Per-vertex colour lets a dot near the pointer brighten. */
+/* the dots spread from the pointer. Per-vertex colour lets a dot near the pointer brighten. */
 var vcol=new Float32Array(N*3);G.setAttribute("color",new THREE.BufferAttribute(vcol,3));
 var C_HOT=col("--text","#E8EAEE");
 var M=new THREE.PointsMaterial({size:.22,map:tex,transparent:true,alphaTest:.4,color:0xffffff,vertexColors:true,sizeAttenuation:true,depthWrite:false,fog:true});
 var pts=new THREE.Points(G,M);var grid=new THREE.Group();grid.add(pts);S.add(grid);
-/* the ring and its halo are larger so the 3D reads (Niz: "only the small ring right of AVERAGE") */
+/* the ring and its halo are larger so the 3D reads */
 var ring=new THREE.Mesh(new THREE.TorusGeometry(.62,.12,20,72),new THREE.MeshBasicMaterial({color:C_BRASS,fog:false}));ring.visible=false;grid.add(ring);
 var halo=new THREE.Mesh(new THREE.RingGeometry(.95,1.0,72),new THREE.MeshBasicMaterial({color:C_BRASS,transparent:true,opacity:0,fog:false,side:THREE.DoubleSide}));grid.add(halo);
 var ease=function(x){return x<0?0:x>1?1:1-Math.pow(1-x,3);},cl=function(x){return x<0?0:x>1?1:x;},lerp=function(a,b,k){return a+(b-a)*k;};
@@ -67,7 +67,7 @@ function frame(now){if(fell)return;if(!t0)t0=now;var t=(now-t0)/1000,sp=(window.
  grid.position.x=Math.sin(t*.05)*.6;   /* gentle drift */
  var dist=lerp(W<700?22:16,4.2,e);cam.position.set(lerp(0,ringP.x*.9,e)+mx*.8,lerp(0,ringP.y*.6+1.6,e)-my*.5,dist);
  cam.lookAt(lerp(0,ringP.x,e),lerp(0,ringP.y*.4,e),0);
- /* 3. the spread (Niz 20:52): project each dot to the screen; within 130px of the pointer it is pushed outward and
+ /* 3. the spread: project each dot to the screen; within 130px of the pointer it is pushed outward and
     brightens. Colour per vertex: the scroll dim as before, lifted toward the text colour near the pointer. */
  pstr+=(pwant-pstr)*.12;if(pstr<.002)pstr=0;
  cam.updateMatrixWorld();grid.updateMatrixWorld();

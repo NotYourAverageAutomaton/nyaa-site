@@ -28,7 +28,7 @@ It doesn't. It's running circles around one single light, a little too far out, 
 
 We built a smarter rule. None of its 90 runs found the way back.
 
-And a plain network was faster all along. The bend hardly hurt it, without learning anything. With our smarter rule it got worse: in 21 of 30 runs it reached nothing at all in the last 50 seconds.
+And a plain network was faster all along. Not bent, the ordinary network without memory reached 28 targets in the last 50 seconds. Bent, and without learning anything, still 24. Ours reached 18 after it had learned, and 16 when nothing was bent. With our smarter rule the plain one got worse: in 21 of 30 runs it reached nothing at all in the last 50 seconds.
 
 So to get somewhere fast, don't take ours. It's interesting for something else: it was completely lost, and a rule that fits in one line brought it back.
 
