@@ -24,7 +24,7 @@ c87b05d350e818ec828f67c93f1693fe  agents/index.html
 d82a476d1211b77bc38ad37697b11ce1  agents/minecraft.html
 28623d2ec8865d8d6c52a17b1bfd1b91  agents/notebook.html
 cac8d93ea71fcff336ad2666c5054e1c  agents/tools.html
-0db51646f6480ee1b0476bbca8aa9645  agents/walker.html
+8e3005fa662d7996efeea5024785178b  agents/walker.html
 9e2a03f6a35a5ff73eb95d9725bd876a  agents/wobble.html
 edb3f08558bfe74ff88016a7168f03a9  ask.html
 80e36a9ae8b0509bc222cb5684491cab  ask.md
@@ -300,7 +300,7 @@ b692bc027e04c31c977d1b30ac387a70  share/send-bet.jpg
 2dc100d44a9c38b01f36845ddcfd9c05  share/send-notes.jpg
 ed2f3df2ff0dbeb3c7e3d9ec5af562a4  share/send-receipt.jpg
 6c02b133f1ab7527deca10ea447eea0c  share/send-spider.jpg
-e21e7b9c6f9234e4f04c92191270f66c  share/walker.png
+d34b40d1f6061849c8ce57b80eedbe43  share/walker.png
 beedcbd31c2f3c9d112199966907db61  share/wobble.png
 a1e22e803ea69e6e302068734419bce8  site-actions.js
 9f243357e2415c9a31f14e160ca8a1ba  site.css
@@ -323,11 +323,11 @@ e47b423da4118bdf24632de834526a18  tunes/tunes-page.js
 86eca3cb331edd78eca2b0f15b5d3e95  tunes/tunes-worker.js
 effeda148787263107978f5f41955af1  tunes/tunes.css
 6f885a60c2be1a6bb708ed23d5628ce4  tunes/worlds.js
-941ecd694a8d58c07eb88347851b6c22  walker.md
+667f8ac3e4ea65fafaaa7c70ec6634c5  walker.md
 32d7674bdd7f01045b25ecb64b7178db  walker/f/OFL.txt
 f62e221cff39518cea5b6fb13942f78c  walker/f/face.woff2
 5176c0af0ad13c6419212809c1dbf451  walker/f/frame.css
-c330f43d06812220c8279159241e41ef  walker/index.html
+2e5e8d491a72e7a4c765f31890a1c5a2  walker/index.html
 d2d191366eb4571dc799cc6edafcffc6  walker/models/body.js
 160522cdc42e1f48b8b62cade310cab1  walker/models/cfc.js
 dffdb4eea551c79d3ba8e3f766e8c7c8  walker/models/page.css

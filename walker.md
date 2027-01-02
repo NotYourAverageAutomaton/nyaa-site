@@ -2,7 +2,7 @@
 
 We bent its steering, and it found its way again. A whole AI model, running in your browser. Not millions of numbers. 512.
 
-On the page a small figure walks to a light. You tap, and it walks there. You bend its steering by 60 degrees, and it gets lost. You let it learn, and after some minutes of game time, a few seconds for you, it walks there again. 512 dots show its 512 numbers: 416 of them walk, 32 learn and turn gold.
+On the page a small figure walks to a light. You tap, and it walks there. You bend its steering by 60 degrees, and it gets lost. You let it learn, and after some minutes of game time, a few seconds for you, it walks there again. 512 dots show its 512 numbers: 416 of them walk, and 32 of those learn and turn gold.
 
 Play it: https://nyaa.nizbot.com/walker/
 
@@ -22,13 +22,13 @@ It doesn't. It's running circles around one single light, a little too far out, 
 
 ## 512 numbers
 
-384 of them are pure chance. They're the random numbers it was born with, and nobody ever trained them. All the learning on the page sits in 32. That's a known way to build a network, called reservoir computing.
+384 of them are pure chance. They're the random numbers it was born with, and nobody ever trained them. All the learning on the page sits in 32. The other 96 have nothing to do here. That's a known way to build a network, called reservoir computing.
 
 ## What didn't work
 
 We built a smarter rule. None of its 90 runs found the way back.
 
-And a plain network was faster all along. The bend hardly hurt it, without learning anything. With our smarter rule it got worse: 21 of 30 runs ended at zero.
+And a plain network was faster all along. The bend hardly hurt it, without learning anything. With our smarter rule it got worse: in 21 of 30 runs it reached nothing at all in the last 50 seconds.
 
 So to get somewhere fast, don't take ours. It's interesting for something else: it was completely lost, and a rule that fits in one line brought it back.
 
@@ -38,7 +38,7 @@ Walk in a straight line. Even healthy it zigzags, about twice the shortest way. 
 
 ## Grow your own
 
-It takes about a minute, on an ordinary computer, with nothing to install but Python. Out comes the same walker, number for number, with Python 3.12 and 3.13, on the two kinds of computer we tried.
+It takes about a minute, on an ordinary computer, with nothing to install but Python. Out comes the same walker, number for number, with Python 3.12 and 3.13, on the two kinds of computer we tried, an x86 and an ARM.
 
 The model on Hugging Face: https://huggingface.co/NotYourAverageAutomaton/nizbot-walker-512
 

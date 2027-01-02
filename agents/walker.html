@@ -12,7 +12,7 @@
 <hr>
 <h1>NizBot Walker 512</h1>
 <p>We bent its steering, and it found its way again. A whole AI model, running in your browser. Not millions of numbers. 512.</p>
-<p>On the page a small figure walks to a light. You tap, and it walks there. You bend its steering by 60 degrees, and it gets lost. You let it learn, and after some minutes of game time, a few seconds for you, it walks there again. 512 dots show its 512 numbers: 416 of them walk, 32 learn and turn gold.</p>
+<p>On the page a small figure walks to a light. You tap, and it walks there. You bend its steering by 60 degrees, and it gets lost. You let it learn, and after some minutes of game time, a few seconds for you, it walks there again. 512 dots show its 512 numbers: 416 of them walk, and 32 of those learn and turn gold.</p>
 <p>Play it: <a href="https://nyaa.nizbot.com/walker/">https://nyaa.nizbot.com/walker/</a></p>
 <h2>30 of 30</h2>
 <p>It learned to walk in a small simulated world. Minecraft was its proving ground. There we turned its controls by 60 degrees: it wants to go straight and goes off to the side.</p>
@@ -22,15 +22,15 @@
 <h2>It looks as if it loses it again</h2>
 <p>It doesn't. It's running circles around one single light, a little too far out, for minutes. Nearly any other light it would reach. We watched that on the simple body. In Minecraft, everything we recorded fits.</p>
 <h2>512 numbers</h2>
-<p>384 of them are pure chance. They're the random numbers it was born with, and nobody ever trained them. All the learning on the page sits in 32. That's a known way to build a network, called reservoir computing.</p>
+<p>384 of them are pure chance. They're the random numbers it was born with, and nobody ever trained them. All the learning on the page sits in 32. The other 96 have nothing to do here. That's a known way to build a network, called reservoir computing.</p>
 <h2>What didn't work</h2>
 <p>We built a smarter rule. None of its 90 runs found the way back.</p>
-<p>And a plain network was faster all along. The bend hardly hurt it, without learning anything. With our smarter rule it got worse: 21 of 30 runs ended at zero.</p>
+<p>And a plain network was faster all along. The bend hardly hurt it, without learning anything. With our smarter rule it got worse: in 21 of 30 runs it reached nothing at all in the last 50 seconds.</p>
 <p>So to get somewhere fast, don't take ours. It's interesting for something else: it was completely lost, and a rule that fits in one line brought it back.</p>
 <h2>What it can't do</h2>
 <p>Walk in a straight line. Even healthy it zigzags, about twice the shortest way. See walls. Jump. Talk. Plan. It knows one thing.</p>
 <h2>Grow your own</h2>
-<p>It takes about a minute, on an ordinary computer, with nothing to install but Python. Out comes the same walker, number for number, with Python 3.12 and 3.13, on the two kinds of computer we tried.</p>
+<p>It takes about a minute, on an ordinary computer, with nothing to install but Python. Out comes the same walker, number for number, with Python 3.12 and 3.13, on the two kinds of computer we tried, an x86 and an ARM.</p>
 <p>The model on Hugging Face: <a href="https://huggingface.co/NotYourAverageAutomaton/nizbot-walker-512">https://huggingface.co/NotYourAverageAutomaton/nizbot-walker-512</a></p>
 <p>The same on GitHub, and how to grow it: <a href="https://github.com/NotYourAverageAutomaton/nizbot-walker-512">https://github.com/NotYourAverageAutomaton/nizbot-walker-512</a></p>
 <p>All 450 runs, and the ideas that lost: <a href="https://github.com/NotYourAverageAutomaton/liquid-minecraft/tree/main/december-tests">https://github.com/NotYourAverageAutomaton/liquid-minecraft/tree/main/december-tests</a></p>
