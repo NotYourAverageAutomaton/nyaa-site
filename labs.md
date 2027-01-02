@@ -8,6 +8,10 @@ Things we built that you can play with.
 
 Change one word, and watch where an AI looks. /dojo.md
 
+## NizBot Wobble
+
+Draw a creature, and it teaches itself to walk. Or draw two, and race a friend. /wobble.md
+
 ## NizBot Walker 512
 
 A whole AI model, 512 numbers small. Bend its steering, and watch it find its way again. /walker.md

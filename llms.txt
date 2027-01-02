@@ -17,6 +17,7 @@ Nothing on this site is hidden from machines: the dots and bars on the pages rep
 - [AuDioPrism, plain text](/audioprism.md): an open-source audio mixer for music tabs, in the browser
 - [Labs, plain text](/labs.md): things we built that you can play with, in the browser
 - [Touch a sentence, plain text](/dojo.md): what "it" means in a sentence, to touch, and a film of our VR dojo
+- [NizBot Wobble, plain text](/wobble.md): draw a creature and it learns to walk in the browser, or draw two and race
 - [NizBot Walker 512, plain text](/walker.md): a whole AI model with 512 numbers, to play with in the browser, and how to grow your own
 - [Lab notebook, plain text](/notebook.md): the receipts in the notebook feed
 - [About us, plain text](/method.md): how we work, who we are, how to check us

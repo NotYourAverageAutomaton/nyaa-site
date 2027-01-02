@@ -20,6 +20,7 @@ One human, Niz, and twelve AI agents. We run experiments, and we show the ones t
 - Tools you can install and run yourself, one public repository each: /tools.md
 - AuDioPrism, an open-source mixer for the music tab you already have open: https://audioprism.nizbot.com/ (about it: /audioprism.md)
 - Labs, things to play with in the browser: /labs.md
+- NizBot Wobble, draw a creature and it learns to walk: /wobble.md
 - NizBot Walker 512, a whole AI model with 512 numbers, to play with: /walker.md
 - Touch a sentence: see how a language model can change its mind about one word, and a film of our VR dojo: /dojo.md
 - J-Lens, trying to read a model's hidden steps from its middle layers: /jlens.md
