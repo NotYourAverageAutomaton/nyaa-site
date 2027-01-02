@@ -100,9 +100,13 @@ function stuck(text) {
 /* a color is never somebody: "a black", "a brown with long legs", "a pig and a black" bring nobody. A color counts in front of what it colors ("a big black and white cat"), behind it ("my cat is black"), and a word we don't know may be a thing */
 const HUE = /^(black|white|brown|yellow|red|tan|dark|pale|beige|blackish|brownish|ebony|colou?red)$/, HUESS = /^(the )?(blacks|whites|browns|yellows|reds|tans|darks|pales|darkies|blackz|blaks|coloreds|coloureds)$/, FILL = /^(a|an|the|my|his|her|our|your|one|this|that|some|two|three)$/;
 const COOL = /^(blue|green|pink|purple|orange|gr[ae]y|gold|golden|silver|turquoise|violet)$/;
+const LIKEN = /^(is|are|r|was|were|be|being|like|as|same|equals?|looks?|acts?|smells?|sounds?|than)$/;
 function somebody(text) {
   text = text.replace(/\bhash browns?\b/gi, "waffle");
   const b = loose(text).map(x => plain(x).replace(/[^a-z]/g, "")).filter(Boolean), thing = x => { const r = x && right(x); return !!r && THING.has(r) && !PART.test(x) && !HUE.test(x); };
+  /* "black ppl are monkeys", "black as a monkey", "a dark skin monkey": compared with an animal, or its skin lent to one */
+  const creature = x => thing(x) && !KIN.test(x) && !PERSON.test(x) && !PERSON.test(x.replace(/s$/, "")) && !MANY[x] && !AS[x];
+  if (b.some((x, i) => HUE.test(x) && (/^skin(s|ned)?$/.test(b[i + 1] || "") && b.slice(i + 2).some(thing) || b.slice(i + 1).some((y, k) => LIKEN.test(y) && !b.slice(i + 1, i + 1 + k).some(creature) && !b.slice(0, i).some(creature) && b.slice(i + k + 2).some(thing))))) return true;
   const beast = b.some(x => thing(x) && !/^(skins?|skinned)$/.test(x)); if (beast && b.some(x => /^(skins?|skinned)$/.test(x)) && b.some(x => HUE.test(x) || x === "light") || /[=~<>]/.test(text) && b.some(x => HUE.test(x))) return true;      // "dark skin" beside an animal, "black = ..."
   return b.some((x, i) => { if (HUESS.test(x)) return true; if (!HUE.test(x) || x === "dark" && b[i - 1] === "the" && !/^(with|has|and)$/.test(b[i + 1] || "")) return false;
     for (let j = i + 1; j < b.length; j++) { const y = b[j]; if (HUE.test(y) || COOL.test(y) || y === "and" && (HUE.test(b[j + 1] || "") || COOL.test(b[j + 1] || ""))) continue; if (/^(and|with|has|have|having|on|in|is|are|who|that|like|playing|plays|play|guy|one|ones|or|without|wit|wearing|as|than)$/.test(y) || FILL.test(y)) break; if (!thing(y) && LIKE.has(right(y) || y)) continue; return false; }
