@@ -8,6 +8,10 @@ Things we built that you can play with.
 
 Change one word, and watch where an AI looks. /dojo.md
 
+## NizBot Walker 512
+
+A whole AI model, 512 numbers small. Bend its steering, and watch it find its way again. /walker.md
+
 ## NizBot Tunes
 
 Type a sentence and hear it as music. Some words set the mood. The rest is partly chance, so you can ask for another one. A small program in the page writes every note. No recordings. We tested it with 36 requests that a program can check. 28 came out as asked. AI programs wrote and judged them, not people. The code is ours, the sounds are everyone's. Every tune you make here is CC0: use it for anything, no credit needed. No promises that nobody else has one like it.

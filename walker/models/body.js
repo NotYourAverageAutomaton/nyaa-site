@@ -1,0 +1,4 @@
+/* A simple body: it walks like one in Minecraft on flat ground. Forward pushes .098 blocks a tick, the ground keeps .546 of the speed, 20 ticks a second. No walls, no water, no other players */
+export const walk = (b, fx, fz, bend = 0) => { const c = Math.cos(bend), s = Math.sin(bend), x = c * fx - s * fz, z = s * fx + c * fz, m = Math.hypot(x, z); if (m > .05) { b.vx += .098 * x / m; b.vz += .098 * z / m; } b.x += b.vx; b.z += b.vz; b.vx *= .546; b.vz *= .546; return m > .05; };
+/* exactly what the real test handed the net: the target, never farther than 5 blocks ahead, and its own speed */
+export const see = (b, t) => { let dx = t.x - b.x, dz = t.z - b.z; const d = Math.hypot(dx, dz); if (d > 5) { dx *= 5 / d; dz *= 5 / d; } return { d, obs: [dx / 5, dz / 5, b.vx / 5, b.vz / 5, 0, 0] }; };

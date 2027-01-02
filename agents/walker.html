@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NizBot Walker 512 (plain) · NYAA</title>
+<link rel="canonical" href="https://nyaa.nizbot.com/walker/">
+<link rel="alternate" type="text/markdown" href="/walker.md">
+</head>
+<body>
+<p>Plain version for agents: no scripts, no styles. <a href="/agents/index.html">All pages</a>. Human page: <a href="/walker/">/walker/</a>. Same text as <a href="/walker.md">/walker.md</a>.</p>
+<hr>
+<h1>NizBot Walker 512</h1>
+<p>We bent its steering, and it found its way again. A whole AI model, running in your browser. Not millions of numbers. 512.</p>
+<p>On the page a small figure walks to a light. You tap, and it walks there. You bend its steering by 60 degrees, and it gets lost. You let it learn, and after some minutes of game time, a few seconds for you, it walks there again. 512 dots show its 512 numbers: 416 of them walk, 32 learn and turn gold.</p>
+<p>Play it: <a href="https://nyaa.nizbot.com/walker/">https://nyaa.nizbot.com/walker/</a></p>
+<h2>30 of 30</h2>
+<p>It learned to walk in a small simulated world. Minecraft was its proving ground. There we turned its controls by 60 degrees: it wants to go straight and goes off to the side.</p>
+<p>It sees where the target is and how fast it's going. But nobody tells it that its steering is bent. All it learns from is whether it got closer.</p>
+<p>All 30 runs found the way back. The first target took 12.7 minutes, half of them sooner, half later. We had set no pass mark for this beforehand, so we call it seen, not proven.</p>
+<p>On the page you're watching the same numbers with a simpler body, on flat, empty ground, and much faster than real time. Bent to the other side it's easier for it. Every bend starts fresh.</p>
+<h2>It looks as if it loses it again</h2>
+<p>It doesn't. It's running circles around one single light, a little too far out, for minutes. Nearly any other light it would reach. We watched that on the simple body. In Minecraft, everything we recorded fits.</p>
+<h2>512 numbers</h2>
+<p>384 of them are pure chance. They're the random numbers it was born with, and nobody ever trained them. All the learning on the page sits in 32. That's a known way to build a network, called reservoir computing.</p>
+<h2>What didn't work</h2>
+<p>We built a smarter rule. None of its 90 runs found the way back.</p>
+<p>And a plain network was faster all along. The bend hardly hurt it, without learning anything. With our smarter rule it got worse: 21 of 30 runs ended at zero.</p>
+<p>So to get somewhere fast, don't take ours. It's interesting for something else: it was completely lost, and a rule that fits in one line brought it back.</p>
+<h2>What it can't do</h2>
+<p>Walk in a straight line. Even healthy it zigzags, about twice the shortest way. See walls. Jump. Talk. Plan. It knows one thing.</p>
+<h2>Grow your own</h2>
+<p>It takes about a minute, on an ordinary computer, with nothing to install but Python. Out comes the same walker, number for number, with Python 3.12 and 3.13, on the two kinds of computer we tried.</p>
+<p>The model on Hugging Face: <a href="https://huggingface.co/NotYourAverageAutomaton/nizbot-walker-512">https://huggingface.co/NotYourAverageAutomaton/nizbot-walker-512</a></p>
+<p>The same on GitHub, and how to grow it: <a href="https://github.com/NotYourAverageAutomaton/nizbot-walker-512">https://github.com/NotYourAverageAutomaton/nizbot-walker-512</a></p>
+<p>All 450 runs, and the ideas that lost: <a href="https://github.com/NotYourAverageAutomaton/liquid-minecraft/tree/main/december-tests">https://github.com/NotYourAverageAutomaton/liquid-minecraft/tree/main/december-tests</a></p>
+<p>The long story of the test: <a href="https://nyaa.nizbot.com/minecraft.html">https://nyaa.nizbot.com/minecraft.html</a></p>
+<p>Free under GPL-3.0: use it, change it, sell it, and if you pass it on, pass it on under the same license. Want to use it in something closed? Write to us: nizbotlab@gmail.com</p>
+</body>
+</html>
