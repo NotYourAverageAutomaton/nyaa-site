@@ -97,7 +97,20 @@ function stuck(text) {
   if (OKPAIR.test(open)) return false; if (open !== text.trim() && open && gone(open)) return true;
   return open.toLowerCase().split(/\s+/).some(w => { if (w.length < 6 || w.length > 24 || !/^[a-z]+$/.test(w) || right(w) || /^(thinking|leggins|nosegay|sunstroke)$/.test(w)) return false; for (let i = 3; i <= w.length - 3; i++) { const x = w.slice(0, i), y = w.slice(i); if ((THING.has(x) || THING.has(y.replace(/s$/, ""))) && !OKPAIR.test(x + " " + y) && gone(x + " " + y)) return true; } return false; });
 }
+/* a color is never somebody: "a black", "a brown with long legs", "a pig and a black" bring nobody. A color counts in front of what it colors ("a big black and white cat"), behind it ("my cat is black"), and a word we don't know may be a thing */
+const HUE = /^(black|white|brown|yellow|red|tan|dark|pale|beige|blackish|brownish|ebony|colou?red)$/, HUESS = /^(the )?(blacks|whites|browns|yellows|reds|tans|darks|pales|darkies|blackz|blaks|coloreds|coloureds)$/, FILL = /^(a|an|the|my|his|her|our|your|one|this|that|some|two|three)$/;
+const COOL = /^(blue|green|pink|purple|orange|gr[ae]y|gold|golden|silver|turquoise|violet)$/;
+function somebody(text) {
+  text = text.replace(/\bhash browns?\b/gi, "waffle");
+  const b = loose(text).map(x => plain(x).replace(/[^a-z]/g, "")).filter(Boolean), thing = x => { const r = x && right(x); return !!r && THING.has(r) && !PART.test(x) && !HUE.test(x); };
+  const beast = b.some(x => thing(x) && !/^(skins?|skinned)$/.test(x)); if (beast && b.some(x => /^(skins?|skinned)$/.test(x)) && b.some(x => HUE.test(x) || x === "light") || /[=~<>]/.test(text) && b.some(x => HUE.test(x))) return true;      // "dark skin" beside an animal, "black = ..."
+  return b.some((x, i) => { if (HUESS.test(x)) return true; if (!HUE.test(x) || x === "dark" && b[i - 1] === "the" && !/^(with|has|and)$/.test(b[i + 1] || "")) return false;
+    for (let j = i + 1; j < b.length; j++) { const y = b[j]; if (HUE.test(y) || COOL.test(y) || y === "and" && (HUE.test(b[j + 1] || "") || COOL.test(b[j + 1] || ""))) continue; if (/^(and|with|has|have|having|on|in|is|are|who|that|like|playing|plays|play|guy|one|ones|or|without|wit|wearing|as|than)$/.test(y) || FILL.test(y)) break; if (!thing(y) && LIKE.has(right(y) || y)) continue; return false; }
+    for (let j = i - 1; j >= 0; j--) { const y = b[j]; if (HUE.test(y) || COOL.test(y) || y === "and" && (HUE.test(b[j - 1] || "") || COOL.test(b[j - 1] || ""))) continue; if (/^(is|are|painted|all|very|so|really|its|be|was|color|colou?r)$/.test(y)) { return !b.slice(0, j).some(z => thing(z) || KIN.test(z) || PART.test(z)); } return !thing(y); }
+    return true; });
+}
 export function understand(text) {
+  if (somebody(text)) return { gone: true };
   if (/\b(african|asian|indian)\b/i.test(text) && /\b(people|persons?|humans?|m[ae]ns?|wom[ae]ns?|boys?|girls?|arms?|legs?|hands?|shoes|sneakers)\b/i.test(text)) return { gone: true };      // an elephant, yes, but never together with people parts
   const line = helpLine(text); if (line && line !== "loss") return { quiet: true, line };      // "now" is 911, "self" and "hurt" are 988. "loss" waits for its words
   /* "i want to die!" is "i want to die", and "black mom!" is "black mom": marks, quotes and smileys at the ends of a word mean nothing. First as typed, so that a bad word with "!" for i is still caught. No look-behind here, older phones would refuse the whole file */
