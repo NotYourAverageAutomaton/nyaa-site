@@ -53,7 +53,7 @@ export function wish(text) {
 export function parts(text) {
   const p = text.trim().split(/\s*,\s*(?:and\s+)?|\s+(?:and|&)\s+/i).filter(Boolean); if (p.length < 2 || p.length > 4 || check(text)) return [text];
   if (/\s(with|has)\s/i.test(p[0]) && p.slice(1).some(x => /^(a|an|his|her|my|some)\s/i.test(x) || tool(x))) return [text];
-  const thing = x => { const u = understand(wish(x)[0]); return u && (u.gone || u.kind || !u.quiet && !u.hush && u.said.some(s => s && (!LIKE.has(s) || THING.has(s)))); }; return p.every(thing) ? p : [text];
+  const thing = x => { const u = understand(wish(x)[0]); return u && !u.gone && (u.kind || !u.quiet && !u.hush && u.said.some(s => s && (!LIKE.has(s) || THING.has(s)))); }; return p.every(thing) ? p : [text];
 }
 /* Everybody who is a person: no color word in front of them counts, nothing lends them its skin, their hands have the color of the body, and nobody comes by chance */
 const SKIN = /^(black|blackish|blacked|brownish|dirty|muddy|white|brown|yellow|dark|light|pale|tan|colou?red|ebony|ivory|bronze|chocolate|caramel)$/;
