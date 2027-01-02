@@ -24,7 +24,7 @@ c87b05d350e818ec828f67c93f1693fe  agents/index.html
 d82a476d1211b77bc38ad37697b11ce1  agents/minecraft.html
 28623d2ec8865d8d6c52a17b1bfd1b91  agents/notebook.html
 cac8d93ea71fcff336ad2666c5054e1c  agents/tools.html
-94401be905a21681f8d9294fba99028d  agents/walker.html
+80c435e8e906edb72120356f6eda8c84  agents/walker.html
 9e2a03f6a35a5ff73eb95d9725bd876a  agents/wobble.html
 edb3f08558bfe74ff88016a7168f03a9  ask.html
 80e36a9ae8b0509bc222cb5684491cab  ask.md
@@ -323,11 +323,11 @@ e47b423da4118bdf24632de834526a18  tunes/tunes-page.js
 86eca3cb331edd78eca2b0f15b5d3e95  tunes/tunes-worker.js
 effeda148787263107978f5f41955af1  tunes/tunes.css
 6f885a60c2be1a6bb708ed23d5628ce4  tunes/worlds.js
-b9781433a98b76cc08cae6e2f7479eee  walker.md
+952621087f83171a935f794bdabb7113  walker.md
 32d7674bdd7f01045b25ecb64b7178db  walker/f/OFL.txt
 f62e221cff39518cea5b6fb13942f78c  walker/f/face.woff2
 5176c0af0ad13c6419212809c1dbf451  walker/f/frame.css
-ae2cf7acacd0929f1c87ebbf1fd3adeb  walker/index.html
+3ce1ee2b688c76a6dc96cd068092540a  walker/index.html
 d2d191366eb4571dc799cc6edafcffc6  walker/models/body.js
 160522cdc42e1f48b8b62cade310cab1  walker/models/cfc.js
 dffdb4eea551c79d3ba8e3f766e8c7c8  walker/models/page.css
@@ -343,7 +343,7 @@ e3160763ebff48dea490551468b99761  wave/1-find-the-wave.py
 7506f206ba06c8c9b866f6356ff2c09c  wave/share.png
 219d18a638b2b62c2d452051a96f3b08  wobble.md
 de2f1fe81758075f50ed6ce1e8e238ed  wobble/archivo.woff2
-9d8580db24ec244810b3b5ae7a1aba6b  wobble/index.html
-5b2cd49ea79946aea39a07698e4e1a9a  wobble/race.html
+f0a33a7697c2b3b6f9aecf966053ce62  wobble/index.html
+906c0cf845c8faafb90649a99efd737e  wobble/race.html
 3b69d20fc32e914f4644408efd6c054b  wobble/tall.jpg
 99374db91bcc5a5dd07f12a329bce44f  wobble/wide.jpg

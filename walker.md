@@ -18,7 +18,7 @@ On the page you're watching the same numbers with a simpler body, on flat, empty
 
 ## It looks as if it loses it again
 
-It doesn't. It's running circles around one single light, a little too far out, for minutes. Nearly any other light it would reach. We watched that on the simple body. In Minecraft, everything we recorded fits.
+It doesn't. It's running circles around one single light, a little too far out, for minutes. Nearly any other light it would reach. We watched that on the simple body. In Minecraft we didn't record how far it was from the light. What we did record fits: in all 30 runs it kept walking at full speed while it reached nothing, in the longest case for almost 16 minutes of game time, and it never unlearned its turn.
 
 ## 512 numbers
 
