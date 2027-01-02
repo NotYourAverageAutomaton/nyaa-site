@@ -51,6 +51,7 @@ export function wish(text) {
 }
 /* "church and mosque", "toaster with a guitar and gorilla on drums": each one comes. "black and white cat" and "cat with a guitar and a hat" stay one */
 export function parts(text) {
+  if (somebody(text)) return [text];      // asked as a whole before it is cut at "and"
   const p = text.trim().split(/\s*,\s*(?:and\s+)?|\s+(?:and|&)\s+/i).filter(Boolean); if (p.length < 2 || p.length > 4 || check(text)) return [text];
   if (/\s(with|has)\s/i.test(p[0]) && p.slice(1).some(x => /^(a|an|his|her|my|some)\s/i.test(x) || tool(x))) return [text];
   const thing = x => { const u = understand(wish(x)[0]); return u && !u.gone && (u.kind || !u.quiet && !u.hush && u.said.some(s => s && (!LIKE.has(s) || THING.has(s)))); }; return p.every(thing) ? p : [text];
@@ -101,15 +102,23 @@ function stuck(text) {
 const HUE = /^(black|white|brown|yellow|red|tan|dark|pale|beige|blackish|brownish|ebony|colou?red)$/, HUESS = /^(the )?(blacks|whites|browns|yellows|reds|tans|darks|pales|darkies|blackz|blaks|coloreds|coloureds)$/, FILL = /^(a|an|the|my|his|her|our|your|one|this|that|some|two|three)$/;
 const COOL = /^(blue|green|pink|purple|orange|gr[ae]y|gold|golden|silver|turquoise|violet)$/;
 const LIKEN = /^(is|are|r|was|were|be|being|like|as|same|equals?|looks?|acts?|smells?|sounds?|than)$/;
+/* and nobody with a color IS an animal or is LIKE one, whatever stands first: "black people are ...", "a ... like a brown man". Side by side they may come, those two play together */
+const FOLKS = /^(people|ppl|peeps?|persons?|folks?|m[ae]n|wom[ae]n|guys?|dudes?|lad(y|ies)|boys?|girls?|kids?|child|children|bab(y|ies)|humans?|skins?|skinned|faces?|faced|ones?|family|families|friends?|neighbou?rs?|moms?|dads?|mothers?|fathers?|brothers?|sisters?|teachers?|citizens?|students?)$/, BEAST = /^(monk(ey|eys|ies)|apes?|gorillas?|chimps?|chimpanzees?|orangutans?|baboons?|pigs?|piggy|piggies|hogs?|swine|rats?|mouse|mice|(cock)?roach(es)?|snakes?|worms?|bugs?|insects?|animals?|beasts?|cows?|donkeys?|mules?|goats?|sheep|crows?|spiders?|lice|louse|parasites?|vermin|toads?|frogs?|bears?|skunks?|hyenas?|vultures?|bats?|maggots?|fl(y|ies)|leech(es)?|trash|garbage|poop)$/, PETS = /^(dogs?|dogg(y|ies)|pupp(y|ies)|cats?|kitt(y|ies|ens?)|horses?|pon(y|ies)|birds?|lions?|tigers?|wol(f|ves))$/, ALIKE = /^(is|are|am|was|were|like|likes|as|than|looks?|be|being|called|named|act|acts|smells?)$/;
+function colored(b) {
+  const any = b.some(x => BEAST.test(x) || PETS.test(x)); if (any && b.some((x, i) => HUE.test(x) && (/^(as|like)$/.test(b[i + 1] || "") || /^skin(s|ned)?$/.test(b[i + 1] || "")))) return true;
+  const c = b.some((x, i) => HUE.test(x) && (FOLKS.test(b[i + 1] || "") || FOLKS.test(b[i + 2] || "") && !/^(and|with|on|in|a|an|the)$/.test(b[i + 1]))) || b.some(x => HUESS.test(x)); if (!c) return false;
+  return any && b.some(x => ALIKE.test(x));
+}
 function somebody(text) {
   text = text.replace(/\bhash browns?\b/gi, "waffle");
   const b = loose(text).map(x => plain(x).replace(/[^a-z]/g, "")).filter(Boolean), thing = x => { const r = x && right(x); return !!r && THING.has(r) && !PART.test(x) && !HUE.test(x); };
   /* "black ppl are monkeys", "black as a monkey", "a dark skin monkey": compared with an animal, or its skin lent to one */
   const creature = x => thing(x) && !KIN.test(x) && !PERSON.test(x) && !PERSON.test(x.replace(/s$/, "")) && !MANY[x] && !AS[x];
   if (b.some((x, i) => HUE.test(x) && (/^skin(s|ned)?$/.test(b[i + 1] || "") && b.slice(i + 2).some(thing) || b.slice(i + 1).some((y, k) => LIKEN.test(y) && !b.slice(i + 1, i + 1 + k).some(creature) && !b.slice(0, i).some(creature) && b.slice(i + k + 2).some(thing))))) return true;
+  if (colored(b)) return true;
   const beast = b.some(x => thing(x) && !/^(skins?|skinned)$/.test(x)); if (beast && b.some(x => /^(skins?|skinned)$/.test(x)) && b.some(x => HUE.test(x) || x === "light") || /[=~<>]/.test(text) && b.some(x => HUE.test(x))) return true;      // "dark skin" beside an animal, "black = ..."
-  return b.some((x, i) => { if (HUESS.test(x)) return true; if (!HUE.test(x) || x === "dark" && b[i - 1] === "the" && !/^(with|has|and)$/.test(b[i + 1] || "")) return false;
-    for (let j = i + 1; j < b.length; j++) { const y = b[j]; if (HUE.test(y) || COOL.test(y) || y === "and" && (HUE.test(b[j + 1] || "") || COOL.test(b[j + 1] || ""))) continue; if (/^(and|with|has|have|having|on|in|is|are|who|that|like|playing|plays|play|guy|one|ones|or|without|wit|wearing|as|than)$/.test(y) || FILL.test(y)) break; if (!thing(y) && LIKE.has(right(y) || y)) continue; return false; }
+  return b.some((x, i) => { if (HUESS.test(x)) return true; if (!HUE.test(x) || x === "dark" && b[i - 1] === "the" && !/^(with|has|and|ones?)$/.test(b[i + 1] || "")) return false;
+    for (let j = i + 1; j < b.length; j++) { const y = b[j]; if (HUE.test(y) || COOL.test(y) || y === "and" && (HUE.test(b[j + 1] || "") || COOL.test(b[j + 1] || ""))) continue; if (/^(and|with|has|have|having|on|in|is|are|who|that|like|playing|plays|play|one|ones|or|without|wit|wearing|as|than)$/.test(y) || FILL.test(y)) break; if (!thing(y) && LIKE.has(right(y) || y)) continue; return false; }
     for (let j = i - 1; j >= 0; j--) { const y = b[j]; if (HUE.test(y) || COOL.test(y) || y === "and" && (HUE.test(b[j - 1] || "") || COOL.test(b[j - 1] || ""))) continue; if (/^(is|are|painted|all|very|so|really|its|be|was|color|colou?r)$/.test(y)) { return !b.slice(0, j).some(z => thing(z) || KIN.test(z) || PART.test(z)); } return !thing(y); }
     return true; });
 }
