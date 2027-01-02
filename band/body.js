@@ -2,7 +2,7 @@
 const L3 = (x, y, z) => Math.hypot(x, y, z), cl = (x, a, b) => Math.max(a, Math.min(b, x)), sm = (a, b, k) => { const h = Math.max(k - Math.abs(a - b), 0) / k; return Math.min(a, b) - h * h * k * .25; };
 const rb = (x, y, z, a, b, c, r) => { const X = Math.abs(x) - a + r, Y = Math.abs(y) - b + r, Z = Math.abs(z) - c + r; return Math.hypot(Math.max(X, 0), Math.max(Y, 0), Math.max(Z, 0)) + Math.min(Math.max(X, Y, Z), 0) - r; };
 const cap = (x, y, z, a, b, r0, r1) => { const bx = b[0] - a[0], by = b[1] - a[1], bz = b[2] - a[2], px = x - a[0], py = y - a[1], pz = z - a[2], h = cl((px * bx + py * by + pz * bz) / (bx * bx + by * by + bz * bz), 0, 1); return L3(px - bx * h, py - by * h, pz - bz * h) - (r0 + (r1 - r0) * h); };
-import { FIGS } from "./figs.js?v=346803";
+import { FIGS } from "./figs.js?v=cb58a5";
 export const ORDER = "bxpeshtrcdnyulmgawkqjvzi";
 const SHAPE = {
   b: (x, y, z) => L3(x, y, z) - .38, x: (x, y, z) => rb(x, y, z, .40, .34, .28, .12), p: (x, y, z) => sm(L3(x, y + .12, z) - .33, L3(x, y - .23, z) - .21, .22), e: (x, y, z) => (L3(x * (1 + .35 * Math.max(y, 0)), y * .80, z * (1 + .35 * Math.max(y, 0))) - .34) * .85,

@@ -1,4 +1,6 @@
-# Type anything. It joins the band
+# NizBot Band
+
+Type anything. It joins the band.
 
 Type a word. It comes to life. Tell it what to play, if you like.
 

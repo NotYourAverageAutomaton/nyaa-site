@@ -18,3 +18,5 @@ main{position:fixed;inset:0;display:flex;flex-direction:column}
 .bye{position:absolute;left:0;top:0;min-width:44px;min-height:44px;padding:0 8px;border:0;background:none;color:#f1ece4;font:inherit;font-size:18px;text-decoration:underline;text-underline-offset:4px;text-shadow:0 0 6px #060607,0 0 2px #060607;cursor:pointer}
 .calm{margin:2px 0 0;font-size:15px;line-height:1.4;color:#a39d95}
 .help a{color:inherit;display:inline-block;padding:10px 2px;margin:-10px 0}
+.top .who{position:absolute;left:50%;top:max(6px,env(safe-area-inset-top));transform:translateX(-50%);line-height:44px;font-size:17px;color:#f1ece4;white-space:nowrap;pointer-events:none}.top .who+a{justify-content:flex-end}
+@media(max-height:480px){.top .who{left:auto;right:90px;transform:none;font-size:15px}}

@@ -1,5 +1,5 @@
 /* What was typed becomes a row of thirteen letters. Everything happens here on the phone: no word is sent, stored or written into the address. */
-import { helpLine } from "./help.js?v=42d20f"; import { THING, LIKE, NO, NO1, IN, NEAR, FINE, QUIET, SKIP, KEEP, LONG } from "./words.js?v=49af71"; import { hash, dice } from "./body.js?v=d29944";
+import { helpLine } from "./help.js?v=42d20f"; import { THING, LIKE, NO, NO1, IN, NEAR, FINE, QUIET, SKIP, KEEP, LONG } from "./words.js?v=c59ffb"; import { hash, dice } from "./body.js?v=d35edf";
 const clean = s => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[\u2019']/g, "").replace(/[^a-z0-9]+/g, " ").trim().slice(0, 60);
 // how a word sounds, the way a child spells it: pasgetti, skelaton, dinasor
 const sound = w => w.replace(/^(kn|gn|pn)/, "n").replace(/^wr/, "r").replace(/^x/, "s").replace(/ph|gh(?=t)/g, "f").replace(/gh/g, "g").replace(/ck|q|c(?![eiyh])/g, "k").replace(/c(?=[eiy])/g, "s").replace(/ch|tch/g, "C").replace(/sh/g, "S").replace(/th/g, "T").replace(/z/g, "s").replace(/dg|j/g, "j").replace(/(.)\1+/g, "$1").replace(/e$/, "").replace(/[aeiouy]+/g, "a").replace(/h/g, "");

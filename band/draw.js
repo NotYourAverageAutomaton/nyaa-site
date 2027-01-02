@@ -1,5 +1,5 @@
 /* The drawing program: one for all creatures. Warm lamp from the upper left, a cool edge from behind, a dark room. */
-import { ORDER } from "./body.js?v=d29944"; import { FIGS } from "./figs.js?v=346803";
+import { ORDER } from "./body.js?v=d35edf"; import { FIGS } from "./figs.js?v=cb58a5";
 const V = `#version 300 es
 in vec2 q; out vec2 uv; uniform vec4 box; void main(){uv=q;gl_Position=vec4(box.xy+q*box.zw,0.,1.);}`;
 const F = `#version 300 es
