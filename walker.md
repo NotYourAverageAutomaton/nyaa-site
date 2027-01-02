@@ -22,7 +22,7 @@ It doesn't. It's running circles around one single light, a little too far out, 
 
 ## 512 numbers
 
-384 of them are pure chance. They're the random numbers it was born with, and nobody ever trained them. All the learning on the page sits in 32. The other 96 have nothing to do here. That's a known way to build a network, called reservoir computing.
+384 of them are pure chance. They're the random numbers it was born with, and nobody ever trained them. All the learning on the page sits in 32. That's a known way to build a network, called reservoir computing. The other 96 have nothing to do here.
 
 ## What didn't work
 
