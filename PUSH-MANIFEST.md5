@@ -326,7 +326,7 @@ f02e6c99e3d43396279cf0c96a8615f9  tools.md
 32d7674bdd7f01045b25ecb64b7178db  tunes/OFL-letters.txt
 1b24e2c99c8aa66546afc800815857fe  tunes/campfire.js
 0fcf78727d3924c84d3c0ab496822664  tunes/folds.js
-e995e192b575f920665bbd7a55c7e107  tunes/index.html
+af9e6ce8df01b69cb146f02187065d04  tunes/index.html
 7b46a86cd3d3a48918704d188ca290d5  tunes/notes/bass-C1.mp3
 7af6ea97bf077873f5781e8dbab0f07a  tunes/notes/bass-E2.mp3
 8b346453abd576163805e8534f297d9a  tunes/notes/bass-G0.mp3
@@ -457,7 +457,7 @@ d6a8f4605cc3d417ce32519db331c5c6  tunes/notes/violinp-E6.mp3
 b4559f09f3462db7e8da13822ebcf806  tunes/tunes-engine.js
 652b2a66c588e939adf65cc7eaae172a  tunes/tunes-face.js
 f6f459f0e6114984be5dbf19cf34cca9  tunes/tunes-letters.woff2
-8ffb196ccb2ac53ccbfd728534c907f1  tunes/tunes-page.js
+5c0e9b50294d13a4cf975922e0e89570  tunes/tunes-page.js
 a4bc5666f3191e368f2d993614669af9  tunes/tunes-worker.js
 effeda148787263107978f5f41955af1  tunes/tunes.css
 6f885a60c2be1a6bb708ed23d5628ce4  tunes/worlds.js
