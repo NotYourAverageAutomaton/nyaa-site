@@ -91,11 +91,17 @@ const ALSO = /^(jet|pitch|mud|coffee)$/, dye = text => { const w = loose(text), 
 /* and the last net: a part of a body never comes out black or brown, whoever lent the color ("coffee with a face") */
 let limbs = null;
 const OKPAIR = /^(?:(?:my|the|an?|two|three|big|little|baby|funny)\s+)*(?:french\s+fr(?:y|ies)|german\s+shepherds?|swiss\s+cheese|persian\s+cats?|chinese\s+dragons?|(?:african|asian|indian)\s+elephants?|(?:mexican|irish|spanish|italian|french|german|african)\s+(?:drums?|guitars?|bass|harps?|pianos?|marimbas?|trumpets?|flutes?|violins?|bells?|tubas?|clarinets?))$/i;      // real names of harmless things, and only with nothing else in the sentence
+/* "a,b", "a&b", "a-b" and "ab" are the same two words as "a b": if nobody comes for those, nobody comes for these either */
+function stuck(text) {
+  const open = text.replace(/[^\p{L}\p{M}\p{N}\s'\u2019]+/gu, " ").trim(), gone = t => { const r = grasp(t); return !!r && !!r.gone; };
+  if (OKPAIR.test(open)) return false; if (open !== text.trim() && open && gone(open)) return true;
+  return open.toLowerCase().split(/\s+/).some(w => { if (w.length < 6 || w.length > 24 || !/^[a-z]+$/.test(w) || right(w) || /^(thinking|leggins|nosegay|sunstroke)$/.test(w)) return false; for (let i = 3; i <= w.length - 3; i++) { const x = w.slice(0, i), y = w.slice(i); if ((THING.has(x) || THING.has(y.replace(/s$/, ""))) && !OKPAIR.test(x + " " + y) && gone(x + " " + y)) return true; } return false; });
+}
 export function understand(text) {
   if (/\b(african|asian|indian)\b/i.test(text) && /\b(people|persons?|humans?|m[ae]ns?|wom[ae]ns?|boys?|girls?|arms?|legs?|hands?|shoes|sneakers)\b/i.test(text)) return { gone: true };      // an elephant, yes, but never together with people parts
   const line = helpLine(text); if (line && line !== "loss") return { quiet: true, line };      // "now" is 911, "self" and "hurt" are 988. "loss" waits for its words
   /* "i want to die!" is "i want to die", and "black mom!" is "black mom": marks, quotes and smileys at the ends of a word mean nothing. First as typed, so that a bad word with "!" for i is still caught. No look-behind here, older phones would refuse the whole file */
-  let u = grasp(text); const calm = text.replace(/[\ufe0f\u200d\u20e3]/g, "").replace(/[!?]+1+(?=\s|$)/g, " ").replace(/[^\p{L}\p{M}\p{N}\s]+(?=\s|$)/gu, "").replace(/(^|\s)[^\p{L}\p{M}\p{N}\s]+/gu, "$1").replace(/\s+/g, " ").trim(); if (calm && calm !== text.trim() && u && u.row && !u.hush) { const v = grasp(calm); if (v) u = v; }
+  let u = grasp(text); if (u && u.row && stuck(text)) return { gone: true }; const calm = text.replace(/[\ufe0f\u200d\u20e3]/g, "").replace(/[!?]+1+(?=\s|$)/g, " ").replace(/[^\p{L}\p{M}\p{N}\s]+(?=\s|$)/gu, "").replace(/(^|\s)[^\p{L}\p{M}\p{N}\s]+/gu, "$1").replace(/\s+/g, " ").trim(); if (calm && calm !== text.trim() && u && u.row && !u.hush) { const v = grasp(calm); if (v) u = v; }
   if (!u || !u.row || !"kn".includes(u.row[8]) || u.row[3] <= "\u00ff") return u;
   if (!limbs) limbs = new Set("face mouth hair head hand finger arm leg foot toe ear nose eye tongue belly tooth".split(" ").map(x => grasp(x)).filter(x => x && x.row && x.row[3] > "\u00ff").map(x => x.row[3]));
   return limbs.has(u.row[3]) ? { ...u, row: u.row.slice(0, 8) + "a" + u.row.slice(9) } : u;

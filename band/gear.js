@@ -39,7 +39,7 @@ void main(){
  vec3 c=a*(vec3(1.5,1.27,.98)*df+vec3(.10,.10,.115)*sky*ao+vec3(.09,.065,.045)*max(-n.y,0.)*ao);
  if(m>2.5&&m<4.5)c=room(r)*(m<3.5?vec3(1.5,1.0,.35):vec3(.95))*(.3+.7*ao)+c*.45; else if(m>1.5&&m<2.5)c*=.8+.25*sin(p.y*60.+p.x*25.); if(m>1.5)c+=room(r)*(.05+.35*rim)*ao+pow(sp,60.)*.6*sh; else c+=a*rim*.3;
  c*=lit; c=c/(1.+.42*c); C=vec4(pow(c,vec3(.4545)),1.);}`;
-const NUM = { drums: 1, bass: 2, guitar: 3, "electric guitar": 3, "electric bass": 3, violins: 3, harp: 4, piano: 5, marimba: 6, bells: 12, trumpet: 7, clarinet: 8, flute: 9, tuba: 10 };
+const NUM = { drums: 1, bass: 2, guitar: 3, "electric guitar": 3, "electric bass": 3, violins: 3, harp: 3, piano: 5, marimba: 6, bells: 12, trumpet: 7, clarinet: 8, flute: 9, tuba: 10 };
 const SELF = new Set(["guitar", "drum", "piano"]);      // who is an instrument holds none, it plays itself
 export const WIND = new Set(["trumpet", "clarinet", "flute", "tuba"]), HITS = new Set(["drums", "marimba", "bells", "piano"]);
 const mix = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k), add = (a, b) => a.map((v, i) => v + b[i]), turn = ([x, y, z], a) => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a), z], clamp = (x, a, b) => Math.max(a, Math.min(b, x));
